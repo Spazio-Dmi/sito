@@ -1,15 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
-import { STANZE, ALTRE_AULE } from '../data/aule';
+import { STANZE, STANZE_BIBLIOTECA, PIANI, PIANO_BIBLIOTECA, ALTRE_AULE } from '../data/aule';
 
-const cliccabili = STANZE.filter((s) => s.breve !== '' || s.tipo === 'aula');
-const elenco34 = STANZE.filter((s) => ['aula', 'lab', 'studio'].includes(s.tipo));
+const tutte = [...STANZE, ...STANZE_BIBLIOTECA];
+const cliccabili = tutte.filter((s) => s.breve !== '' || s.tipo === 'aula');
+const elenco34 = tutte.filter((s) => ['aula', 'lab', 'studio'].includes(s.tipo));
+const pianoDi = Object.fromEntries(PIANI.flatMap((p) => p.stanze.map((s) => [s.id, p.id])));
 const mappa = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 const info = Object.fromEntries(
-  [...STANZE.map((s) => [s.id, { nome: s.nome, dove: s.dove, edificio: 'Edificio 34 · Via Archirafi 34' }]),
+  [...STANZE.map((s) => [s.id, { nome: s.nome, dove: s.dove, edificio: 'Edificio 34 · Piano terra' }]),
+   ...STANZE_BIBLIOTECA.map((s) => [s.id, { nome: s.nome, dove: s.dove, edificio: `Edificio 34 · ${PIANO_BIBLIOTECA}` }]),
    ...ALTRE_AULE.map((a) => [a.id, { nome: a.nome, dove: a.dove, edificio: a.edificio }])]
 );
-const centro = (s: (typeof STANZE)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s.h / 2 });
+const centro = (s: (typeof tutte)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s.h / 2 });
 ---
 
 <Base titolo="Dove sono le aule" descrizione="Mappa delle aule e dei laboratori del Dipartimento di Matematica e Informatica, via Archirafi 34.">
@@ -36,55 +39,62 @@ const centro = (s: (typeof STANZE)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s
     </section>
 
     <section class="sezione mappa-sezione">
-      <h2 class="titolo-sezione">Edificio 34 · piano terra</h2>
-      <div class="mappa-layout">
+      <h2 class="titolo-sezione">Edificio 34</h2>
+      <div class="filtro" role="group" aria-label="Piano" id="scelta-piano">
+        {PIANI.map((p, i) => (
+          <button type="button" class="chip" data-piano={p.id} aria-pressed={i === 0 ? 'true' : 'false'}>{p.nome}</button>
+        ))}
+      </div>
+      <div class="mappa-layout" style="margin-top: 18px;">
         <div class="mappa-scorri">
-          <svg class="piantina" viewBox="150 40 1420 1440" role="img" aria-labelledby="titolo-piantina" id="piantina">
-            <title id="titolo-piantina">Piantina del piano terra dell'edificio 34 e del cortile interno</title>
-            <!-- cortile -->
-            <rect class="cortile" x="170" y="70" width="1380" height="520" rx="18" />
-            <text class="etichetta-mano" x="640" y="540" text-anchor="middle">cortile interno</text>
-            <path class="percorso" d="M862 700 V420 M862 420 H435 M862 420 V210 M862 420 H1215" />
-            <rect class="uscita" x="810" y="696" width="105" height="34" />
+          {PIANI.map((piano, i) => (
+            <svg class="piantina" viewBox={piano.cortile ? '150 40 1420 1440' : '150 560 1420 920'} role="img" aria-label={`Piantina dell'edificio 34, ${piano.nome}`} data-piano={piano.id} hidden={i !== 0}>
+              {piano.cortile && (
+                <Fragment>
+                  <rect class="cortile" x="170" y="70" width="1380" height="520" rx="18" />
+                  <text class="etichetta-mano" x="640" y="540" text-anchor="middle">cortile interno</text>
+                  <path class="percorso" d="M862 700 V420 M862 420 H435 M862 420 V210 M862 420 H1215" />
+                  <rect class="uscita" x="810" y="696" width="105" height="34" />
+                  <rect class="gradini" x="795" y="1270" width="150" height="42" />
+                  <path class="percorso" d="M870 1395 V1318" />
+                  <g class="sei-qui" transform="translate(870 1350)">
+                    <circle r="20" />
+                    <text y="8" text-anchor="middle">↑</text>
+                  </g>
+                </Fragment>
+              )}
+              <line class="strada" x1="170" y1="1400" x2={piano.cortile ? 830 : 1550} y2="1400" />
+              {piano.cortile && <line class="strada" x1="910" y1="1400" x2="1550" y2="1400" />}
+              <text class="etichetta-strada" x="870" y="1450" text-anchor="middle">{piano.cortile ? 'VIA ARCHIRAFI' : 'LATO VIA ARCHIRAFI'}</text>
 
-            <!-- gradini e strada -->
-            <rect class="gradini" x="795" y="1270" width="150" height="42" />
-            <line class="strada" x1="170" y1="1400" x2="830" y2="1400" />
-            <line class="strada" x1="910" y1="1400" x2="1550" y2="1400" />
-            <path class="percorso" d="M870 1395 V1318" />
-            <text class="etichetta-strada" x="870" y="1450" text-anchor="middle">VIA ARCHIRAFI</text>
-            <g class="sei-qui" transform="translate(870 1350)">
-              <circle r="20" />
-              <text y="8" text-anchor="middle">↑</text>
-            </g>
-
-            {STANZE.map((s) => {
-              const { cx, cy } = centro(s);
-              const numero = s.tipo === 'aula';
-              const attiva = cliccabili.includes(s);
-              return (
-                <g
-                  class={`stanza tipo-${s.tipo}${attiva ? ' attiva' : ''}`}
-                  data-id={s.id}
-                  tabindex={attiva ? 0 : undefined}
-                  role={attiva ? 'button' : undefined}
-                  aria-label={attiva ? s.nome : undefined}
-                >
-                  <rect x={s.x} y={s.y} width={s.w} height={s.h} />
-                  {numero && <text class="num-aula" x={cx} y={cy + 4} text-anchor="middle">{s.breve}</text>}
-                  {numero && <text class="sotto-aula" x={cx} y={cy + 48} text-anchor="middle">AULA</text>}
-                  {!numero && s.breve && (
-                    s.w < 120 && s.breve.length > 4
-                      ? <text class="nome-stanza" x={cx} y={cy} text-anchor="middle" dominant-baseline="middle" transform={`rotate(-90 ${cx} ${cy})`}>{s.breve}</text>
-                      : <text class="nome-stanza" x={cx} y={cy + 10} text-anchor="middle">{s.breve}</text>
-                  )}
-                </g>
-              );
-            })}
-          </svg>
+              {piano.stanze.map((s) => {
+                const { cx, cy } = centro(s);
+                const numero = s.tipo === 'aula';
+                const attiva = cliccabili.includes(s);
+                return (
+                  <g
+                    class={`stanza tipo-${s.tipo}${attiva ? ' attiva' : ''}`}
+                    data-id={s.id}
+                    tabindex={attiva ? 0 : undefined}
+                    role={attiva ? 'button' : undefined}
+                    aria-label={attiva ? s.nome : undefined}
+                  >
+                    <rect x={s.x} y={s.y} width={s.w} height={s.h} />
+                    {numero && <text class="num-aula" x={cx} y={cy + 4} text-anchor="middle">{s.breve}</text>}
+                    {numero && <text class="sotto-aula" x={cx} y={cy + 48} text-anchor="middle">AULA</text>}
+                    {!numero && s.breve && (
+                      s.w < 120 && s.breve.length > 4
+                        ? <text class="nome-stanza" x={cx} y={cy} text-anchor="middle" dominant-baseline="middle" transform={`rotate(-90 ${cx} ${cy})`}>{s.breve}</text>
+                        : <text class="nome-stanza" x={cx} y={cy + 10} text-anchor="middle">{s.breve}</text>
+                    )}
+                  </g>
+                );
+              })}
+            </svg>
+          ))}
         </div>
 
-        <aside class="mappa-info" id="mappa-info" aria-live="polite" data-info={JSON.stringify(info)}>
+        <aside class="mappa-info" id="mappa-info" aria-live="polite" data-info={JSON.stringify(info)} data-piani={JSON.stringify(pianoDi)}>
           <p class="mappa-info-edificio" id="info-edificio">Edificio 34 · Via Archirafi 34</p>
           <h3 id="info-nome">Tocca una stanza</h3>
           <p id="info-dove">Entri da via Archirafi (la freccia in basso). Il corridoio attraversa tutto il piano terra; dietro le scale c'è l'uscita verso il cortile con i laboratori B e C.</p>
@@ -93,6 +103,7 @@ const centro = (s: (typeof STANZE)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s
             <li><span class="quad tipo-lab"></span> Laboratori</li>
             <li><span class="quad tipo-studio"></span> Studio</li>
             <li><span class="quad tipo-servizio"></span> Servizi</li>
+            <li><span class="quad tipo-ufficio"></span> Uffici</li>
           </ul>
           <p class="nota-orari" style="margin-top: 12px;">Schema indicativo, non in scala.</p>
         </aside>
@@ -136,6 +147,18 @@ const centro = (s: (typeof STANZE)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s
 <script>
   const pannello = document.getElementById('mappa-info');
   const info = JSON.parse(pannello?.dataset.info ?? '{}') as Record<string, { nome: string; dove: string; edificio: string }>;
+  const pianoDi = JSON.parse(pannello?.dataset.piani ?? '{}') as Record<string, string>;
+
+  function mostraPiano(piano: string) {
+    document.querySelectorAll<SVGSVGElement>('svg.piantina').forEach((svg) => {
+      if (svg.dataset.piano === piano) svg.removeAttribute('hidden');
+      else svg.setAttribute('hidden', '');
+    });
+    document.querySelectorAll<HTMLButtonElement>('#scelta-piano .chip').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.piano === piano)));
+  }
+  document.querySelectorAll<HTMLButtonElement>('#scelta-piano .chip').forEach((b) =>
+    b.addEventListener('click', () => mostraPiano(b.dataset.piano ?? 'terra'))
+  );
   const scrivi = (id: string, testo: string) => {
     const el = document.getElementById(id);
     if (el) el.textContent = testo;
@@ -144,6 +167,7 @@ const centro = (s: (typeof STANZE)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s
   function seleziona(id: string, scorri: boolean) {
     const voce = info[id];
     if (!voce) return;
+    if (pianoDi[id]) mostraPiano(pianoDi[id]);
     document.querySelectorAll('.stanza.selezionata, .voce-aula.selezionata').forEach((e) => e.classList.remove('selezionata'));
     const stanze = document.querySelectorAll<SVGGElement>(`.stanza[data-id="${id}"]`);
     stanze.forEach((s) => s.classList.add('selezionata'));
@@ -153,7 +177,7 @@ const centro = (s: (typeof STANZE)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s
     scrivi('info-dove', voce.dove);
     if (!scorri) return;
     if (stanze.length) {
-      document.getElementById('piantina')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      document.querySelector('.mappa-scorri')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
       const contenitore = document.querySelector<HTMLElement>('.mappa-scorri');
       const r = stanze[0].getBoundingClientRect();
       const c = contenitore?.getBoundingClientRect();

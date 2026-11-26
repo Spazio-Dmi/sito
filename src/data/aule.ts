@@ -6,7 +6,7 @@ export interface Stanza {
   id: string;
   nome: string;
   breve?: string; // etichetta corta da scrivere nella mappa
-  tipo: 'aula' | 'lab' | 'studio' | 'servizio' | 'passaggio';
+  tipo: 'aula' | 'lab' | 'studio' | 'servizio' | 'passaggio' | 'ufficio';
   x: number;
   y: number;
   w: number;
@@ -27,7 +27,7 @@ export const STANZE: Stanza[] = [
   { id: 'wc-1', nome: 'Bagni', breve: 'WC', tipo: 'servizio', x: 620, y: 730, w: 160, h: 170, dove: 'Piano terra, lato cortile, vicino alle scale.' },
   { id: 'ascensore', nome: 'Ascensore', breve: '⇅', tipo: 'servizio', x: 725, y: 900, w: 55, h: 55, dove: 'Piano terra, accanto ai bagni e alle scale.' },
   { id: 'disimpegno', nome: 'Bagni', breve: '', tipo: 'servizio', x: 620, y: 900, w: 105, h: 55, dove: 'Piano terra, lato cortile, vicino alle scale.' },
-  { id: 'scale', nome: 'Scale e uscita sul cortile', breve: 'SCALE', tipo: 'passaggio', x: 780, y: 730, w: 150, h: 225, dove: "Di fronte all'ingresso. Portano ai piani di sopra (segreteria al 1°, biblioteca al 2°) e, dalla porta sul retro, al cortile interno." },
+  { id: 'scale', nome: 'Scale e uscita sul cortile', breve: 'SCALE', tipo: 'passaggio', x: 780, y: 730, w: 150, h: 225, dove: "Di fronte all'ingresso. Portano ai piani di sopra (biblioteca e Laboratorio Biblioteca al 2° piano) e, dalla porta sul retro, al cortile interno." },
   { id: 'portineria', nome: 'Portineria', breve: 'INFO', tipo: 'servizio', x: 930, y: 730, w: 100, h: 225, dove: "Piano terra, di fronte all'ingresso, accanto alle scale." },
   { id: 'aula-5', nome: 'Aula 5', breve: '5', tipo: 'aula', x: 1030, y: 730, w: 210, h: 225, dove: 'Piano terra, lato cortile, accanto alla portineria.' },
   { id: 'aula-4', nome: 'Aula 4', breve: '4', tipo: 'aula', x: 1240, y: 600, w: 305, h: 355, dove: 'Piano terra, ala destra: in fondo al corridoio, lato cortile.' },
@@ -46,6 +46,29 @@ export const STANZE: Stanza[] = [
   { id: 'aula-3', nome: 'Aula 3', breve: '3', tipo: 'aula', x: 1395, y: 1045, w: 150, h: 250, dove: 'Piano terra, in fondo a destra, lato via Archirafi.' },
 ];
 
+// Piano della biblioteca: stessa pianta, ma con biblioteca, laboratorio e uffici dei docenti
+export const PIANO_BIBLIOTECA = '2° piano';
+
+export const STANZE_BIBLIOTECA: Stanza[] = [
+  { id: 'uffici-a', nome: 'Uffici dei docenti', breve: 'UFFICI', tipo: 'ufficio', x: 195, y: 615, w: 290, h: 340, dove: `${PIANO_BIBLIOTECA}, ala sinistra: uffici dei docenti.` },
+  { id: 'uffici-b', nome: 'Uffici dei docenti', breve: 'UFFICI', tipo: 'ufficio', x: 485, y: 730, w: 135, h: 225, dove: `${PIANO_BIBLIOTECA}: uffici dei docenti.` },
+  { id: 'wc-3', nome: 'Bagni', breve: 'WC', tipo: 'servizio', x: 620, y: 730, w: 160, h: 170, dove: `${PIANO_BIBLIOTECA}, accanto alle scale.` },
+  { id: 'ascensore-3', nome: 'Ascensore', breve: '⇅', tipo: 'servizio', x: 725, y: 900, w: 55, h: 55, dove: `${PIANO_BIBLIOTECA}, accanto ai bagni e alle scale.` },
+  { id: 'disimpegno-3', nome: 'Bagni', breve: '', tipo: 'servizio', x: 620, y: 900, w: 105, h: 55, dove: `${PIANO_BIBLIOTECA}, accanto alle scale.` },
+  { id: 'scale-3', nome: 'Scale', breve: 'SCALE', tipo: 'passaggio', x: 780, y: 730, w: 150, h: 225, dove: "Le scale di fronte all'ingresso del piano terra." },
+  { id: 'uffici-c', nome: 'Uffici dei docenti', breve: 'UFFICI', tipo: 'ufficio', x: 930, y: 730, w: 310, h: 225, dove: `${PIANO_BIBLIOTECA}: uffici dei docenti.` },
+  { id: 'lab-bib', nome: 'Laboratorio Biblioteca', breve: 'LAB BIB', tipo: 'lab', x: 1240, y: 600, w: 305, h: 355, dove: `${PIANO_BIBLIOTECA}, ala destra: sali con le scale o l'ascensore, poi in fondo al corridoio a destra (sopra l'Aula 4). Di fronte c'è la biblioteca.` },
+  { id: 'corridoio-3', nome: 'Corridoio', breve: '', tipo: 'passaggio', x: 195, y: 955, w: 1350, h: 90, dove: 'Il corridoio del piano.' },
+  { id: 'uffici-d', nome: 'Uffici dei docenti', breve: 'UFFICI', tipo: 'ufficio', x: 185, y: 1045, w: 520, h: 250, dove: `${PIANO_BIBLIOTECA}, lato via Archirafi: uffici dei docenti.` },
+  { id: 'uffici-e', nome: 'Uffici dei docenti', breve: 'UFFICI', tipo: 'ufficio', x: 705, y: 1045, w: 545, h: 225, dove: `${PIANO_BIBLIOTECA}, lato via Archirafi: uffici dei docenti.` },
+  { id: 'biblioteca', nome: 'Biblioteca', breve: 'BIBLIOTECA', tipo: 'studio', x: 1250, y: 1045, w: 295, h: 250, dove: `${PIANO_BIBLIOTECA}, ala destra, lato via Archirafi (sopra le Aule 2 e 3). Di fronte c'è il Laboratorio Biblioteca.` },
+];
+
+export const PIANI = [
+  { id: 'terra', nome: 'Piano terra', stanze: STANZE, cortile: true },
+  { id: 'biblioteca', nome: PIANO_BIBLIOTECA, stanze: STANZE_BIBLIOTECA, cortile: false },
+];
+
 // Aule che compaiono negli orari ma non sono (ancora) nella mappa
 export interface AltraAula {
   id: string;
@@ -56,7 +79,6 @@ export interface AltraAula {
 }
 
 export const ALTRE_AULE: AltraAula[] = [
-  { id: 'lab-bib', nome: 'Laboratorio Biblioteca (Lab. Bib)', edificio: 'Edificio 34', dove: "Al 2° piano, nella biblioteca del dipartimento. Sali con le scale o l'ascensore di fronte all'ingresso." },
   { id: 'lab-3', nome: 'Laboratorio 3', edificio: 'Edificio 34', dove: 'Posizione da confermare.', daConfermare: true },
   { id: 'aula-magna-consorzio', nome: 'Aula Magna', edificio: 'Ex Consorzio Agrario', dove: 'Via Archirafi 11. Piantina in arrivo.' },
   { id: 'lab-c1', nome: 'Laboratorio Informatico C1', edificio: 'Ex Consorzio Agrario', dove: 'Via Archirafi 11. Piantina in arrivo.' },

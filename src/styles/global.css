@@ -316,3 +316,7 @@ a.scheda:hover { color: var(--nero); transform: translate(-3px, -3px); box-shado
   .mappa-layout { grid-template-columns: 1fr; }
   .mappa-info { position: static; order: -1; }
 }
+.piantina[hidden] { display: none; }
+.piantina .tipo-ufficio rect { fill: #f4f2f5; stroke-dasharray: none; }
+.piantina .tipo-ufficio text { fill: #8a8290; }
+.quad.tipo-ufficio { background: #f4f2f5; }
