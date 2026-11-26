@@ -1,0 +1,193 @@
+---
+import Base from '../layouts/Base.astro';
+import { STANZE, ALTRE_AULE } from '../data/aule';
+
+const cliccabili = STANZE.filter((s) => s.breve !== '' || s.tipo === 'aula');
+const elenco34 = STANZE.filter((s) => ['aula', 'lab', 'studio'].includes(s.tipo));
+const mappa = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+const info = Object.fromEntries(
+  [...STANZE.map((s) => [s.id, { nome: s.nome, dove: s.dove, edificio: 'Edificio 34 · Via Archirafi 34' }]),
+   ...ALTRE_AULE.map((a) => [a.id, { nome: a.nome, dove: a.dove, edificio: a.edificio }])]
+);
+const centro = (s: (typeof STANZE)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s.h / 2 });
+---
+
+<Base titolo="Dove sono le aule" descrizione="Mappa delle aule e dei laboratori del Dipartimento di Matematica e Informatica, via Archirafi 34.">
+  <div class="contenitore">
+    <div class="titolo-pagina">
+      <div class="informa"><span class="pallino"></span> Spazio DMI ti orienta</div>
+      <h1>Aule</h1>
+      <p>Dove sono aule e laboratori. Tocca una stanza sulla mappa per sapere come arrivarci.</p>
+    </div>
+
+    <section class="sezione">
+      <div class="griglia">
+        <a class="scheda" href={mappa('Via Archirafi 34, Palermo')} target="_blank" rel="noopener">
+          <div class="scheda-icona">🏛️</div>
+          <h3>Edificio 34 · DMI</h3>
+          <p>Via Archirafi 34 · Aule 1–7, laboratori, biblioteca. Apri in Maps ↗</p>
+        </a>
+        <a class="scheda" href={mappa('Ex Consorzio Agrario, Via Archirafi 11, Palermo')} target="_blank" rel="noopener">
+          <div class="scheda-icona">🏗️</div>
+          <h3>Ex Consorzio Agrario</h3>
+          <p>Via Archirafi 11 · Aula Magna, Lab. Informatici C1 e C2. Apri in Maps ↗</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="sezione mappa-sezione">
+      <h2 class="titolo-sezione">Edificio 34 · piano terra</h2>
+      <div class="mappa-layout">
+        <div class="mappa-scorri">
+          <svg class="piantina" viewBox="150 40 1420 1440" role="img" aria-labelledby="titolo-piantina" id="piantina">
+            <title id="titolo-piantina">Piantina del piano terra dell'edificio 34 e del cortile interno</title>
+            <!-- cortile -->
+            <rect class="cortile" x="170" y="70" width="1380" height="520" rx="18" />
+            <text class="etichetta-mano" x="640" y="540" text-anchor="middle">cortile interno</text>
+            <path class="percorso" d="M862 700 V420 M862 420 H435 M862 420 V210 M862 420 H1215" />
+            <rect class="uscita" x="810" y="696" width="105" height="34" />
+
+            <!-- gradini e strada -->
+            <rect class="gradini" x="795" y="1270" width="150" height="42" />
+            <line class="strada" x1="170" y1="1400" x2="830" y2="1400" />
+            <line class="strada" x1="910" y1="1400" x2="1550" y2="1400" />
+            <path class="percorso" d="M870 1395 V1318" />
+            <text class="etichetta-strada" x="870" y="1450" text-anchor="middle">VIA ARCHIRAFI</text>
+            <g class="sei-qui" transform="translate(870 1350)">
+              <circle r="20" />
+              <text y="8" text-anchor="middle">↑</text>
+            </g>
+
+            {STANZE.map((s) => {
+              const { cx, cy } = centro(s);
+              const numero = s.tipo === 'aula';
+              const attiva = cliccabili.includes(s);
+              return (
+                <g
+                  class={`stanza tipo-${s.tipo}${attiva ? ' attiva' : ''}`}
+                  data-id={s.id}
+                  tabindex={attiva ? 0 : undefined}
+                  role={attiva ? 'button' : undefined}
+                  aria-label={attiva ? s.nome : undefined}
+                >
+                  <rect x={s.x} y={s.y} width={s.w} height={s.h} />
+                  {numero && <text class="num-aula" x={cx} y={cy + 4} text-anchor="middle">{s.breve}</text>}
+                  {numero && <text class="sotto-aula" x={cx} y={cy + 48} text-anchor="middle">AULA</text>}
+                  {!numero && s.breve && (
+                    s.w < 120 && s.breve.length > 4
+                      ? <text class="nome-stanza" x={cx} y={cy} text-anchor="middle" dominant-baseline="middle" transform={`rotate(-90 ${cx} ${cy})`}>{s.breve}</text>
+                      : <text class="nome-stanza" x={cx} y={cy + 10} text-anchor="middle">{s.breve}</text>
+                  )}
+                </g>
+              );
+            })}
+          </svg>
+        </div>
+
+        <aside class="mappa-info" id="mappa-info" aria-live="polite" data-info={JSON.stringify(info)}>
+          <p class="mappa-info-edificio" id="info-edificio">Edificio 34 · Via Archirafi 34</p>
+          <h3 id="info-nome">Tocca una stanza</h3>
+          <p id="info-dove">Entri da via Archirafi (la freccia in basso). Il corridoio attraversa tutto il piano terra; dietro le scale c'è l'uscita verso il cortile con i laboratori B e C.</p>
+          <ul class="legenda">
+            <li><span class="quad tipo-aula"></span> Aule</li>
+            <li><span class="quad tipo-lab"></span> Laboratori</li>
+            <li><span class="quad tipo-studio"></span> Studio</li>
+            <li><span class="quad tipo-servizio"></span> Servizi</li>
+          </ul>
+          <p class="nota-orari" style="margin-top: 12px;">Schema indicativo, non in scala.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="sezione" style="padding-bottom: 60px;">
+      <h2 class="titolo-sezione">Tutte le aule</h2>
+      <div class="gruppo-laurea">
+        <h3 class="anno"><span class="pillola piena">Edificio 34 · Via Archirafi 34</span></h3>
+        <div class="griglia elenco-aule">
+          {elenco34.map((s) => (
+            <a class="scheda voce-aula" href={`#${s.id}`} data-id={s.id}>
+              <h3>{s.nome}</h3>
+              <p>{s.dove}</p>
+            </a>
+          ))}
+          {ALTRE_AULE.filter((a) => a.edificio === 'Edificio 34').map((a) => (
+            <a class="scheda voce-aula" href={`#${a.id}`} data-id={a.id} id={a.id}>
+              <h3>{a.nome}</h3>
+              <p>{a.dove}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+      <div class="gruppo-laurea">
+        <h3 class="anno"><span class="pillola piena">Ex Consorzio Agrario · Via Archirafi 11</span></h3>
+        <div class="griglia elenco-aule">
+          {ALTRE_AULE.filter((a) => a.edificio !== 'Edificio 34').map((a) => (
+            <a class="scheda voce-aula" href={`#${a.id}`} data-id={a.id} id={a.id}>
+              <h3>{a.nome}</h3>
+              <p>{a.dove}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  const pannello = document.getElementById('mappa-info');
+  const info = JSON.parse(pannello?.dataset.info ?? '{}') as Record<string, { nome: string; dove: string; edificio: string }>;
+  const scrivi = (id: string, testo: string) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = testo;
+  };
+
+  function seleziona(id: string, scorri: boolean) {
+    const voce = info[id];
+    if (!voce) return;
+    document.querySelectorAll('.stanza.selezionata, .voce-aula.selezionata').forEach((e) => e.classList.remove('selezionata'));
+    const stanze = document.querySelectorAll<SVGGElement>(`.stanza[data-id="${id}"]`);
+    stanze.forEach((s) => s.classList.add('selezionata'));
+    document.querySelectorAll(`.voce-aula[data-id="${id}"]`).forEach((e) => e.classList.add('selezionata'));
+    scrivi('info-edificio', voce.edificio);
+    scrivi('info-nome', voce.nome);
+    scrivi('info-dove', voce.dove);
+    if (!scorri) return;
+    if (stanze.length) {
+      document.getElementById('piantina')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const contenitore = document.querySelector<HTMLElement>('.mappa-scorri');
+      const r = stanze[0].getBoundingClientRect();
+      const c = contenitore?.getBoundingClientRect();
+      if (contenitore && c) contenitore.scrollLeft += r.left + r.width / 2 - (c.left + c.width / 2);
+    } else {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  document.querySelectorAll<SVGGElement>('.stanza.attiva').forEach((g) => {
+    const vai = () => {
+      const id = g.dataset.id ?? '';
+      history.replaceState(null, '', `#${id}`);
+      seleziona(id, false);
+    };
+    g.addEventListener('click', vai);
+    g.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); vai(); }
+    });
+  });
+
+  document.querySelectorAll<HTMLAnchorElement>('.voce-aula').forEach((a) =>
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const id = a.dataset.id ?? '';
+      history.replaceState(null, '', `#${id}`);
+      seleziona(id, true);
+    })
+  );
+
+  const daIndirizzo = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id) seleziona(id, true);
+  };
+  window.addEventListener('hashchange', daIndirizzo);
+  daIndirizzo();
+</script>

@@ -52,6 +52,7 @@ const json = JSON.stringify(dati).replace(/</g, '\\u003c');
 </Base>
 
 <script>
+  import { idAula } from '../data/aule';
   interface Lezione { anno: number; giorno: string; inizio: string; fine: string; insegnamento: string; cfu: number | null; docente: string; aula: string }
   interface Settimana { dal: string; lezioni: Lezione[] }
   interface Corso { id: string; nome: string; tipo: string; anni: number[]; settimane: Settimana[] }
@@ -81,6 +82,18 @@ const json = JSON.stringify(dati).replace(/</g, '\\u003c');
     if (testo !== undefined) e.textContent = testo;
     return e;
   };
+
+  function luogo(aula: string) {
+    const span = crea('span', 'lezione-aula', '📍 ');
+    const id = idAula(aula);
+    if (id) {
+      const link = crea('a', '', aula) as HTMLAnchorElement;
+      link.href = `/aule/#${id}`;
+      link.title = 'Dove si trova';
+      span.append(link);
+    } else span.append(aula);
+    return span;
+  }
 
   let stato = { corso: dati.corsi[0]?.id ?? '', anno: 1, settimana: 0 };
 
@@ -161,7 +174,7 @@ const json = JSON.stringify(dati).replace(/</g, '\\u003c');
           crea('span', 'lezione-nome', l.insegnamento.split(' - Mod. ')[0]),
           ...(l.insegnamento.includes(' - Mod. ') ? [crea('span', 'lezione-modulo', `Modulo: ${l.insegnamento.split(' - Mod. ')[1]}`)] : []),
           crea('span', 'lezione-docente', l.docente + (l.cfu ? ` · ${l.cfu} CFU` : '')),
-          crea('span', 'lezione-aula', `📍 ${l.aula}`)
+          luogo(l.aula)
         );
         col.append(card);
       }

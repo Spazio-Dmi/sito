@@ -265,3 +265,54 @@ a.scheda:hover { color: var(--nero); transform: translate(-3px, -3px); box-shado
   .tabella-orari .fascia + .fascia::before { content: none; }
   .tabella-orari th, .tabella-orari td { padding: 10px 8px; }
 }
+
+/* ---------- Mappa delle aule ---------- */
+.mappa-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: start; }
+.mappa-scorri { background: var(--bianco); border: var(--bordo); overflow-x: auto; }
+.piantina { display: block; width: 100%; min-width: 640px; height: auto; font-family: 'Montserrat', system-ui, sans-serif; }
+.piantina .cortile { fill: #f7f3f8; stroke: var(--nero); stroke-width: 3; stroke-dasharray: 14 10; }
+.piantina .etichetta-mano { font-family: 'Caveat', cursive; font-weight: 700; font-size: 64px; fill: var(--accento); }
+.piantina .percorso { fill: none; stroke: var(--accento); stroke-width: 6; stroke-dasharray: 2 14; stroke-linecap: round; }
+.piantina .uscita, .piantina .gradini { fill: var(--bianco); stroke: var(--nero); stroke-width: 3; }
+.piantina .strada { stroke: var(--nero); stroke-width: 5; }
+.piantina .etichetta-strada { font-weight: 800; font-size: 30px; letter-spacing: 6px; fill: var(--nero); }
+.piantina .sei-qui circle { fill: var(--accento); }
+.piantina .sei-qui text { fill: var(--bianco); font-weight: 800; font-size: 26px; }
+.piantina .stanza rect { stroke: var(--nero); stroke-width: 5; transition: fill .15s; }
+.piantina .tipo-aula rect { fill: var(--accento-chiaro); }
+.piantina .tipo-lab rect { fill: #e9d3ea; }
+.piantina .tipo-studio rect { fill: #fff1cc; }
+.piantina .tipo-servizio rect { fill: #ececec; }
+.piantina .tipo-passaggio rect { fill: var(--bianco); }
+.piantina .num-aula { font-family: 'Anton', Impact, sans-serif; font-size: 96px; fill: var(--accento); }
+.piantina .sotto-aula { font-weight: 800; font-size: 24px; letter-spacing: 4px; fill: var(--nero); }
+.piantina .nome-stanza { font-weight: 800; font-size: 26px; letter-spacing: 1px; fill: var(--nero); }
+.piantina .stanza text { pointer-events: none; }
+.piantina .stanza.attiva { cursor: pointer; }
+.piantina .stanza.attiva:hover rect, .piantina .stanza.attiva:focus-visible rect { fill: #d9b6d6; }
+.piantina .stanza:focus { outline: none; }
+.piantina .stanza.selezionata rect { fill: var(--accento); }
+.piantina .stanza.selezionata text { fill: var(--bianco); }
+
+.mappa-info { background: var(--nero); color: var(--bianco); border-radius: 24px 24px 24px 8px; box-shadow: 10px 10px 0 var(--accento); padding: 24px; position: sticky; top: 90px; }
+.mappa-info h3 { margin: 6px 0 8px; font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: 2.2rem; line-height: 1; text-transform: uppercase; }
+.mappa-info p { margin: 0; font-weight: 600; }
+.mappa-info .nota-orari { color: #bdb6c2; }
+.mappa-info-edificio { font-size: 0.75rem; font-weight: 800 !important; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.75; }
+.legenda { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-weight: 700; font-size: 0.85rem; }
+.legenda li { display: flex; align-items: center; gap: 8px; }
+.quad { width: 18px; height: 18px; border: 2px solid var(--bianco); flex: none; }
+.quad.tipo-aula { background: var(--accento-chiaro); }
+.quad.tipo-lab { background: #e9d3ea; }
+.quad.tipo-studio { background: #fff1cc; }
+.quad.tipo-servizio { background: #ececec; }
+.voce-aula.selezionata { box-shadow: 8px 8px 0 var(--accento); transform: translate(-3px, -3px); }
+.voce-aula h3 { font-size: 1.05rem; }
+.voce-aula p { font-size: 0.88rem; }
+.lezione-aula a { color: inherit; text-decoration: underline; text-decoration-color: var(--accento); text-underline-offset: 3px; }
+.lezione-aula a:hover { color: var(--accento); }
+
+@media (max-width: 900px) {
+  .mappa-layout { grid-template-columns: 1fr; }
+  .mappa-info { position: static; order: -1; }
+}
