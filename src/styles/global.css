@@ -320,3 +320,57 @@ a.scheda:hover { color: var(--nero); transform: translate(-3px, -3px); box-shado
 .piantina .tipo-ufficio rect { fill: #f4f2f5; stroke-dasharray: none; }
 .piantina .tipo-ufficio text { fill: #8a8290; }
 .quad.tipo-ufficio { background: #f4f2f5; }
+
+/* ---------- Orari: scelta del corso ---------- */
+a.chip { text-decoration: none; }
+.chip.scelto { background: var(--accento); border-color: var(--accento); color: var(--bianco); }
+.griglia-corsi { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+.scheda-corso { display: flex; flex-direction: column; gap: 16px; }
+.scheda-corso-testa { display: flex; gap: 14px; align-items: center; }
+.scheda-corso-testa .scheda-icona { margin: 0; width: 52px; height: 52px; border-radius: 50%; background: var(--accento-chiaro); display: grid; place-items: center; font-size: 1.5rem; flex: none; font-weight: 800; color: var(--accento); }
+.scheda-corso h3 { margin: 0; }
+.scheda-corso p { margin: 0; font-size: 0.85rem; }
+.anni-link { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.riprendi { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; text-decoration: none; background: var(--nero); color: var(--bianco); border-radius: 999px; padding: 14px 24px; box-shadow: 6px 6px 0 var(--accento); font-weight: 800; margin: 18px 0 4px; max-width: max-content; }
+.riprendi[hidden] { display: none; }
+.riprendi:hover { color: var(--bianco); transform: translate(-2px, -2px); }
+.riprendi-etichetta { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.75; }
+
+/* ---------- Orari: pagina del corso ---------- */
+.indietro { display: inline-block; font-weight: 800; text-decoration: none; margin-bottom: 8px; }
+.titolo-corso { font-size: clamp(2.4rem, 7vw, 4.6rem) !important; }
+.oggi-box { display: flex; flex-direction: column; gap: 12px; }
+.oggi-etichetta { margin: 0; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.8; }
+.oggi-giorno { margin: 0 0 4px; font-family: 'Anton', Impact, sans-serif; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1; text-transform: uppercase; }
+.oggi-vuoto { margin: 0; font-weight: 600; }
+.oggi-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.oggi-lista .lez { background: var(--bianco); color: var(--nero); border-radius: 12px; border-top: none; }
+.oggi-lista .lez.passata { opacity: 0.45; }
+.oggi-lista .lez.in-corso { outline: 4px solid #f0c7ea; }
+.oggi-lista .lez .pillola { align-self: flex-start; font-size: 0.6rem; padding: 2px 8px; margin-bottom: 2px; }
+
+.lez { position: relative; padding: 12px 12px 12px 18px; display: flex; flex-direction: column; gap: 4px; border-top: 2px dashed var(--puntini); }
+.lez::before { content: ''; position: absolute; left: 0; top: 10px; bottom: 10px; width: 6px; border-radius: 3px; background: var(--colore, var(--accento)); }
+.giorno-testa + .lez { border-top: none; }
+.lez-ora { font-family: 'Anton', Impact, sans-serif; font-size: 1.2rem; line-height: 1.1; color: var(--colore, var(--accento)); white-space: nowrap; }
+.lez-nome { font-weight: 800; line-height: 1.25; font-size: 0.95rem; overflow-wrap: anywhere; }
+.lez-aula { font-weight: 600; font-size: 0.8rem; color: var(--grigio); text-decoration: none; }
+a.lez-aula { text-decoration: underline; text-decoration-color: var(--colore, var(--accento)); text-underline-offset: 3px; }
+a.lez-aula:hover { color: var(--accento); }
+.giorno.vuoto .nessuna { padding: 12px; }
+
+.legenda-materie { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.materia { background: var(--bianco); border: 3px solid var(--nero); border-left: 12px solid var(--colore); padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
+.materia-nome { font-weight: 800; line-height: 1.25; }
+.materia-modulo { font-size: 0.8rem; font-style: italic; font-weight: 600; }
+.materia-info { font-size: 0.82rem; font-weight: 600; color: var(--grigio); }
+
+@media (max-width: 600px) {
+  .giorno.vuoto { display: none; }
+  .settimana-nav .settimana-etichetta { order: -1; flex-basis: 100%; }
+  .riprendi { border-radius: 20px; }
+}
+.box-nero .oggi-lista a.lez-aula { color: var(--grigio); }
+.box-nero .oggi-lista a.lez-aula:hover { color: var(--accento); }
+.scheda-corso .chip { min-height: 40px; padding: 6px 14px; }
+@media (max-width: 600px) { .titolo-pagina .anni-link .pillola { display: none; } }

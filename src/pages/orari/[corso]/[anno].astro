@@ -1,0 +1,226 @@
+---
+import Base from '../../../layouts/Base.astro';
+import dati from '../../../data/orari.json';
+
+export function getStaticPaths() {
+  return dati.corsi.flatMap((c) => c.anni.map((a) => ({ params: { corso: c.id, anno: String(a) }, props: { corso: c, anno: a } })));
+}
+
+type Corso = (typeof dati.corsi)[number];
+const { corso, anno } = Astro.props as { corso: Corso; anno: number };
+
+// Un colore per ogni materia
+const PALETTE = ['#74226C', '#0F7B78', '#D9622B', '#2F5DA8', '#3C8D3F', '#B0761C', '#C2417A', '#5B5B9A', '#6E6E6E'];
+const GIORNI = ['LUN', 'MAR', 'MER', 'GIO', 'VEN'];
+const chiave = (l: { insegnamento: string; docente: string }) => `${l.insegnamento}|${l.docente}`;
+
+const viste = new Map<string, { nome: string; modulo: string; docente: string; cfu: number | null }>();
+for (const s of corso.settimane) {
+  for (const l of s.lezioni) {
+    if (l.anno !== anno || viste.has(chiave(l))) continue;
+    const [nome, modulo = ''] = l.insegnamento.split(' - Mod. ');
+    viste.set(chiave(l), { nome, modulo, docente: l.docente, cfu: l.cfu });
+  }
+}
+const chiavi = [...viste.keys()].sort((a, b) => viste.get(a)!.nome.localeCompare(viste.get(b)!.nome));
+const materie = chiavi.map((k, i) => ({ ...viste.get(k)!, colore: PALETTE[i % PALETTE.length] }));
+const indice = new Map(chiavi.map((k, i) => [k, i]));
+
+// Dati compatti per il browser: [giorno, inizio, fine, materia, aula]
+const settimane = corso.settimane.map((s) => ({
+  dal: s.dal,
+  l: s.lezioni
+    .filter((l) => l.anno === anno && GIORNI.includes(l.giorno))
+    .map((l) => [GIORNI.indexOf(l.giorno), l.inizio, l.fine, indice.get(chiave(l))!, l.aula]),
+}));
+
+const json = JSON.stringify({ materie, settimane }).replace(/</g, '\\u003c');
+const titolo = `${corso.nome} · ${anno}° anno`;
+const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+
+<Base titolo={`Orari ${titolo}`} descrizione={`Orario delle lezioni di ${corso.nome} (laurea ${corso.tipo.toLowerCase()}), ${anno}° anno.`}>
+  <div class="contenitore" data-titolo={titolo} id="pagina-orario">
+    <div class="titolo-pagina">
+      <a class="indietro" href="/orari/">← Tutti i corsi</a>
+      <h1 class="titolo-corso">{corso.nome}</h1>
+      <div class="anni-link" style="margin-top: 14px;">
+        <span class="pillola">Laurea {corso.tipo.toLowerCase()}</span>
+        {corso.anni.map((a) => (
+          <a class={`chip${a === anno ? ' scelto' : ''}`} href={`/orari/${corso.id}/${a}/`} aria-current={a === anno ? 'page' : undefined}>{a}° anno</a>
+        ))}
+      </div>
+    </div>
+
+    <section class="sezione">
+      <div class="box-nero oggi-box" id="oggi-box">
+        <p class="oggi-etichetta" id="oggi-etichetta">Oggi</p>
+        <div id="oggi-contenuto"><p>Caricamento…</p></div>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <div class="settimana-nav">
+        <button type="button" class="freccia" id="sett-prec" aria-label="Settimana precedente">←</button>
+        <div class="settimana-etichetta">
+          <span class="settimana-sotto">Settimana</span>
+          <span class="settimana-titolo" id="sett-titolo"></span>
+        </div>
+        <button type="button" class="freccia" id="sett-succ" aria-label="Settimana successiva">→</button>
+        <button type="button" class="bottone chiaro bottone-piccolo" id="sett-oggi">Questa settimana</button>
+      </div>
+      <div class="griglia-settimana" id="griglia-settimana">
+        <noscript><p class="avviso">Per vedere gli orari serve JavaScript attivo nel browser.</p></noscript>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <h2 class="titolo-sezione">Materie</h2>
+      <div class="legenda-materie">
+        {materie.map((m) => (
+          <div class="materia" style={`--colore: ${m.colore}`}>
+            <span class="materia-nome">{m.nome}</span>
+            {m.modulo && <span class="materia-modulo">Modulo: {m.modulo}</span>}
+            <span class="materia-info">{m.docente}{m.cfu ? ` · ${m.cfu} CFU` : ''}</span>
+          </div>
+        ))}
+      </div>
+      <p class="nota-orari" style="margin-bottom: 40px;">
+        Dati presi dai calendari ufficiali delle lezioni UniPa, aggiornati al {aggiornato}. In caso di dubbi fa sempre fede il sito ufficiale del corso di laurea.
+      </p>
+    </section>
+  </div>
+
+  <script type="application/json" id="dati-orario" set:html={json} />
+</Base>
+
+<script>
+  import { idAula } from '../../../data/aule';
+
+  type Lez = [number, string, string, number, string];
+  interface Materia { nome: string; modulo: string; docente: string; cfu: number | null; colore: string }
+  const el = document.getElementById('dati-orario');
+  const { materie, settimane } = JSON.parse(el?.textContent ?? '{"materie":[],"settimane":[]}') as { materie: Materia[]; settimane: { dal: string; l: Lez[] }[] };
+  const NOMI = ['Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì'];
+
+  const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const lunediDi = (s: string) => { const d = new Date(s + 'T12:00:00'); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return d; };
+  const piu = (d: Date, n: number) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+  const fmt = (d: Date, o: Intl.DateTimeFormatOptions) => d.toLocaleDateString('it-IT', o);
+  const crea = (tag: string, classe?: string, testo?: string) => {
+    const e = document.createElement(tag);
+    if (classe) e.className = classe;
+    if (testo !== undefined) e.textContent = testo;
+    return e;
+  };
+
+  function luogo(aula: string) {
+    const id = idAula(aula);
+    if (!id) return crea('span', 'lez-aula', `📍 ${aula}`);
+    const a = crea('a', 'lez-aula', `📍 ${aula}`) as HTMLAnchorElement;
+    a.href = `/aule/#${id}`;
+    a.title = 'Dove si trova';
+    return a;
+  }
+
+  function scheda(l: Lez) {
+    const m = materie[l[3]];
+    const card = crea('div', 'lez');
+    card.style.setProperty('--colore', m.colore);
+    card.append(crea('span', 'lez-ora', `${l[1]} – ${l[2]}`), crea('span', 'lez-nome', m.nome), luogo(l[4]));
+    return card;
+  }
+
+  // tutte le lezioni con la loro data, in ordine
+  const tutte = settimane.flatMap((s) => {
+    const lun = lunediDi(s.dal);
+    return s.l.map((l) => ({ data: piu(lun, l[0]), l }));
+  }).sort((a, b) => (iso(a.data) + a.l[1]).localeCompare(iso(b.data) + b.l[1]));
+
+  // ---- riquadro "Oggi" ----
+  function disegnaOggi() {
+    const ora = new Date();
+    const oggi = iso(ora);
+    const hhmm = `${String(ora.getHours()).padStart(2, '0')}:${String(ora.getMinutes()).padStart(2, '0')}`;
+    const etichetta = document.getElementById('oggi-etichetta')!;
+    const box = document.getElementById('oggi-contenuto')!;
+    box.replaceChildren();
+    const diOggi = tutte.filter((x) => iso(x.data) === oggi);
+    const rimaste = diOggi.filter((x) => x.l[2] > hhmm);
+
+    if (rimaste.length) {
+      etichetta.textContent = `Oggi · ${fmt(ora, { weekday: 'long', day: 'numeric', month: 'long' })}`;
+      const lista = crea('div', 'oggi-lista');
+      for (const x of diOggi) {
+        const riga = scheda(x.l);
+        if (x.l[2] <= hhmm) riga.classList.add('passata');
+        else if (x.l[1] <= hhmm) { riga.classList.add('in-corso'); riga.prepend(crea('span', 'pillola piena', 'In corso')); }
+        lista.append(riga);
+      }
+      box.append(lista);
+      return;
+    }
+    const prossima = tutte.find((x) => iso(x.data) > oggi);
+    if (!prossima) {
+      etichetta.textContent = 'Oggi';
+      box.append(crea('p', 'oggi-vuoto', 'Non ci sono altre lezioni in calendario per questo periodo.'));
+      return;
+    }
+    const giorno = iso(prossima.data);
+    etichetta.textContent = diOggi.length ? 'Per oggi le lezioni sono finite · Prossimo giorno di lezione' : 'Oggi niente lezioni · Prossimo giorno di lezione';
+    box.append(crea('p', 'oggi-giorno', fmt(prossima.data, { weekday: 'long', day: 'numeric', month: 'long' })));
+    const lista = crea('div', 'oggi-lista');
+    tutte.filter((x) => iso(x.data) === giorno).forEach((x) => lista.append(scheda(x.l)));
+    box.append(lista);
+  }
+
+  // ---- settimana ----
+  const griglia = document.getElementById('griglia-settimana')!;
+  const prec = document.getElementById('sett-prec') as HTMLButtonElement;
+  const succ = document.getElementById('sett-succ') as HTMLButtonElement;
+  const settimanaDiOggi = () => {
+    const oggi = iso(new Date());
+    let scelta = 0;
+    settimane.forEach((s, i) => { if (iso(lunediDi(s.dal)) <= oggi) scelta = i; });
+    return scelta;
+  };
+  let corrente = settimanaDiOggi();
+
+  function disegnaSettimana() {
+    const s = settimane[corrente];
+    prec.disabled = corrente === 0;
+    succ.disabled = corrente >= settimane.length - 1;
+    griglia.replaceChildren();
+    if (!s) return;
+    const lun = lunediDi(s.dal);
+    const ven = piu(lun, 4);
+    document.getElementById('sett-titolo')!.textContent = lun.getMonth() === ven.getMonth()
+      ? `${lun.getDate()} – ${fmt(ven, { day: 'numeric', month: 'long' })}`
+      : `${fmt(lun, { day: 'numeric', month: 'short' })} – ${fmt(ven, { day: 'numeric', month: 'short' })}`;
+    const oggi = iso(new Date());
+    NOMI.forEach((nome, i) => {
+      const data = piu(lun, i);
+      const col = crea('div', 'giorno');
+      const testa = crea('div', 'giorno-testa');
+      testa.append(crea('span', 'giorno-nome', nome), crea('span', 'giorno-data', fmt(data, { day: 'numeric', month: 'short' })));
+      if (iso(data) === oggi) { col.classList.add('oggi'); testa.append(crea('span', 'pillola piena', 'Oggi')); }
+      col.append(testa);
+      const lez = s.l.filter((l) => l[0] === i).sort((a, b) => a[1].localeCompare(b[1]));
+      if (!lez.length) { col.classList.add('vuoto'); col.append(crea('p', 'nessuna', 'Nessuna lezione')); }
+      lez.forEach((l) => col.append(scheda(l)));
+      griglia.append(col);
+    });
+  }
+
+  prec.addEventListener('click', () => { corrente--; disegnaSettimana(); });
+  succ.addEventListener('click', () => { corrente++; disegnaSettimana(); });
+  document.getElementById('sett-oggi')?.addEventListener('click', () => { corrente = settimanaDiOggi(); disegnaSettimana(); });
+
+  disegnaOggi();
+  disegnaSettimana();
+
+  try {
+    const titolo = document.getElementById('pagina-orario')?.dataset.titolo ?? '';
+    localStorage.setItem('orari-ultimo', JSON.stringify({ href: location.pathname, nome: titolo }));
+  } catch {}
+</script>
