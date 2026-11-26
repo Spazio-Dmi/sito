@@ -1,0 +1,17 @@
+---
+// Il "calendarietto" dei post: giorno della settimana, numero, mese.
+interface Props {
+  data: Date;
+}
+
+const { data } = Astro.props;
+const giorno = data.toLocaleDateString('it-IT', { weekday: 'long', timeZone: 'Europe/Rome' }).toUpperCase();
+const numero = data.toLocaleDateString('it-IT', { day: 'numeric', timeZone: 'Europe/Rome' });
+const mese = data.toLocaleDateString('it-IT', { month: 'long', timeZone: 'Europe/Rome' }).toUpperCase();
+---
+
+<div class="calendario" aria-label={data.toLocaleDateString('it-IT', { dateStyle: 'full', timeZone: 'Europe/Rome' })}>
+  <div class="giorno-sett">{giorno}</div>
+  <div class="numero">{numero}</div>
+  <div class="mese">{mese}</div>
+</div>

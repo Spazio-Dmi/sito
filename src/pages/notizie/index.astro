@@ -1,0 +1,28 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import SchedaNotizia from '../../components/SchedaNotizia.astro';
+
+const notizie = (await getCollection('notizie')).sort(
+  (a, b) => b.data.data.valueOf() - a.data.data.valueOf()
+);
+---
+
+<Base titolo="Notizie">
+  <div class="contenitore">
+    <div class="titolo-pagina">
+      <div class="informa"><span class="pallino"></span> Spazio DMI informa</div>
+      <h1>Notizie</h1>
+      <p>Avvisi, eventi e novità per gli studenti del DMI.</p>
+    </div>
+    <section class="sezione" style="padding-bottom: 60px;">
+      {notizie.length === 0 ? (
+        <p class="avviso">Ancora nessuna notizia pubblicata.</p>
+      ) : (
+        <div class="lista-notizie">
+          {notizie.map((n) => <SchedaNotizia notizia={n} />)}
+        </div>
+      )}
+    </section>
+  </div>
+</Base>

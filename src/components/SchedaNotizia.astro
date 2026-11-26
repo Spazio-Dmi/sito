@@ -1,0 +1,22 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Calendario from './Calendario.astro';
+
+interface Props {
+  notizia: CollectionEntry<'notizie'>;
+}
+
+const { notizia } = Astro.props;
+const { titolo, data, categoria, in_evidenza } = notizia.data;
+---
+
+<a class="scheda notizia" href={`/notizie/${notizia.id}/`}>
+  <Calendario data={data} />
+  <div class="testo">
+    <div class="etichette">
+      <span class="pillola">{categoria}</span>
+      {in_evidenza && <span class="pillola piena">Importante</span>}
+    </div>
+    <h3>{titolo}</h3>
+  </div>
+</a>

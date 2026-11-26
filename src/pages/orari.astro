@@ -1,0 +1,41 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const orari = (await getCollection('orari')).sort(
+  (a, b) => a.data.corso_di_laurea.localeCompare(b.data.corso_di_laurea) || a.data.anno - b.data.anno
+);
+
+const blocchi = await Promise.all(
+  orari.map(async (o) => ({ orario: o, Content: (await render(o)).Content }))
+);
+---
+
+<Base titolo="Orari">
+  <div class="contenitore">
+    <div class="titolo-pagina">
+      <div class="informa"><span class="pallino"></span> Spazio DMI informa</div>
+      <h1>Orari</h1>
+      <p>Orari delle lezioni. In caso di dubbi fa sempre fede il sito ufficiale UniPa.</p>
+    </div>
+    <section class="sezione" style="padding-bottom: 60px;">
+      {blocchi.length === 0 && <p class="avviso">Ancora nessun orario pubblicato.</p>}
+      {blocchi.map(({ orario, Content }) => (
+        <div class="blocco-orario" id={orario.id}>
+          <div class="etichette">
+            <span class="pillola piena">{orario.data.corso_di_laurea}</span>
+            <span class="pillola">{orario.data.anno}° anno</span>
+            <span class="aggiornato">aggiornato il {orario.data.aggiornato.toLocaleDateString('it-IT', { timeZone: 'Europe/Rome' })}</span>
+          </div>
+          <h2>{orario.data.titolo}</h2>
+          <div class="prosa">
+            <Content />
+          </div>
+          {orario.data.link_ufficiale && (
+            <p style="margin-top: 18px;"><a class="bottone chiaro" href={orario.data.link_ufficiale} target="_blank" rel="noopener">Orario ufficiale UniPa ↗</a></p>
+          )}
+        </div>
+      ))}
+    </section>
+  </div>
+</Base>

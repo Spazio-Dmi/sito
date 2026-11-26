@@ -1,0 +1,144 @@
+/* Stile ripreso dai post di Spazio DMI:
+   sfondo bianco a puntini, viola #74226C, nero #111,
+   titoli in Anton, testo in Montserrat, scritte "a mano" in Caveat. */
+
+:root {
+  --accento: #74226c;
+  --accento-scuro: #4f1749;
+  --accento-chiaro: #f6ebf4;
+  --nero: #111111;
+  --grigio: #55505a;
+  --bianco: #ffffff;
+  --puntini: #dcdcdc;
+  --bordo: 4px solid var(--nero);
+  --larghezza: 1100px;
+  font-family: 'Montserrat', system-ui, sans-serif;
+  color: var(--nero);
+  line-height: 1.6;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bianco);
+  background-image: radial-gradient(circle, var(--puntini) 1.3px, transparent 1.6px);
+  background-size: 18px 18px;
+}
+main { flex: 1; }
+a { color: var(--accento); }
+a:hover { color: var(--accento-scuro); }
+img { max-width: 100%; height: auto; }
+
+.contenitore { width: 100%; max-width: var(--larghezza); margin: 0 auto; padding: 0 20px; }
+
+.anton { font-family: 'Anton', Impact, sans-serif; font-weight: 400; letter-spacing: 0.01em; }
+.mano { font-family: 'Caveat', cursive; font-weight: 700; color: var(--accento); }
+
+/* ---------- Header ---------- */
+.header { background: var(--bianco); border-bottom: var(--bordo); position: sticky; top: 0; z-index: 10; }
+.header .contenitore { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.2rem; letter-spacing: 0.03em; color: var(--nero); text-decoration: none; }
+.logo:hover { color: var(--nero); }
+.pallino { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--accento); flex: none; }
+.nav { display: flex; gap: 8px; flex-wrap: wrap; }
+.nav a { text-decoration: none; color: var(--nero); padding: 6px 16px; border: 3px solid transparent; border-radius: 999px; font-weight: 800; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.nav a:hover { border-color: var(--nero); color: var(--nero); }
+.nav a.attivo { border-color: var(--nero); background: var(--nero); color: var(--bianco); }
+
+/* ---------- Elementi ricorrenti ---------- */
+.pillola { display: inline-block; padding: 4px 14px; border: 3px solid var(--nero); border-radius: 999px; background: var(--bianco); font-weight: 800; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap; }
+.pillola.piena { background: var(--accento); border-color: var(--accento); color: var(--bianco); }
+
+.informa { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 0.04em; }
+
+/* box nero con ombra viola, come nei post */
+.box-nero { background: var(--nero); color: var(--bianco); border-radius: 28px 28px 28px 8px; box-shadow: 10px 10px 0 var(--accento); padding: 28px 32px; }
+.box-nero a { color: #f0c7ea; }
+
+/* scheda bianca con bordo nero */
+.scheda { display: block; background: var(--bianco); border: var(--bordo); padding: 22px; text-decoration: none; color: var(--nero); transition: transform .12s, box-shadow .12s; }
+a.scheda:hover { color: var(--nero); transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--accento); }
+.scheda h3 { margin: 0 0 6px; font-size: 1.15rem; font-weight: 800; }
+.scheda p { margin: 0; color: var(--grigio); font-weight: 600; }
+
+/* calendarietto come nei post */
+.calendario { width: 92px; flex: none; border: var(--bordo); background: var(--bianco); display: flex; flex-direction: column; align-items: center; }
+.calendario .giorno-sett { align-self: stretch; background: var(--accento); color: var(--bianco); text-align: center; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.12em; padding: 4px 0; }
+.calendario .numero { font-family: 'Anton', Impact, sans-serif; font-size: 2.6rem; line-height: 1.15; }
+.calendario .mese { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.14em; padding-bottom: 8px; }
+
+.bottone { display: inline-block; background: var(--nero); color: var(--bianco); text-decoration: none; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.9rem; padding: 14px 24px; border-radius: 999px; box-shadow: 6px 6px 0 var(--accento); transition: transform .12s, box-shadow .12s; }
+.bottone:hover { color: var(--bianco); transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--accento); }
+.bottone.chiaro { background: var(--bianco); color: var(--nero); border: 3px solid var(--nero); }
+.bottone.chiaro:hover { color: var(--nero); }
+
+.avviso { border: 3px dashed var(--accento); background: var(--accento-chiaro); padding: 16px 20px; font-weight: 600; color: var(--accento-scuro); }
+
+/* ---------- Hero ---------- */
+.hero { padding: 56px 0 40px; }
+.hero h1 { margin: 22px 0 0; font-family: 'Anton', Impact, sans-serif; font-weight: 400; line-height: 0.92; font-size: clamp(3.6rem, 12vw, 8.5rem); }
+.hero h1 .viola { color: var(--accento); }
+.hero .riga-titolo { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.hero .scritta-mano { font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 0.95; transform: rotate(-7deg); display: inline-block; }
+.hero .sottotitolo { margin: 18px 0 0; font-size: clamp(1.05rem, 2.2vw, 1.35rem); font-weight: 700; max-width: 640px; }
+
+/* ---------- Titoli di pagina ---------- */
+.titolo-pagina { padding: 44px 0 10px; }
+.titolo-pagina h1 { margin: 14px 0 4px; font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: clamp(3rem, 9vw, 5.5rem); line-height: 0.95; text-transform: uppercase; }
+.titolo-pagina p { margin: 6px 0 0; font-weight: 700; color: var(--grigio); }
+
+.sezione { padding: 30px 0; }
+.sezione > .contenitore > h2, .sezione h2.titolo-sezione { font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: 2.2rem; text-transform: uppercase; margin: 0 0 18px; }
+
+.griglia { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+.scheda-icona { font-size: 2rem; margin-bottom: 6px; }
+
+/* ---------- Notizie ---------- */
+.lista-notizie { display: flex; flex-direction: column; gap: 18px; }
+.notizia { display: flex; gap: 20px; align-items: center; }
+.notizia .testo { min-width: 0; }
+.notizia .etichette { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.notizia h3 { margin: 0; font-size: 1.2rem; font-weight: 800; line-height: 1.3; }
+
+.articolo { margin: 24px 0 56px; }
+.articolo .intestazione { display: flex; gap: 22px; align-items: center; margin-bottom: 26px; }
+.articolo h1 { margin: 10px 0 0; font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: clamp(2.2rem, 6vw, 3.8rem); line-height: 1; text-transform: uppercase; }
+.articolo .corpo { background: var(--bianco); border: var(--bordo); padding: 28px 32px; }
+
+/* testo scritto dai membri */
+.prosa { max-width: 760px; font-size: 1.05rem; font-weight: 500; }
+.prosa h2, .prosa h3 { font-weight: 800; }
+.prosa table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 0.95rem; display: block; overflow-x: auto; }
+.prosa th, .prosa td { border: 2px solid var(--nero); padding: 8px 12px; text-align: left; }
+.prosa th { background: var(--nero); color: var(--bianco); font-weight: 800; letter-spacing: 0.04em; }
+.prosa tr:nth-child(even) td { background: var(--accento-chiaro); }
+
+/* ---------- Appunti ---------- */
+.ricerca { width: 100%; max-width: 440px; padding: 14px 20px; border: var(--bordo); border-radius: 999px; font: inherit; font-weight: 600; margin: 18px 0 30px; background: var(--bianco); }
+.ricerca:focus { outline: none; box-shadow: 6px 6px 0 var(--accento); }
+.gruppo-laurea { margin-bottom: 40px; }
+.gruppo-laurea > h2 { font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: 2rem; text-transform: uppercase; margin: 0 0 6px; }
+.gruppo-anno h3.anno { margin: 20px 0 12px; }
+
+/* ---------- Orari ---------- */
+.blocco-orario { background: var(--bianco); border: var(--bordo); padding: 26px 30px; margin-bottom: 28px; }
+.blocco-orario h2 { margin: 12px 0 10px; font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: 2rem; text-transform: uppercase; line-height: 1; }
+.blocco-orario .etichette { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.blocco-orario .aggiornato { font-size: 0.85rem; font-weight: 600; color: var(--grigio); }
+
+/* ---------- Footer ---------- */
+.footer { background: var(--nero); color: var(--bianco); padding: 28px 0; font-weight: 600; font-size: 0.9rem; }
+.footer .contenitore { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center; }
+.footer .mano { color: #e3a9db; font-size: 1.5rem; }
+
+@media (max-width: 600px) {
+  .articolo .corpo, .blocco-orario { padding: 20px; }
+  .calendario { width: 76px; }
+  .calendario .numero { font-size: 2.1rem; }
+  .box-nero { padding: 22px; }
+}

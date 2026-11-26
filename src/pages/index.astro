@@ -1,0 +1,70 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import SchedaNotizia from '../components/SchedaNotizia.astro';
+
+const notizie = (await getCollection('notizie'))
+  .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf())
+  .slice(0, 3);
+---
+
+<Base>
+  <section class="hero">
+    <div class="contenitore">
+      <div class="informa"><span class="pallino"></span> Spazio DMI informa</div>
+      <h1>
+        <span style="display:block">SPAZIO</span>
+        <span class="riga-titolo">
+          <span class="viola">DMI</span>
+          <span class="scritta-mano">fatto da<br />studenti!</span>
+        </span>
+      </h1>
+      <p class="sottotitolo">Notizie, orari e appunti per chi studia al Dipartimento di Matematica e Informatica.</p>
+    </div>
+  </section>
+
+  <section class="sezione">
+    <div class="contenitore">
+      <div class="griglia">
+        <a class="scheda" href="/notizie/">
+          <div class="scheda-icona">📣</div>
+          <h3>Notizie</h3>
+          <p>Avvisi, eventi e novità dal dipartimento e dall'associazione.</p>
+        </a>
+        <a class="scheda" href="/orari/">
+          <div class="scheda-icona">🗓️</div>
+          <h3>Orari</h3>
+          <p>Gli orari delle lezioni per corso di laurea e anno.</p>
+        </a>
+        <a class="scheda" href="/appunti/">
+          <div class="scheda-icona">📚</div>
+          <h3>Appunti</h3>
+          <p>Appunti e materiali condivisi, organizzati per corso.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sezione">
+    <div class="contenitore">
+      <h2>Ultime notizie</h2>
+      {notizie.length === 0 ? (
+        <p class="avviso">Ancora nessuna notizia pubblicata.</p>
+      ) : (
+        <div class="lista-notizie">
+          {notizie.map((n) => <SchedaNotizia notizia={n} />)}
+        </div>
+      )}
+      <p style="margin-top: 28px;"><a class="bottone" href="/notizie/">Tutte le notizie →</a></p>
+    </div>
+  </section>
+
+  <section class="sezione" style="padding-bottom: 60px;">
+    <div class="contenitore">
+      <div class="box-nero">
+        <p style="margin:0; font-size:0.8rem; font-weight:800; letter-spacing:0.14em; opacity:0.8;">VUOI CONTRIBUIRE?</p>
+        <p style="margin:8px 0 0; font-size:1.2rem; font-weight:600;">Hai appunti da condividere o una notizia da segnalare? Scrivi a <strong>Spazio DMI</strong>: li pubblichiamo noi.</p>
+      </div>
+    </div>
+  </section>
+</Base>

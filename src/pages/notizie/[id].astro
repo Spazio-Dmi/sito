@@ -1,0 +1,41 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Calendario from '../../components/Calendario.astro';
+
+export async function getStaticPaths() {
+  const notizie = await getCollection('notizie');
+  return notizie.map((notizia) => ({
+    params: { id: notizia.id },
+    props: { notizia },
+  }));
+}
+
+const { notizia } = Astro.props;
+const { Content } = await render(notizia);
+const { titolo, data, autore, categoria, in_evidenza } = notizia.data;
+---
+
+<Base titolo={titolo}>
+  <div class="contenitore">
+    <article class="articolo">
+      <div class="titolo-pagina" style="padding-bottom: 0;">
+        <div class="informa"><span class="pallino"></span> {autore} informa</div>
+      </div>
+      <div class="intestazione" style="margin-top: 18px;">
+        <Calendario data={data} />
+        <div>
+          <span class="pillola">{categoria}</span>
+          {in_evidenza && <span class="pillola piena">Importante</span>}
+          <h1>{titolo}</h1>
+        </div>
+      </div>
+      <div class="corpo">
+        <div class="prosa">
+          <Content />
+        </div>
+      </div>
+      <p style="margin-top: 28px;"><a class="bottone chiaro" href="/notizie/">← Tutte le notizie</a></p>
+    </article>
+  </div>
+</Base>

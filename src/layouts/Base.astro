@@ -1,0 +1,67 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  titolo?: string;
+  descrizione?: string;
+}
+
+const { titolo, descrizione = 'Notizie, orari e appunti per gli studenti del Dipartimento di Matematica e Informatica.' } = Astro.props;
+const titoloCompleto = titolo ? `${titolo} · Spazio DMI` : 'Spazio DMI';
+const percorso = Astro.url.pathname;
+
+const voci = [
+  { href: '/', testo: 'Home' },
+  { href: '/notizie/', testo: 'Notizie' },
+  { href: '/orari/', testo: 'Orari' },
+  { href: '/appunti/', testo: 'Appunti' },
+];
+
+function attivo(href: string) {
+  if (href === '/') return percorso === '/';
+  return percorso.startsWith(href.replace(/\/$/, ''));
+}
+---
+
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{titoloCompleto}</title>
+    <meta name="description" content={descrizione} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&display=swap"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="contenitore">
+        <a href="/" class="logo">
+          <span class="pallino"></span>
+          Spazio DMI
+        </a>
+        <nav class="nav">
+          {voci.map((v) => (
+            <a href={v.href} class={attivo(v.href) ? 'attivo' : ''}>{v.testo}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="footer">
+      <div class="contenitore">
+        <span>© {new Date().getFullYear()} Spazio DMI · Dipartimento di Matematica e Informatica</span>
+        <span class="mano">fatto da studenti, per studenti</span>
+      </div>
+    </footer>
+  </body>
+</html>
