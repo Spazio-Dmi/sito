@@ -28,9 +28,13 @@ function attivo(href: string) {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>{titoloCompleto}</title>
     <meta name="description" content={descrizione} />
+    <meta property="og:title" content={titoloCompleto} />
+    <meta property="og:description" content={descrizione} />
+    <meta property="og:image" content={new URL('/logo.png', Astro.site ?? Astro.url).href} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -39,13 +43,17 @@ function attivo(href: string) {
     />
   </head>
   <body>
-    <header class="header">
+    <header class="header" id="header">
       <div class="contenitore">
         <a href="/" class="logo">
-          <span class="pallino"></span>
+          <img src="/logo.png" alt="" width="44" height="44" class="logo-img" />
           Spazio DMI
         </a>
-        <nav class="nav">
+        <button class="menu-bottone" id="menu-bottone" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
+          <span class="menu-icona" aria-hidden="true"><span></span><span></span><span></span></span>
+          Menu
+        </button>
+        <nav class="nav" id="menu">
           {voci.map((v) => (
             <a href={v.href} class={attivo(v.href) ? 'attivo' : ''}>{v.testo}</a>
           ))}
@@ -59,9 +67,22 @@ function attivo(href: string) {
 
     <footer class="footer">
       <div class="contenitore">
-        <span>© {new Date().getFullYear()} Spazio DMI · Dipartimento di Matematica e Informatica</span>
+        <span class="footer-logo">
+          <img src="/logo.png" alt="" width="40" height="40" class="logo-img" />
+          © {new Date().getFullYear()} Spazio DMI · Dipartimento di Matematica e Informatica
+        </span>
         <span class="mano">fatto da studenti, per studenti</span>
       </div>
     </footer>
+
+    <script>
+      const header = document.getElementById('header');
+      const bottone = document.getElementById('menu-bottone');
+      bottone?.addEventListener('click', () => {
+        const aperto = header?.classList.toggle('aperto') ?? false;
+        bottone.setAttribute('aria-expanded', String(aperto));
+        bottone.setAttribute('aria-label', aperto ? 'Chiudi il menu' : 'Apri il menu');
+      });
+    </script>
   </body>
 </html>

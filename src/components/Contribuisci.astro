@@ -1,0 +1,103 @@
+---
+import { WEB3FORMS_KEY } from '../config';
+---
+
+<div class="contribuisci">
+  <div class="contribuisci-testo">
+    <div class="informa"><span class="pallino"></span> Scrivici</div>
+    <h2>Vuoi contribuire?</h2>
+    <p>Hai appunti da condividere, una notizia da segnalare o hai trovato un errore nel sito? Scrivici qui: il messaggio arriva direttamente a Spazio DMI.</p>
+    <p class="mano">ti rispondiamo noi!</p>
+  </div>
+
+  <form class="modulo" id="modulo-contribuisci" data-chiave={WEB3FORMS_KEY} novalidate>
+    <label>
+      <span>Nome</span>
+      <input type="text" name="name" autocomplete="name" placeholder="Come ti chiami?" />
+    </label>
+    <label>
+      <span>Email <em>(per risponderti)</em></span>
+      <input type="email" name="email" autocomplete="email" placeholder="nome@esempio.it" required />
+    </label>
+    <label>
+      <span>Di cosa si tratta?</span>
+      <select name="tipo">
+        <option>Segnalazione</option>
+        <option>Ho degli appunti da condividere</option>
+        <option>Notizia o evento da pubblicare</option>
+        <option>Errore nel sito</option>
+        <option>Altro</option>
+      </select>
+    </label>
+    <label>
+      <span>Messaggio</span>
+      <textarea name="message" rows="5" placeholder="Scrivi qui… Se vuoi condividere degli appunti, incolla il link alla cartella (OneDrive, Drive…)" required></textarea>
+    </label>
+    <input type="checkbox" name="botcheck" class="trappola" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button type="submit" class="bottone">Invia</button>
+    <p class="esito" role="status" aria-live="polite"></p>
+  </form>
+</div>
+
+<script>
+  const modulo = document.getElementById('modulo-contribuisci') as HTMLFormElement | null;
+  if (modulo) {
+    const esito = modulo.querySelector('.esito') as HTMLElement;
+    const bottone = modulo.querySelector('button') as HTMLButtonElement;
+    const chiave = modulo.dataset.chiave ?? '';
+
+    const mostra = (testo: string, tipo: 'ok' | 'errore' | '') => {
+      esito.textContent = testo;
+      esito.className = `esito ${tipo}`;
+    };
+
+    if (!chiave) {
+      mostra('Il modulo non è ancora attivo. Torna presto!', 'errore');
+      bottone.disabled = true;
+    }
+
+    modulo.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!chiave) return;
+
+      const dati = new FormData(modulo);
+      const email = String(dati.get('email') ?? '').trim();
+      const messaggio = String(dati.get('message') ?? '').trim();
+      if (!email || !email.includes('@')) return mostra('Inserisci un indirizzo email valido.', 'errore');
+      if (!messaggio) return mostra('Scrivi un messaggio prima di inviare.', 'errore');
+      if (dati.get('botcheck')) return;
+
+      bottone.disabled = true;
+      bottone.textContent = 'Invio…';
+      mostra('', '');
+
+      try {
+        const risposta = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            access_key: chiave,
+            subject: `Sito Spazio DMI – ${dati.get('tipo')}`,
+            from_name: 'Sito Spazio DMI',
+            name: String(dati.get('name') ?? '').trim() || 'Anonimo',
+            email,
+            tipo: dati.get('tipo'),
+            message: messaggio,
+          }),
+        });
+        const json = await risposta.json();
+        if (json.success) {
+          modulo.reset();
+          mostra('Grazie! Il messaggio è arrivato a Spazio DMI. ✔', 'ok');
+        } else {
+          mostra('Qualcosa è andato storto. Riprova tra poco.', 'errore');
+        }
+      } catch {
+        mostra('Connessione non riuscita. Controlla internet e riprova.', 'errore');
+      } finally {
+        bottone.disabled = false;
+        bottone.textContent = 'Invia';
+      }
+    });
+  }
+</script>

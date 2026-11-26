@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import SchedaNotizia from '../components/SchedaNotizia.astro';
+import Contribuisci from '../components/Contribuisci.astro';
 
 const notizie = (await getCollection('notizie'))
   .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf())
@@ -11,14 +12,9 @@ const notizie = (await getCollection('notizie'))
 <Base>
   <section class="hero">
     <div class="contenitore">
-      <div class="informa"><span class="pallino"></span> Spazio DMI informa</div>
-      <h1>
-        <span style="display:block">SPAZIO</span>
-        <span class="riga-titolo">
-          <span class="viola">DMI</span>
-          <span class="scritta-mano">fatto da<br />studenti!</span>
-        </span>
-      </h1>
+      <img src="/logo.png" alt="Logo di Spazio DMI" width="220" height="220" class="hero-logo" />
+      <h1>SPAZIO <span class="viola">DMI</span></h1>
+      <p class="scritta-mano">fatto da studenti, per studenti!</p>
       <p class="sottotitolo">Notizie, orari e appunti per chi studia al Dipartimento di Matematica e Informatica.</p>
     </div>
   </section>
@@ -59,12 +55,9 @@ const notizie = (await getCollection('notizie'))
     </div>
   </section>
 
-  <section class="sezione" style="padding-bottom: 60px;">
+  <section class="sezione" id="contribuisci" style="padding-bottom: 70px;">
     <div class="contenitore">
-      <div class="box-nero">
-        <p style="margin:0; font-size:0.8rem; font-weight:800; letter-spacing:0.14em; opacity:0.8;">VUOI CONTRIBUIRE?</p>
-        <p style="margin:8px 0 0; font-size:1.2rem; font-weight:600;">Hai appunti da condividere o una notizia da segnalare? Scrivi a <strong>Spazio DMI</strong>: li pubblichiamo noi.</p>
-      </div>
+      <Contribuisci />
     </div>
   </section>
 </Base>
