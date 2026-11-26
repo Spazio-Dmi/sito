@@ -44,7 +44,7 @@ img { max-width: 100%; height: auto; }
 .header .contenitore { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
 .logo { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.2rem; letter-spacing: 0.03em; color: var(--nero); text-decoration: none; }
 .logo:hover { color: var(--nero); }
-.logo-img { width: 44px; height: 44px; border-radius: 50%; border: 3px solid var(--nero); background: var(--bianco); object-fit: cover; flex: none; }
+.logo-img { width: 48px; height: 48px; object-fit: contain; flex: none; }
 .pallino { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--accento); flex: none; }
 .nav { display: flex; gap: 8px; flex-wrap: wrap; }
 .nav a { text-decoration: none; color: var(--nero); padding: 6px 16px; border: 3px solid transparent; border-radius: 999px; font-weight: 800; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; }
@@ -98,7 +98,7 @@ a.scheda:hover { color: var(--nero); transform: translate(-3px, -3px); box-shado
 /* ---------- Hero (centrato) ---------- */
 .hero { padding: 48px 0 32px; text-align: center; }
 .hero .contenitore { display: flex; flex-direction: column; align-items: center; }
-.hero-logo { width: clamp(150px, 30vw, 220px); height: auto; aspect-ratio: 1; border-radius: 50%; border: var(--bordo); background: var(--bianco); box-shadow: 10px 10px 0 var(--accento); object-fit: cover; }
+.hero-logo { width: clamp(170px, 34vw, 260px); height: auto; aspect-ratio: 1; object-fit: contain; }
 .hero h1 { margin: 30px 0 0; font-family: 'Anton', Impact, sans-serif; font-weight: 400; line-height: 0.95; font-size: clamp(3.4rem, 11vw, 7.5rem); }
 .hero h1 .viola { color: var(--accento); }
 .hero .scritta-mano { margin: 8px 0 0; font-family: 'Caveat', cursive; font-weight: 700; color: var(--accento); font-size: clamp(1.7rem, 4.5vw, 2.6rem); line-height: 1.1; transform: rotate(-3deg); }
@@ -153,7 +153,7 @@ a.scheda:hover { color: var(--nero); transform: translate(-3px, -3px); box-shado
 .footer .contenitore { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center; }
 .footer .mano { color: #e3a9db; font-size: 1.5rem; }
 .footer-logo { display: flex; align-items: center; gap: 12px; }
-.footer-logo .logo-img { width: 40px; height: 40px; border-color: var(--bianco); }
+.footer-logo .logo-img { width: 44px; height: 44px; }
 
 /* ---------- Modulo "Vuoi contribuire?" ---------- */
 .contribuisci { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 36px; align-items: start; background: var(--nero); color: var(--bianco); border-radius: 28px 28px 28px 8px; box-shadow: 12px 12px 0 var(--accento); padding: 36px; }
@@ -182,4 +182,86 @@ a.scheda:hover { color: var(--nero); transform: translate(-3px, -3px); box-shado
   .calendario { width: 76px; }
   .calendario .numero { font-size: 2.1rem; }
   .box-nero { padding: 22px; }
+}
+
+/* ---------- Orari delle lezioni ---------- */
+.orari-filtri { display: flex; flex-direction: column; gap: 12px; margin-bottom: 22px; }
+.filtro { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip { font: inherit; font-weight: 800; font-size: 0.85rem; padding: 8px 16px; border: 3px solid var(--nero); border-radius: 999px; background: var(--bianco); color: var(--nero); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.chip:hover { box-shadow: 4px 4px 0 var(--accento); }
+.chip[aria-pressed="true"] { background: var(--nero); color: var(--bianco); }
+.chip-tipo { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.7; }
+#filtro-anno .chip[aria-pressed="true"] { background: var(--accento); border-color: var(--accento); }
+
+.settimana-nav { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 10px 0 22px; }
+.settimana-etichetta { display: flex; flex-direction: column; min-width: 0; flex: 1 1 220px; }
+.settimana-titolo { font-family: 'Anton', Impact, sans-serif; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.05; text-transform: uppercase; }
+.settimana-sotto { font-weight: 700; color: var(--grigio); font-size: 0.9rem; }
+.freccia { width: 48px; height: 48px; border: 3px solid var(--nero); border-radius: 50%; background: var(--bianco); font: inherit; font-weight: 800; font-size: 1.2rem; cursor: pointer; flex: none; }
+.freccia:hover:not(:disabled) { box-shadow: 4px 4px 0 var(--accento); }
+.freccia:disabled { opacity: 0.3; cursor: not-allowed; }
+.bottone-piccolo { padding: 10px 18px; font-size: 0.8rem; box-shadow: 4px 4px 0 var(--accento); cursor: pointer; font-family: inherit; }
+
+.griglia-settimana { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; align-items: start; }
+.giorno { background: var(--bianco); border: var(--bordo); display: flex; flex-direction: column; min-width: 0; }
+.giorno.oggi { box-shadow: 8px 8px 0 var(--accento); }
+.giorno-testa { background: var(--nero); color: var(--bianco); padding: 10px 12px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.giorno.oggi .giorno-testa { background: var(--accento); }
+.giorno-nome { font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.85rem; }
+.giorno-data { font-weight: 600; font-size: 0.8rem; opacity: 0.8; }
+.giorno-testa .pillola { border-color: var(--bianco); background: var(--bianco); color: var(--accento); font-size: 0.62rem; padding: 2px 8px; }
+.nessuna { margin: 0; padding: 16px 12px; color: var(--grigio); font-weight: 600; font-size: 0.88rem; }
+.lezione { padding: 12px; border-top: 2px dashed var(--puntini); display: flex; flex-direction: column; gap: 3px; }
+.lezione:first-of-type { border-top: none; }
+.giorno-testa + .lezione { border-top: none; }
+.lezione-ora { font-family: 'Anton', Impact, sans-serif; font-size: 1.15rem; color: var(--accento); white-space: nowrap; }
+.lezione-nome { font-weight: 800; line-height: 1.3; font-size: 0.92rem; overflow-wrap: anywhere; }
+.lezione-modulo { font-weight: 600; font-size: 0.78rem; font-style: italic; line-height: 1.3; }
+.lezione-docente { font-weight: 600; font-size: 0.8rem; color: var(--grigio); }
+.lezione-aula { font-weight: 700; font-size: 0.78rem; }
+.nota-orari { font-size: 0.88rem; font-weight: 600; color: var(--grigio); margin: 22px 0 0; max-width: 760px; }
+
+@media (max-width: 960px) {
+  .griglia-settimana { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+}
+@media (max-width: 600px) {
+  .griglia-settimana { grid-template-columns: 1fr; }
+  .filtro { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: 20px; margin: 0 -20px; padding: 2px 20px 8px; scrollbar-width: none; }
+  .filtro::-webkit-scrollbar { display: none; }
+  .filtro .chip { flex: none; scroll-snap-align: start; white-space: nowrap; }
+
+  .settimana-nav .bottone-piccolo { order: 5; }
+}
+
+/* ---------- Biblioteca ---------- */
+.bib-griglia { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 28px; align-items: start; }
+.bib-stato { display: flex; flex-direction: column; gap: 6px; }
+.bib-stato p { margin: 0; }
+.bib-oggi { font-size: 0.8rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.8; }
+.bib-etichetta { font-family: 'Anton', Impact, sans-serif; font-size: clamp(3rem, 8vw, 4.6rem); line-height: 1; text-transform: uppercase; }
+.bib-stato.aperta .bib-etichetta { color: #9be3b0; }
+.bib-stato.chiusa .bib-etichetta { color: #f0a9c8; }
+.bib-orario { font-family: 'Anton', Impact, sans-serif; font-size: clamp(1.5rem, 4vw, 2.1rem); line-height: 1.15; }
+.bib-dettaglio { font-weight: 600; }
+.bib-avviso { margin-top: 8px !important; background: var(--bianco); color: var(--nero); border-radius: 12px; padding: 10px 14px; font-weight: 700; }
+.bib-tabella { margin-bottom: 0; }
+.tabella-orari { width: 100%; border-collapse: collapse; font-size: 1rem; }
+.tabella-orari th, .tabella-orari td { padding: 10px 12px; border-bottom: 2px solid var(--puntini); text-align: left; }
+.tabella-orari th { font-weight: 800; }
+.tabella-orari .fascia { display: inline-block; white-space: nowrap; }
+.tabella-orari .fascia + .fascia::before { content: '/ '; padding-left: 0.3em; }
+.tabella-orari td { font-weight: 600; }
+.tabella-orari tr.oggi th, .tabella-orari tr.oggi td { background: var(--accento-chiaro); color: var(--accento-scuro); }
+.tabella-orari tr.oggi th::after { content: ' · oggi'; font-weight: 700; }
+.bib-voce-avviso { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.bib-voce-avviso h3 { margin: 0; }
+.stato-pillola { display: inline-block; font-weight: 800; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-bottom: 4px; }
+.stato-pillola.aperta { background: #d8f5e1; color: #1d6b35; }
+.stato-pillola.chiusa { background: var(--accento-chiaro); color: var(--accento-scuro); }
+
+@media (max-width: 760px) {
+  .bib-griglia { grid-template-columns: 1fr; }
+  .tabella-orari .fascia { display: block; }
+  .tabella-orari .fascia + .fascia::before { content: none; }
+  .tabella-orari th, .tabella-orari td { padding: 10px 8px; }
 }

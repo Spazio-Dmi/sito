@@ -15,6 +15,7 @@ const voci = [
   { href: '/notizie/', testo: 'Notizie' },
   { href: '/orari/', testo: 'Orari' },
   { href: '/appunti/', testo: 'Appunti' },
+  { href: '/biblioteca/', testo: 'Biblioteca' },
 ];
 
 function attivo(href: string) {
@@ -46,7 +47,7 @@ function attivo(href: string) {
     <header class="header" id="header">
       <div class="contenitore">
         <a href="/" class="logo">
-          <img src="/logo.png" alt="" width="44" height="44" class="logo-img" />
+          <img src="/logo.png" alt="" width="48" height="48" class="logo-img" />
           Spazio DMI
         </a>
         <button class="menu-bottone" id="menu-bottone" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
@@ -68,7 +69,7 @@ function attivo(href: string) {
     <footer class="footer">
       <div class="contenitore">
         <span class="footer-logo">
-          <img src="/logo.png" alt="" width="40" height="40" class="logo-img" />
+          <img src="/logo-bianco.png" alt="" width="44" height="44" class="logo-img" />
           © {new Date().getFullYear()} Spazio DMI · Dipartimento di Matematica e Informatica
         </span>
         <span class="mano">fatto da studenti, per studenti</span>

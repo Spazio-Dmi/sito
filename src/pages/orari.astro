@@ -1,41 +1,193 @@
 ---
-import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import dati from '../data/orari.json';
 
-const orari = (await getCollection('orari')).sort(
-  (a, b) => a.data.corso_di_laurea.localeCompare(b.data.corso_di_laurea) || a.data.anno - b.data.anno
-);
-
-const blocchi = await Promise.all(
-  orari.map(async (o) => ({ orario: o, Content: (await render(o)).Content }))
-);
+const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+// JSON sicuro da mettere dentro <script>
+const json = JSON.stringify(dati).replace(/</g, '\\u003c');
 ---
 
-<Base titolo="Orari">
+<Base titolo="Orari" descrizione="Orari delle lezioni dei corsi di laurea del Dipartimento di Matematica e Informatica, settimana per settimana.">
   <div class="contenitore">
     <div class="titolo-pagina">
       <div class="informa"><span class="pallino"></span> Spazio DMI informa</div>
       <h1>Orari</h1>
-      <p>Orari delle lezioni. In caso di dubbi fa sempre fede il sito ufficiale UniPa.</p>
+      <p>Scegli corso e anno: ti mostriamo la settimana di lezioni, con aule e docenti.</p>
     </div>
-    <section class="sezione" style="padding-bottom: 60px;">
-      {blocchi.length === 0 && <p class="avviso">Ancora nessun orario pubblicato.</p>}
-      {blocchi.map(({ orario, Content }) => (
-        <div class="blocco-orario" id={orario.id}>
-          <div class="etichette">
-            <span class="pillola piena">{orario.data.corso_di_laurea}</span>
-            <span class="pillola">{orario.data.anno}° anno</span>
-            <span class="aggiornato">aggiornato il {orario.data.aggiornato.toLocaleDateString('it-IT', { timeZone: 'Europe/Rome' })}</span>
-          </div>
-          <h2>{orario.data.titolo}</h2>
-          <div class="prosa">
-            <Content />
-          </div>
-          {orario.data.link_ufficiale && (
-            <p style="margin-top: 18px;"><a class="bottone chiaro" href={orario.data.link_ufficiale} target="_blank" rel="noopener">Orario ufficiale UniPa ↗</a></p>
-          )}
+
+    <section class="sezione orari-app" id="orari-app" style="padding-bottom: 60px;">
+      <div class="orari-filtri">
+        <div class="filtro" role="group" aria-label="Corso di laurea" id="filtro-corso">
+          {dati.corsi.map((c) => (
+            <button type="button" class="chip" data-corso={c.id}>
+              {c.nome}<span class="chip-tipo">{c.tipo}</span>
+            </button>
+          ))}
         </div>
-      ))}
+        <div class="filtro" role="group" aria-label="Anno" id="filtro-anno"></div>
+      </div>
+
+      <div class="settimana-nav">
+        <button type="button" class="freccia" id="sett-prec" aria-label="Settimana precedente">←</button>
+        <div class="settimana-etichetta">
+          <span class="settimana-titolo" id="sett-titolo">Settimana</span>
+          <span class="settimana-sotto" id="sett-sotto"></span>
+        </div>
+        <button type="button" class="freccia" id="sett-succ" aria-label="Settimana successiva">→</button>
+        <button type="button" class="bottone chiaro bottone-piccolo" id="sett-oggi">Oggi</button>
+      </div>
+
+      <div class="griglia-settimana" id="griglia-settimana">
+        <noscript><p class="avviso">Per vedere gli orari serve JavaScript attivo nel browser.</p></noscript>
+      </div>
+
+      <p class="nota-orari">
+        Dati presi dai calendari ufficiali delle lezioni UniPa, aggiornati al {aggiornato}. Gli orari possono cambiare:
+        in caso di dubbi fa sempre fede il sito ufficiale del corso di laurea.
+      </p>
     </section>
   </div>
+
+  <script type="application/json" id="dati-orari" set:html={json} />
 </Base>
+
+<script>
+  interface Lezione { anno: number; giorno: string; inizio: string; fine: string; insegnamento: string; cfu: number | null; docente: string; aula: string }
+  interface Settimana { dal: string; lezioni: Lezione[] }
+  interface Corso { id: string; nome: string; tipo: string; anni: number[]; settimane: Settimana[] }
+
+  const el = document.getElementById('dati-orari');
+  const dati = el ? (JSON.parse(el.textContent ?? '{}') as { corsi: Corso[] }) : { corsi: [] };
+  const GIORNI = ['LUN', 'MAR', 'MER', 'GIO', 'VEN'];
+  const NOMI = ['Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì'];
+
+  const griglia = document.getElementById('griglia-settimana')!;
+  const filtroAnno = document.getElementById('filtro-anno')!;
+  const titolo = document.getElementById('sett-titolo')!;
+  const sotto = document.getElementById('sett-sotto')!;
+  const prec = document.getElementById('sett-prec') as HTMLButtonElement;
+  const succ = document.getElementById('sett-succ') as HTMLButtonElement;
+
+  const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const lunediDi = (s: string) => {
+    const d = new Date(s + 'T12:00:00');
+    d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+    return d;
+  };
+  const piu = (d: Date, n: number) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+  const crea = (tag: string, classe?: string, testo?: string) => {
+    const e = document.createElement(tag);
+    if (classe) e.className = classe;
+    if (testo !== undefined) e.textContent = testo;
+    return e;
+  };
+
+  let stato = { corso: dati.corsi[0]?.id ?? '', anno: 1, settimana: 0 };
+
+  function corsoAttuale() { return dati.corsi.find((c) => c.id === stato.corso) ?? dati.corsi[0]; }
+
+  function settimanaDiOggi(c: Corso) {
+    const oggi = iso(new Date());
+    let scelta = 0;
+    c.settimane.forEach((s, i) => {
+      const lun = lunediDi(s.dal);
+      if (iso(lun) <= oggi) scelta = i;
+      if (oggi >= iso(lun) && oggi <= iso(piu(lun, 6))) scelta = i;
+    });
+    return scelta;
+  }
+
+  function salva() {
+    try { localStorage.setItem('orari-scelta', JSON.stringify({ corso: stato.corso, anno: stato.anno })); } catch {}
+    history.replaceState(null, '', `#${stato.corso}-${stato.anno}`);
+  }
+
+  function disegnaAnni(c: Corso) {
+    filtroAnno.replaceChildren();
+    if (!c.anni.includes(stato.anno)) stato.anno = c.anni[0];
+    for (const a of c.anni) {
+      const b = crea('button', 'chip', `${a}° anno`) as HTMLButtonElement;
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(a === stato.anno));
+      b.addEventListener('click', () => { stato.anno = a; disegna(); });
+      filtroAnno.append(b);
+    }
+  }
+
+  function disegna() {
+    const c = corsoAttuale();
+    if (!c) return;
+    document.querySelectorAll<HTMLButtonElement>('#filtro-corso .chip').forEach((b) => {
+      const scelto = b.dataset.corso === c.id;
+      b.setAttribute('aria-pressed', String(scelto));
+      const riga = b.parentElement;
+      if (scelto && riga && riga.scrollWidth > riga.clientWidth) riga.scrollLeft = b.offsetLeft - riga.offsetLeft - 20;
+    });
+    disegnaAnni(c);
+    stato.settimana = Math.max(0, Math.min(stato.settimana, c.settimane.length - 1));
+    const s = c.settimane[stato.settimana];
+    prec.disabled = stato.settimana === 0;
+    succ.disabled = stato.settimana === c.settimane.length - 1;
+
+    griglia.replaceChildren();
+    if (!s) { griglia.append(crea('p', 'avviso', 'Nessun orario disponibile.')); return; }
+
+    const lun = lunediDi(s.dal);
+    const ven = piu(lun, 4);
+    const fmt = (d: Date, o: Intl.DateTimeFormatOptions) => d.toLocaleDateString('it-IT', o);
+    titolo.textContent = lun.getMonth() === ven.getMonth()
+      ? `${lun.getDate()} – ${fmt(ven, { day: 'numeric', month: 'long' })}`
+      : `${fmt(lun, { day: 'numeric', month: 'short' })} – ${fmt(ven, { day: 'numeric', month: 'short' })}`;
+    sotto.textContent = `${c.nome} · ${c.tipo} · ${stato.anno}° anno`;
+
+    const oggi = iso(new Date());
+    const lezioni = s.lezioni.filter((l) => l.anno === stato.anno);
+
+    GIORNI.forEach((g, i) => {
+      const data = piu(lun, i);
+      const col = crea('div', 'giorno');
+      if (iso(data) === oggi) col.classList.add('oggi');
+      const testa = crea('div', 'giorno-testa');
+      testa.append(crea('span', 'giorno-nome', NOMI[i]), crea('span', 'giorno-data', fmt(data, { day: 'numeric', month: 'short' })));
+      if (iso(data) === oggi) testa.append(crea('span', 'pillola piena', 'Oggi'));
+      col.append(testa);
+
+      const delGiorno = lezioni.filter((l) => l.giorno === g);
+      if (!delGiorno.length) col.append(crea('p', 'nessuna', 'Nessuna lezione'));
+      for (const l of delGiorno) {
+        const card = crea('div', 'lezione');
+        card.append(
+          crea('span', 'lezione-ora', `${l.inizio} – ${l.fine}`),
+          crea('span', 'lezione-nome', l.insegnamento.split(' - Mod. ')[0]),
+          ...(l.insegnamento.includes(' - Mod. ') ? [crea('span', 'lezione-modulo', `Modulo: ${l.insegnamento.split(' - Mod. ')[1]}`)] : []),
+          crea('span', 'lezione-docente', l.docente + (l.cfu ? ` · ${l.cfu} CFU` : '')),
+          crea('span', 'lezione-aula', `📍 ${l.aula}`)
+        );
+        col.append(card);
+      }
+      griglia.append(col);
+    });
+    salva();
+  }
+
+  // scelta iniziale: indirizzo (#informatica-2), poi ultima scelta salvata
+  const daHash = location.hash.slice(1).match(/^(.+)-(\d)$/);
+  let salvata: { corso?: string; anno?: number } = {};
+  try { salvata = JSON.parse(localStorage.getItem('orari-scelta') ?? '{}'); } catch {}
+  if (daHash && dati.corsi.some((c) => c.id === daHash[1])) stato = { ...stato, corso: daHash[1], anno: Number(daHash[2]) };
+  else if (salvata.corso && dati.corsi.some((c) => c.id === salvata.corso)) stato = { ...stato, corso: salvata.corso, anno: salvata.anno ?? 1 };
+  stato.settimana = corsoAttuale() ? settimanaDiOggi(corsoAttuale()) : 0;
+
+  document.querySelectorAll<HTMLButtonElement>('#filtro-corso .chip').forEach((b) =>
+    b.addEventListener('click', () => {
+      stato.corso = b.dataset.corso ?? stato.corso;
+      stato.settimana = settimanaDiOggi(corsoAttuale());
+      disegna();
+    })
+  );
+  prec.addEventListener('click', () => { stato.settimana--; disegna(); });
+  succ.addEventListener('click', () => { stato.settimana++; disegna(); });
+  document.getElementById('sett-oggi')?.addEventListener('click', () => { stato.settimana = settimanaDiOggi(corsoAttuale()); disegna(); });
+
+  disegna();
+</script>

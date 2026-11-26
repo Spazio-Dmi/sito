@@ -1,0 +1,162 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const [voce] = await getCollection('biblioteca');
+const b = voce.data;
+const { Content } = await render(voce);
+
+const iso = (d?: Date) => (d ? d.toISOString().slice(0, 10) : undefined);
+const dataLunga = (d: Date) => d.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+
+const info = {
+  orari: b.orari,
+  orario_estivo: b.orario_estivo,
+  chiusura_estiva_dal: iso(b.chiusura_estiva_dal),
+  chiusura_estiva_al: iso(b.chiusura_estiva_al),
+  avvisi: b.avvisi.map((a) => ({ data: iso(a.data)!, testo: a.testo, chiusura: a.chiusura })),
+};
+
+const avvisi = [...b.avvisi].sort((x, y) => x.data.valueOf() - y.data.valueOf());
+const mappa = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.indirizzo)}`;
+const telefonoLink = b.telefono ? `tel:${b.telefono.replace(/[^\d+]/g, '')}` : '';
+---
+
+<Base titolo="Biblioteca" descrizione={`Orari, avvisi e servizi della ${b.nome}.`}>
+  <div class="contenitore">
+    <div class="titolo-pagina">
+      <div class="informa"><span class="pallino"></span> Spazio DMI informa</div>
+      <h1>Biblioteca</h1>
+      <p>di Matematica e Informatica · {b.ubicazione}</p>
+    </div>
+
+    <section class="sezione bib-griglia">
+      <div class="box-nero bib-stato" id="bib-stato" data-info={JSON.stringify(info)}>
+        <p class="bib-oggi" id="bib-oggi">Oggi</p>
+        <p class="bib-etichetta" id="bib-etichetta">Orari</p>
+        <p class="bib-orario" id="bib-orario">{b.periodo_orari}</p>
+        <p class="bib-dettaglio" id="bib-dettaglio"></p>
+        <p class="bib-avviso" id="bib-avviso" hidden></p>
+      </div>
+
+      <div class="blocco-orario bib-tabella">
+        <div class="etichette"><span class="pillola piena">{b.periodo_orari}</span></div>
+        <h2>Orari di apertura</h2>
+        <table class="tabella-orari">
+          <tbody>
+            {b.orari.map((o) => (
+              <tr data-giorno={o.giorno.toLowerCase().trim()}>
+                <th scope="row">{o.giorno}</th>
+                <td>{o.orario.split('/').map((f) => <span class="fascia">{f.trim().replace(/\s*-\s*/g, ' – ')}</span>)}</td>
+              </tr>
+            ))}
+            <tr data-giorno="sabato"><th scope="row">Sabato e domenica</th><td>Chiusa</td></tr>
+          </tbody>
+        </table>
+        {b.orario_estivo && (
+          <p class="nota-orari"><strong>{b.periodo_estivo}:</strong> lunedì–venerdì {b.orario_estivo.replace(/\s*-\s*/g, ' – ')}</p>
+        )}
+        {b.chiusura_estiva_dal && b.chiusura_estiva_al && (
+          <p class="nota-orari"><strong>Chiusura estiva:</strong> da {dataLunga(b.chiusura_estiva_dal)} a {dataLunga(b.chiusura_estiva_al)}</p>
+        )}
+      </div>
+    </section>
+
+    {avvisi.length > 0 && (
+      <section class="sezione" id="bib-avvisi">
+        <h2 class="titolo-sezione">Avvisi</h2>
+        <div class="lista-notizie">
+          {avvisi.map((a) => (
+            <div class="scheda bib-voce-avviso" data-data={iso(a.data)}>
+              <span class="pillola piena">{dataLunga(a.data)}</span>
+              <h3>{a.testo}</h3>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section class="sezione">
+      <div class="griglia">
+        <a class="scheda" href={mappa} target="_blank" rel="noopener">
+          <div class="scheda-icona">📍</div>
+          <h3>Dove si trova</h3>
+          <p>{b.indirizzo}<br />{b.ubicazione}</p>
+        </a>
+        {b.email && (
+          <a class="scheda" href={`mailto:${b.email}`}>
+            <div class="scheda-icona">✉️</div>
+            <h3>Email</h3>
+            <p>{b.email}</p>
+          </a>
+        )}
+        {b.telefono && (
+          <a class="scheda" href={telefonoLink}>
+            <div class="scheda-icona">☎️</div>
+            <h3>Telefono</h3>
+            <p>{b.telefono}</p>
+          </a>
+        )}
+        {b.posti && (
+          <div class="scheda">
+            <div class="scheda-icona">🪑</div>
+            <h3>Posti</h3>
+            <p>{b.posti}</p>
+          </div>
+        )}
+      </div>
+    </section>
+
+    <section class="sezione" style="padding-bottom: 60px;">
+      <div class="articolo" style="margin: 0;">
+        <div class="corpo">
+          <div class="prosa">
+            <Content />
+          </div>
+        </div>
+      </div>
+      {b.link_ufficiale && (
+        <p style="margin-top: 24px;"><a class="bottone chiaro" href={b.link_ufficiale} target="_blank" rel="noopener">Pagina ufficiale UniPa ↗</a></p>
+      )}
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { statoOggi, isoLocale, type InfoBiblioteca } from '../scripts/biblioteca';
+
+  const box = document.getElementById('bib-stato');
+  if (box?.dataset.info) {
+    const info = JSON.parse(box.dataset.info) as InfoBiblioteca;
+    const ora = new Date();
+    const s = statoOggi(info, ora);
+    const imposta = (id: string, testo: string) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = testo;
+    };
+    imposta('bib-oggi', `Oggi · ${ora.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long' })}`);
+    imposta('bib-etichetta', s.etichetta);
+    imposta('bib-orario', s.orarioOggi);
+    imposta('bib-dettaglio', s.dettaglio);
+    box.classList.add(s.aperta ? 'aperta' : 'chiusa');
+    if (s.avviso) {
+      const av = document.getElementById('bib-avviso');
+      if (av) {
+        av.textContent = `⚠ ${s.avviso.testo}`;
+        av.hidden = false;
+      }
+    }
+
+    // evidenzia il giorno di oggi nella tabella
+    const nomi = ['sabato', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'];
+    document.querySelector(`tr[data-giorno="${nomi[ora.getDay()]}"]`)?.classList.add('oggi');
+
+    // nasconde gli avvisi già passati
+    const oggi = isoLocale(ora);
+    document.querySelectorAll<HTMLElement>('.bib-voce-avviso').forEach((el) => {
+      if ((el.dataset.data ?? '') < oggi) el.hidden = true;
+    });
+    const sezione = document.getElementById('bib-avvisi');
+    if (sezione && !sezione.querySelector('.bib-voce-avviso:not([hidden])')) sezione.hidden = true;
+  }
+</script>

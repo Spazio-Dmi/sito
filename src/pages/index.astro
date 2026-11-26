@@ -4,6 +4,18 @@ import Base from '../layouts/Base.astro';
 import SchedaNotizia from '../components/SchedaNotizia.astro';
 import Contribuisci from '../components/Contribuisci.astro';
 
+const [bib] = await getCollection('biblioteca');
+const iso = (d?: Date) => (d ? d.toISOString().slice(0, 10) : undefined);
+const infoBiblioteca = bib
+  ? {
+      orari: bib.data.orari,
+      orario_estivo: bib.data.orario_estivo,
+      chiusura_estiva_dal: iso(bib.data.chiusura_estiva_dal),
+      chiusura_estiva_al: iso(bib.data.chiusura_estiva_al),
+      avvisi: bib.data.avvisi.map((a) => ({ data: iso(a.data)!, testo: a.testo, chiusura: a.chiusura })),
+    }
+  : null;
+
 const notizie = (await getCollection('notizie'))
   .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf())
   .slice(0, 3);
@@ -30,12 +42,17 @@ const notizie = (await getCollection('notizie'))
         <a class="scheda" href="/orari/">
           <div class="scheda-icona">🗓️</div>
           <h3>Orari</h3>
-          <p>Gli orari delle lezioni per corso di laurea e anno.</p>
+          <p>Le lezioni della settimana per corso di laurea e anno, con aule e docenti.</p>
         </a>
         <a class="scheda" href="/appunti/">
           <div class="scheda-icona">📚</div>
           <h3>Appunti</h3>
           <p>Appunti e materiali condivisi, organizzati per corso.</p>
+        </a>
+        <a class="scheda" href="/biblioteca/" id="home-bib" data-info={infoBiblioteca ? JSON.stringify(infoBiblioteca) : ''}>
+          <div class="scheda-icona">🏛️</div>
+          <h3>Biblioteca</h3>
+          <p id="home-bib-testo">Orari, avvisi e servizi della biblioteca di Matematica e Informatica.</p>
         </a>
       </div>
     </div>
@@ -61,3 +78,18 @@ const notizie = (await getCollection('notizie'))
     </div>
   </section>
 </Base>
+
+<script>
+  import { statoOggi, type InfoBiblioteca } from '../scripts/biblioteca';
+  const card = document.getElementById('home-bib');
+  const testo = document.getElementById('home-bib-testo');
+  if (card?.dataset.info && testo) {
+    const s = statoOggi(JSON.parse(card.dataset.info) as InfoBiblioteca);
+    testo.replaceChildren();
+    const stato = document.createElement('span');
+    stato.className = `stato-pillola ${s.aperta ? 'aperta' : 'chiusa'}`;
+    stato.textContent = `${s.etichetta} ora`;
+    testo.append(stato, document.createElement('br'), `Oggi: ${s.orarioOggi}`);
+    if (s.avviso) testo.append(document.createElement('br'), `⚠ ${s.avviso.testo}`);
+  }
+</script>
