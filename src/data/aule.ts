@@ -37,8 +37,8 @@ export const STANZE: Stanza[] = [
 
   // ---- edificio, fila verso via Archirafi ----
   { id: 'aula-7', nome: 'Aula 7', breve: '7', tipo: 'aula', x: 185, y: 1045, w: 300, h: 250, dove: 'Piano terra, ala sinistra, lato via Archirafi.' },
-  { id: 'sala-lettura', nome: 'Sala lettura', breve: 'LETTURA', tipo: 'studio', x: 485, y: 1045, w: 105, h: 225, dove: "Piano terra, tra l'Aula 7 e l'ingresso." },
-  { id: 'sala-informatica', nome: 'Sala informatica', breve: 'PC', tipo: 'studio', x: 590, y: 1045, w: 115, h: 225, dove: "Piano terra, tra l'Aula 7 e l'ingresso." },
+  { id: 'sala-informatica', nome: 'Sala informatica', breve: 'PC', tipo: 'studio', x: 485, y: 1045, w: 105, h: 225, dove: "Piano terra, accanto all'Aula 7, lato via Archirafi." },
+  { id: 'sala-lettura', nome: 'Sala lettura', breve: 'LETTURA', tipo: 'studio', x: 590, y: 1045, w: 115, h: 225, dove: "Piano terra, a sinistra appena entri dall'ingresso, lato via Archirafi." },
   { id: 'ingresso', nome: 'Ingresso', breve: 'INGRESSO', tipo: 'passaggio', x: 705, y: 1045, w: 325, h: 225, dove: "L'ingresso principale, da via Archirafi 34." },
   { id: 'aula-1', nome: 'Aula 1', breve: '1', tipo: 'aula', x: 1030, y: 1045, w: 130, h: 225, dove: "Piano terra, subito a destra dell'ingresso, lato via Archirafi." },
   { id: 'wc-2', nome: 'Bagni', breve: 'WC', tipo: 'servizio', x: 1160, y: 1045, w: 90, h: 225, dove: "Piano terra, tra l'Aula 1 e l'Aula 2." },
