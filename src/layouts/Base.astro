@@ -11,26 +11,49 @@ const { titolo, descrizione = 'Spazio DMI, una community per gli studenti del Di
 const titoloCompleto = titolo ? `${titolo} · Spazio DMI` : 'Spazio DMI';
 const percorso = Astro.url.pathname;
 
+// icone semplici disegnate a mano (stroke = colore del testo)
+const ICONE: Record<string, string> = {
+  home: '<path d="M4 11.5 12 5l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/>',
+  notizie: '<path d="M4 6h12v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M16 9h3a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2"/><path d="M7.5 9.5h5M7.5 13h5M7.5 16.5h3"/>',
+  orari: '<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/>',
+  aule: '<path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 12 3.5 6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>',
+  biblioteca: '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/>',
+};
+
 const voci = [
-  { href: '/', testo: 'Home' },
-  { href: '/notizie/', testo: 'Notizie' },
-  { href: '/orari/', testo: 'Orari' },
-  { href: '/aule/', testo: 'Aule' },
-  { href: '/biblioteca/', testo: 'Biblioteca' },
+  { href: '/', testo: 'Home', icona: 'home' },
+  { href: '/notizie/', testo: 'Notizie', icona: 'notizie' },
+  { href: '/orari/', testo: 'Orari', icona: 'orari' },
+  { href: '/aule/', testo: 'Aule', icona: 'aule' },
+  { href: '/biblioteca/', testo: 'Biblioteca', icona: 'biblioteca' },
 ];
 
 function attivo(href: string) {
   if (href === '/') return percorso === '/';
   return percorso.startsWith(href.replace(/\/$/, ''));
 }
+const IG_SVG = '<rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/>';
 ---
 
 <!doctype html>
 <html lang="it">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#2a0d27" />
+    <meta name="color-scheme" content="light dark" />
+    <script is:inline>
+      // tema chiaro/scuro scelto prima di disegnare la pagina (niente "lampo" bianco)
+      (function () {
+        try {
+          var t = localStorage.getItem('tema');
+          if (t !== 'chiaro' && t !== 'scuro') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'scuro' : 'chiaro';
+          document.documentElement.dataset.tema = t;
+        } catch (e) {
+          document.documentElement.dataset.tema = 'chiaro';
+        }
+      })();
+    </script>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>{titoloCompleto}</title>
@@ -48,23 +71,25 @@ function attivo(href: string) {
   <body>
     <header class="header" id="header">
       <div class="contenitore">
-        <a href="/" class="logo">
-          <img src="/logo.png" alt="" width="48" height="48" class="logo-img" />
-          Spazio DMI
+        <a href="/" class="logo" aria-label="Spazio DMI, vai alla home">
+          <img src="/logo.png" alt="" width="48" height="48" class="logo-img solo-chiaro" />
+          <img src="/logo-bianco.png" alt="" width="48" height="48" class="logo-img solo-scuro" />
+          <span>Spazio DMI</span>
         </a>
-        <button class="menu-bottone" id="menu-bottone" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
-          <span class="menu-icona" aria-hidden="true"><span></span><span></span><span></span></span>
-          Menu
-        </button>
-        <nav class="nav" id="menu">
+        <nav class="nav" aria-label="Menu principale">
           {voci.map((v) => (
-            <a href={v.href} class={attivo(v.href) ? 'attivo' : ''}>{v.testo}</a>
+            <a href={v.href} class={attivo(v.href) ? 'attivo' : ''} aria-current={attivo(v.href) ? 'page' : undefined}>{v.testo}</a>
           ))}
-          <a href={INSTAGRAM} class="nav-ig" target="_blank" rel="noopener" aria-label="Spazio DMI su Instagram">
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2" /><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor" /></svg>
-            <span class="nav-ig-testo">Instagram</span>
-          </a>
         </nav>
+        <div class="header-azioni">
+          <button type="button" class="tasto-tondo" id="cambia-tema" aria-label="Attiva la versione notturna" title="Versione notturna">
+            <svg class="icona-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" /></svg>
+            <svg class="icona-sole" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2" /><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg>
+          </button>
+          <a href={INSTAGRAM} class="tasto-tondo tasto-ig" target="_blank" rel="noopener" aria-label="Spazio DMI su Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><Fragment set:html={IG_SVG} /></svg>
+          </a>
+        </div>
       </div>
     </header>
 
@@ -85,7 +110,7 @@ function attivo(href: string) {
           {voci.map((v) => <a href={v.href}>{v.testo}</a>)}
         </nav>
         <a class="footer-ig" href={INSTAGRAM} target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2" /><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor" /></svg>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><Fragment set:html={IG_SVG} /></svg>
           @spaziodmi
         </a>
       </div>
@@ -94,14 +119,37 @@ function attivo(href: string) {
       </div>
     </footer>
 
+    <!-- barra in basso, solo su telefono -->
+    <nav class="tabbar" aria-label="Menu">
+      {voci.map((v) => (
+        <a href={v.href} class={attivo(v.href) ? 'attivo' : ''} aria-current={attivo(v.href) ? 'page' : undefined}>
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><Fragment set:html={ICONE[v.icona]} /></svg>
+          <span>{v.testo === 'Biblioteca' ? 'Biblio' : v.testo}</span>
+        </a>
+      ))}
+    </nav>
+
     <script>
-      // menu a tendina su telefono
+      const root = document.documentElement;
       const header = document.getElementById('header');
-      const bottone = document.getElementById('menu-bottone');
-      bottone?.addEventListener('click', () => {
-        const aperto = header?.classList.toggle('aperto') ?? false;
-        bottone.setAttribute('aria-expanded', String(aperto));
-        bottone.setAttribute('aria-label', aperto ? 'Chiudi il menu' : 'Apri il menu');
+
+      // versione notturna
+      const tasto = document.getElementById('cambia-tema');
+      const meta = document.querySelector('meta[name="theme-color"]');
+      const aggiornaTasto = () => {
+        const scuro = root.dataset.tema === 'scuro';
+        tasto?.setAttribute('aria-label', scuro ? 'Torna alla versione chiara' : 'Attiva la versione notturna');
+        tasto?.setAttribute('title', scuro ? 'Versione chiara' : 'Versione notturna');
+        meta?.setAttribute('content', scuro ? '#140b13' : '#2a0d27');
+      };
+      aggiornaTasto();
+      tasto?.addEventListener('click', () => {
+        const nuovo = root.dataset.tema === 'scuro' ? 'chiaro' : 'scuro';
+        root.classList.add('cambio-tema');
+        root.dataset.tema = nuovo;
+        try { localStorage.setItem('tema', nuovo); } catch {}
+        aggiornaTasto();
+        setTimeout(() => root.classList.remove('cambio-tema'), 400);
       });
 
       // intestazione con ombra quando si scorre
@@ -109,7 +157,7 @@ function attivo(href: string) {
       window.addEventListener('scroll', ombra, { passive: true });
       ombra();
 
-      // animazione di comparsa degli elementi mentre si scorre la pagina
+      // comparsa degli elementi mentre si scorre (solo quelli fuori dal primo schermo)
       const fermo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (!fermo && 'IntersectionObserver' in window) {
         const osserva = new IntersectionObserver(
@@ -119,17 +167,18 @@ function attivo(href: string) {
               osserva.unobserve(v.target);
             }
           }),
-          { rootMargin: '0px 0px -40px 0px', threshold: 0.08 }
+          { rootMargin: '0px 0px -30px 0px', threshold: 0.05 }
         );
-        const daAnimare = document.querySelectorAll<HTMLElement>(
-          '.sezione .scheda, .sezione h2, .titolo-sezione, .box-nero, .blocco-orario, .contribuisci, .mappa-scorri, .materia, .ig-banner'
-        );
-        daAnimare.forEach((el) => {
-          const fratelli = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
-          el.style.setProperty('--ritardo', `${Math.min(fratelli, 6) * 70}ms`);
-          el.classList.add('rivela');
-          osserva.observe(el);
-        });
+        const altezza = window.innerHeight;
+        document
+          .querySelectorAll<HTMLElement>('.sezione .scheda, .sezione h2, .titolo-sezione, .box-nero, .blocco-orario, .contribuisci, .mappa-scorri, .materia, .ig-banner, .pannello-ersu')
+          .forEach((el) => {
+            if (el.getBoundingClientRect().top < altezza) return; // già visibile: niente animazione, niente buchi
+            const fratelli = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
+            el.style.setProperty('--ritardo', `${Math.min(fratelli, 5) * 60}ms`);
+            el.classList.add('rivela');
+            osserva.observe(el);
+          });
       }
     </script>
   </body>

@@ -1,102 +1,6 @@
 {
- "aggiornato": "2026-11-27T21:16:16.598Z",
+ "aggiornato": "2026-11-27T21:00:00.000Z",
  "notizie": [
-  {
-   "id": "albo-decreto-approvazione-atti-d-r-n-12986-del-27-11-2026-bando-premio-di-s",
-   "titolo": "Decreto approvazione atti - D.R . n. 12986 del 27.11.2026 - BANDO \"PREMIO DI STUDIO FRANCESCO FORESTA \"",
-   "data": "2026-11-27",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006446553-UNPACLE-b2212f1d-182c-4f82-bbc4-f294600599a8-000.pdf",
-   "importante": true,
-   "scade": "2026-12-05",
-   "ufficio": "Università degli Studi di Palermo - Area Terza missione - Professional Engagement & External Relations Officer",
-   "corsi": []
-  },
-  {
-   "id": "albo-avviso-d-d-n-12836-2026-per-la-selezione-di-n-1-studente-per-tutor-del",
-   "titolo": "Avviso D.D. n. 12836/2026 per la selezione di n. 1 studente per tutor dell’Università degli Studi di Palermo per lo svolgimento di attività di orientamento e tutorato presso il Laboratorio di…",
-   "data": "2026-11-25",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006442162-UNPACLE-98914a9c-f0a5-4e34-9128-51f459e77f1a-000.pdf",
-   "importante": true,
-   "scade": "2026-12-04",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento Culture e Società",
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-elezioni-studenti-cpds-cds-dipartimento-saaf",
-   "titolo": "Bando elezioni studenti CPDS CDS Dipartimento SAAF",
-   "data": "2026-11-25",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006440970-UNPACLE-24cdba65-0538-4096-910b-97ff472533b9-000.pdf",
-   "importante": true,
-   "scade": "2026-12-03",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento Scienze , Agrarie, Alimentari e Forestali -SAAF",
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-per-le-elezioni-dei-rappresentanti-degli-studenti-nei-consigli-d",
-   "titolo": "Bando per le elezioni dei rappresentanti degli studenti nei Consigli di Corso di studio afferenti al Dipartimento di Scienze Economiche, Aziendali e Statistiche (SEAS). Biennio 2026-2028",
-   "data": "2026-11-25",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006442887-UNPACLE-f170e473-21d3-4dec-a6e3-a552fd8bc8f9-000.pdf",
-   "importante": true,
-   "scade": "2026-12-09",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Economiche, Aziendali e Statistiche",
-   "corsi": []
-  },
-  {
-   "id": "ersu-aspettando-le-prove-di-evacuazione-programmati-incontri-informativi-co",
-   "titolo": "Aspettando le prove di evacuazione: programmati incontri informativi con gli studenti e le studentesse che alloggiano nelle Residenze Universitarie",
-   "data": "2026-11-24",
-   "fonte": "ERSU Palermo",
-   "gruppo": "ersu",
-   "categoria": "Posti letto",
-   "riassunto": "“Cos’è una prova di evacuazione? Cosa fare in caso di incendio o di terremoto?” L’Ente ha programmato degli incontri informativi, in modalità mista (in presenza e in videoconferenza su “meet”) con gli studenti e le studentesse che…",
-   "link": "https://www.ersupalermo.it/2026/11/24/aspettando-le-prove-di-evacuazione-programmati-incontri-informativi-con-gli-studenti-e-le-studentesse-che-alloggiano-nelle-residenze-universitarie/",
-   "importante": false,
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-di-ammissione-al-master-di-i-livello-lo-youth-work-per-l-inclusi",
-   "titolo": "Bando di ammissione al Master di I livello “Lo Youth Work per l’Inclusione Sociale nelle Periferie Urbane” per l’A.A. 2026/2027 (scade il 04/01/2027) – Coordinatore Prof.ssa Gianna Maria Cappello",
-   "data": "2026-11-24",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006439718-UNPACLE-2deb4061-e58f-4753-9e4b-d2add3d86631-000.pdf",
-   "importante": true,
-   "scade": "2027-01-04",
-   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-per-il-rinnovo-dei-rappresentanti-degli-studenti-e-delle-student",
-   "titolo": "BANDO PER IL RINNOVO DEI RAPPRESENTANTI DEGLI STUDENTI E DELLE STUDENTESSE NEI CONSIGLI DI CORSO DI STUDIO (CCS/CICS) — BIENNIO 2026/2028, INTEGRATIVE BIENNIO 2025-2027",
-   "data": "2026-11-24",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006440605-UNPACLE-5f8effa5-6ac2-4e5e-8585-41576e65ac9d-000.pdf",
-   "importante": true,
-   "scade": "2026-12-02",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Ingegneria",
-   "corsi": []
-  },
   {
    "id": "dmi-news-recruiting-day-online-best-engage",
    "titolo": "Recruiting Day online Best Engage",
@@ -105,64 +9,8 @@
    "gruppo": "dipartimento",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "http://www.unipa.it/Recruiting-Day-online-Best-Engage/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Recruiting-Day-online-Best-Engage/",
    "importante": false,
-   "corsi": []
-  },
-  {
-   "id": "albo-scorrimento-graduatoria-bando-erasmus-italiano-2026-2027-ii-semestre",
-   "titolo": "Scorrimento graduatoria bando Erasmus Italiano 2026-2027 - II Semestre",
-   "data": "2026-11-24",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006439519-UNPACLE-b1968d9c-2075-4728-9651-8dd6f2beb1e6-000.pdf",
-   "importante": true,
-   "scade": "2026-12-12",
-   "ufficio": "Università degli Studi di Palermo AREA DIDATTICA E SERVIZI AGLI STUDENTI SETTORE MIGLIORAMENTO ALLA DIDATTICA TLC E RAPPORTI CON ASSOCIAZIONI STUDENTESCHE ED ERSU",
-   "corsi": []
-  },
-  {
-   "id": "albo-avviso-per-n-6-inarichi-di-docenza-progetto-pj-gest-sis-erasmus-resp-p",
-   "titolo": "AVVISO PER N. 6 INARICHI DI DOCENZA - PROGETTO PJ_GEST_SIS_ERASMUS - RESP. PROF. VINCENZO PINELLO",
-   "data": "2026-11-23",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006436600-UNPACLE-2fcfde2b-7bd7-4f8d-8bb1-e9f8593831b0-000.pdf",
-   "importante": false,
-   "scade": "2026-12-03",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Umanistiche",
-   "corsi": []
-  },
-  {
-   "id": "albo-provvedimento-di-approvazione-atti-concorsuali-per-una-prestazione-d-o",
-   "titolo": "Provvedimento di approvazione atti concorsuali per una prestazione d’opera intellettuale (art. 2229) sul progetto: Erasmus+ CBHE AquaVET – “Knowledge Exchange in Aquatic Animals Medicine and…",
-   "data": "2026-11-23",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006436493-UNPACLE-04798990-d998-4c81-a3cf-4fa627fd3219-000.pdf",
-   "importante": false,
-   "scade": "2026-12-08",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze della Terra e del Mare (DiSTeM)",
-   "corsi": []
-  },
-  {
-   "id": "albo-a-v-v-i-s-o-per-il-conferimento-di-n-1-incarico-di-prestazione-d-opera",
-   "titolo": "A V V I S O per il CONFERIMENTO DI N. 1 INCARICO DI PRESTAZIONE D’OPERA OCCASIONALE: TUTOR della quinta edizione del Master Universitario annuale di II livello in “Digitalizzazione del Sistema…",
-   "data": "2026-11-20",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006434698-UNPACLE-e30c1a3a-acbb-4e40-b04b-c9d8b0fd958d-000.pdf",
-   "importante": false,
-   "scade": "2026-12-04",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Ingegneria",
    "corsi": []
   },
   {
@@ -173,94 +21,22 @@
    "gruppo": "dipartimento",
    "categoria": "Scadenze",
    "riassunto": "",
-   "link": "http://www.unipa.it/Avviso-test-di-attribuzione-OFA--30-novembre-2026-00003/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Avviso-test-di-attribuzione-OFA--30-novembre-2026-00003/",
    "importante": true,
    "corsi": [
-    "informatica",
-    "intelligenza-artificiale",
-    "matematica"
+    "informatica"
    ]
   },
   {
-   "id": "albo-bando-di-ammissione-al-master-di-ii-livello-senologia-clinica-per-l-a-",
-   "titolo": "Bando di ammissione al Master di II livello “Senologia Clinica” per l’A.A. 2026/2027 (scade il 12/01/2027) – Coordinatore Prof. Calogero Cipolla",
-   "data": "2026-11-19",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006433762-UNPACLE-5e635bc5-f877-45d2-9ef1-b477ad47935d-000.pdf",
-   "importante": true,
-   "scade": "2027-01-12",
-   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-erasmus-bip-di-ateneo-bando-prot-216333-del-19-11-2026-rep-decre",
-   "titolo": "Bando Erasmus+ BIP di Ateneo - Bando Prot. 216333 del 19/11/2026 - Rep. Decreti n. 12582/2026",
-   "data": "2026-11-19",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006433650-UNPACLE-13d43bae-f1dd-4489-836d-ec47d1d02f9c-000.pdf",
-   "importante": true,
-   "scade": "2026-12-17",
-   "ufficio": "Universita' degli Studi di Palermo - U.O. Projects and Funding - Progetti e finanziamenti",
-   "corsi": []
-  },
-  {
    "id": "dmi-bacheca-aggiornamento-bando-per-l-elezione-del-coordinatore-del-consiglio-inte",
-   "titolo": "Aggiornamento: Bando per l’elezione del Coordinatore del Consiglio Interclasse dei Corsi di Studio in Informatica 2026/2029",
+   "titolo": "Aggiornamento: Bando per l'elezione del Coordinatore del Consiglio Interclasse dei Corsi di Studio in Informatica 2026/2029",
    "data": "2026-11-18",
    "fonte": "Dipartimento · Bacheca",
    "gruppo": "dipartimento",
    "categoria": "Bandi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Aggiornamento-Bando-per-lelezione-del-Coordinatore-del-Consiglio-Interclasse-dei-Corsi-di-Studio-in-Informatica-2026-2029/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Aggiornamento-Bando-per-lelezione-del-Coordinatore-del-Consiglio-Interclasse-dei-Corsi-di-Studio-in-Informatica-2026-2029/",
    "importante": true,
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-bip-persuasi-oacute-n-asertividad-y-liderazgo-en-el-discurso-a-a",
-   "titolo": "Bando BIP “Persuasi&oacute;n, asertividad y liderazgo en el discurso” A.A. 2026/27 - Resp. Prof.ssa Prestigiacomo Carla - Dipartimento SUM",
-   "data": "2026-11-18",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006431748-UNPACLE-031138ad-4a08-422d-8aac-5ccc164d0663-000.pdf",
-   "importante": true,
-   "scade": "2026-11-27",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Umanistiche",
-   "corsi": []
-  },
-  {
-   "id": "albo-dr-12382-2026-bando-elezioni-studenti-cds-2027-2029-integrazione-commi",
-   "titolo": "DR 12382-2026 - Bando Elezioni Studenti CdS 2027-2029 - integrazione Commissione elettorale",
-   "data": "2026-11-17",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006429475-UNPACLE-45dab4b8-2bb3-499a-ada8-66487f1a4d58-000.pdf",
-   "importante": true,
-   "scade": "2026-12-02",
-   "ufficio": "Università degli Studi di Palermo - Settore Organi collegiali ed elezioni - SEVOC",
-   "corsi": []
-  },
-  {
-   "id": "albo-graduatoria-di-merito-master-di-ii-livello-gestione-e-sviluppo-delle-r",
-   "titolo": "Graduatoria di merito Master di II livello “Gestione e Sviluppo delle Risorse Umane” A.A. 2026-2027",
-   "data": "2026-11-17",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006430000-UNPACLE-0084610f-d40b-4c6e-a17b-6a8bed0b7994-000.pdf",
-   "importante": true,
-   "scade": "2026-11-27",
-   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
    "corsi": []
   },
   {
@@ -270,19 +46,19 @@
    "fonte": "ERSU Palermo",
    "gruppo": "ersu",
    "categoria": "Posti letto",
-   "riassunto": "Sono state pubblicate, su Albo online dell’Ente, le graduatorie “servizio abitativo” con designazione dei nuovi assegnatari di posto letto per il terzo scorrimento per l’a.",
+   "riassunto": "",
    "link": "https://www.ersupalermo.it/2026/11/12/quarto-scorrimento-graduatorie-servizio-abitativo-posto-letto-a-a-2026-2027/",
    "importante": true,
    "corsi": []
   },
   {
    "id": "ersu-designazione-dei-primi-assegnatari-di-primo-anno-di-borsa-di-studio",
-   "titolo": "DESIGNAZIONE DEI PRIMI ASSEGNATARI DI PRIMO ANNO DI BORSA DI STUDIO",
+   "titolo": "Designazione dei primi assegnatari di primo anno di borsa di studio",
    "data": "2026-11-06",
    "fonte": "ERSU Palermo",
    "gruppo": "ersu",
    "categoria": "Borse di studio",
-   "riassunto": "Con determina numero 453 del 06/11/2026, del direttore dell’ERSU Palermo, Ernesto Bruno, è stato firmato l’atto avente come oggetto la Designazione e pubblicazione dei primi assegnatari di Borsa di studio iscritto al primo anno di corso.",
+   "riassunto": "",
    "link": "https://www.ersupalermo.it/2026/11/06/designazione-degli-assegnatari-di-primo-anno-di-borsa-di-studio/",
    "importante": true,
    "corsi": []
@@ -295,20 +71,8 @@
    "gruppo": "dipartimento",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "http://www.unipa.it/Recruiting-Day-online-Reply-00003/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Recruiting-Day-online-Reply-00003/",
    "importante": false,
-   "corsi": []
-  },
-  {
-   "id": "dmi-bacheca-aggiornamenti-bando-di-selezione-per-l-attribuzione-degli-incarichi-di",
-   "titolo": "Aggiornamenti: Bando di selezione per l’attribuzione degli incarichi di attività didattica integrativa - insegnamenti nei corsi di studio afferenti al DMI A.A. 26/27",
-   "data": "2026-10-30",
-   "fonte": "Dipartimento · Bacheca",
-   "gruppo": "dipartimento",
-   "categoria": "Bandi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Aggiornamenti-Bando-di-selezione-per-lattribuzione-degli-incarichi-di-attivit-didattica-integrativa---insegnamenti-nei-corsi-di-studio-afferenti-al-DMI-A.A.-26-27/",
-   "importante": true,
    "corsi": []
   },
   {
@@ -319,7 +83,7 @@
    "gruppo": "dipartimento",
    "categoria": "Avvisi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Le-Culture-Contano-formiamoci...-in-presenza/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Le-Culture-Contano-formiamoci...-in-presenza/",
    "importante": false,
    "corsi": []
   },
@@ -330,7 +94,7 @@
    "fonte": "ERSU Palermo",
    "gruppo": "ersu",
    "categoria": "Posti letto",
-   "riassunto": "Sono state pubblicate, su Albo online dell’Ente, le graduatorie “servizio abitativo” con designazione dei nuovi assegnatari di posto letto per il terzo scorrimento per l’a.",
+   "riassunto": "",
    "link": "https://www.ersupalermo.it/2026/10/29/terzo-scorrimento-graduatorie-servizio-abitativo-posto-letto-a-a-2026-2027/",
    "importante": true,
    "corsi": []
@@ -343,26 +107,10 @@
    "gruppo": "corsi",
    "categoria": "Bacheca",
    "riassunto": "",
-   "link": "http://www.unipa.it/Corso-E-learning-English-B1-00002/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Corso-E-learning-English-B1-00002/",
    "importante": false,
    "corsi": [
-    "informatica",
-    "intelligenza-artificiale",
-    "matematica"
-   ]
-  },
-  {
-   "id": "cds-2323-news-domanda-di-rimborso-spese-per-tirocini-curriculari",
-   "titolo": "Domanda di rimborso spese per tirocini curriculari",
-   "data": "2026-10-27",
-   "fonte": "Computer Science and AI",
-   "gruppo": "corsi",
-   "categoria": "Lavoro e tirocini",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Domanda-di-rimborso-spese-per-tirocini-curriculari-00007/",
-   "importante": false,
-   "corsi": [
-    "computer-science-ai"
+    "informatica"
    ]
   },
   {
@@ -373,11 +121,10 @@
    "gruppo": "corsi",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "http://www.unipa.it/Incontro-col-mondo-del-lavoro-00001/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Incontro-col-mondo-del-lavoro-00001/",
    "importante": false,
    "corsi": [
-    "informatica",
-    "intelligenza-artificiale"
+    "informatica"
    ]
   },
   {
@@ -388,46 +135,33 @@
    "gruppo": "corsi",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "http://www.unipa.it/Incontro-con-il-mondo-del-lavoro-00005/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Incontro-con-il-mondo-del-lavoro-00005/",
    "importante": false,
    "corsi": [
-    "informatica",
-    "intelligenza-artificiale"
+    "informatica"
    ]
   },
   {
-   "id": "cds-2270-news-domanda-di-rimborso-spese-per-tirocini-curriculari",
-   "titolo": "Domanda di rimborso spese per tirocini curriculari",
-   "data": "2026-10-14",
-   "fonte": "Data, Algorithms and Machine Intelligence",
-   "gruppo": "corsi",
-   "categoria": "Lavoro e tirocini",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Domanda-di-rimborso-spese-per-tirocini-curriculari-00004/",
-   "importante": false,
-   "corsi": []
-  },
-  {
    "id": "dmi-news-dall-idea-all-impresa-yes-i-start-up-sicilia-ii",
-   "titolo": "Dall’idea all’impresa: Yes I Start Up Sicilia II",
+   "titolo": "Dall'idea all'impresa: Yes I Start Up Sicilia II",
    "data": "2026-10-13",
    "fonte": "Dipartimento · News",
    "gruppo": "dipartimento",
    "categoria": "Avvisi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Dallidea-allimpresa-Yes-I-Start-Up-Sicilia-II-00001/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Dallidea-allimpresa-Yes-I-Start-Up-Sicilia-II-00001/",
    "importante": false,
    "corsi": []
   },
   {
    "id": "dmi-news-webinar-presentazione-horizon-bcg-edizione-2027-aperte-le-candidature",
-   "titolo": "Webinar “Presentazione Horizon@BCG Edizione 2027 - aperte le candidature”",
+   "titolo": "Webinar \"Presentazione Horizon@BCG Edizione 2027 - aperte le candidature\"",
    "data": "2026-10-13",
    "fonte": "Dipartimento · News",
    "gruppo": "dipartimento",
    "categoria": "Eventi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Webinar-Presentazione-HorizonBCG-Edizione-2027---aperte-le-candidature/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Webinar-Presentazione-HorizonBCG-Edizione-2027---aperte-le-candidature/",
    "importante": false,
    "corsi": []
   },
@@ -439,7 +173,7 @@
    "gruppo": "dipartimento",
    "categoria": "Bandi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Secondo-bando-di-selezione-incarichi-di-attivit-didattica-integrativa-A.A.-2026-2027/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Secondo-bando-di-selezione-incarichi-di-attivit-didattica-integrativa-A.A.-2026-2027/",
    "importante": true,
    "corsi": []
   },
@@ -451,54 +185,10 @@
    "gruppo": "corsi",
    "categoria": "Didattica",
    "riassunto": "",
-   "link": "http://www.unipa.it/Lezioni-07-ottobre-2026-00001/",
-   "importante": false,
-   "corsi": [
-    "informatica",
-    "intelligenza-artificiale",
-    "computer-science-ai"
-   ]
-  },
-  {
-   "id": "cds-2461-news-lezioni-modelli-computazionali",
-   "titolo": "Lezioni Modelli computazionali",
-   "data": "2026-10-06",
-   "fonte": "Intelligenza Artificiale",
-   "gruppo": "corsi",
-   "categoria": "Didattica",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Lezioni-Modelli-computazionali/",
-   "importante": false,
-   "corsi": [
-    "intelligenza-artificiale"
-   ]
-  },
-  {
-   "id": "cds-2460-news-25-anniversario-del-corso-di-laurea-in-informatica",
-   "titolo": "25° anniversario del Corso di Laurea in Informatica",
-   "data": "2026-10-02",
-   "fonte": "Informatica",
-   "gruppo": "corsi",
-   "categoria": "Avvisi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/25-anniversario-del-Corso-di-Laurea-in-Informatica/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Lezioni-07-ottobre-2026-00001/",
    "importante": false,
    "corsi": [
     "informatica"
-   ]
-  },
-  {
-   "id": "cds-2389-news-avviso-lezioni-di-storia-delle-matematiche-e-didattica-e-metodologia-d",
-   "titolo": "Avviso lezioni di \"Storia delle Matematiche\" e \"Didattica e Metodologia d'insegnamento della matematica\"",
-   "data": "2026-09-30",
-   "fonte": "Matematica (magistrale)",
-   "gruppo": "corsi",
-   "categoria": "Didattica",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Avviso-lezioni-di-Storia-delle-Matematiche-e-Didattica-e-Metodologia-dinsegnamento-della-matematica/",
-   "importante": false,
-   "corsi": [
-    "matematica-magistrale"
    ]
   },
   {
@@ -509,37 +199,9 @@
    "gruppo": "dipartimento",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "http://www.unipa.it/Recruiting-Day-online-Tintschl-AG/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Recruiting-Day-online-Tintschl-AG/",
    "importante": false,
    "corsi": []
-  },
-  {
-   "id": "cds-2102-news-commissione-e-laureandi-l-35",
-   "titolo": "Commissione e Laureandi L-35",
-   "data": "2026-09-25",
-   "fonte": "Matematica",
-   "gruppo": "corsi",
-   "categoria": "Avvisi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Commissione-e-Laureandi-L-35-00001/",
-   "importante": false,
-   "corsi": [
-    "matematica"
-   ]
-  },
-  {
-   "id": "cds-2158-news-commissione-e-laureandi-lm-40",
-   "titolo": "Commissione e Laureandi LM-40",
-   "data": "2026-09-25",
-   "fonte": "Matematica (magistrale)",
-   "gruppo": "corsi",
-   "categoria": "Avvisi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Commissione-e-Laureandi-LM-40-00001/",
-   "importante": false,
-   "corsi": [
-    "matematica-magistrale"
-   ]
   },
   {
    "id": "dmi-news-aggiornamento-date-avviso-precorsi-di-matematica-l-35-ed-l-31",
@@ -549,96 +211,33 @@
    "gruppo": "dipartimento",
    "categoria": "Scadenze",
    "riassunto": "",
-   "link": "http://www.unipa.it/Aggiornamento-date-Avviso-Precorsi-di-Matematica--L-35-ed-L-31/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Aggiornamento-date-Avviso-Precorsi-di-Matematica--L-35-ed-L-31/",
    "importante": false,
    "corsi": []
   },
   {
    "id": "dmi-news-aggiornamento-approvazione-atti-conferimento-di-un-incarico-di-student",
-   "titolo": "Aggiornamento:Approvazione atti conferimento di un incarico di studente tutor nell'ambito dell'Apple Foundation Program",
+   "titolo": "Aggiornamento: Approvazione atti conferimento di un incarico di studente tutor nell'ambito dell'Apple Foundation Program",
    "data": "2026-09-10",
    "fonte": "Dipartimento · News",
    "gruppo": "dipartimento",
    "categoria": "Bandi",
    "riassunto": "",
-   "link": "http://www.unipa.it/AggiornamentoApprovazione-atti-conferimento-di-un-incarico-di-studente-tutor-nellambito-dellApple-Foundation-Program/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/AggiornamentoApprovazione-atti-conferimento-di-un-incarico-di-studente-tutor-nellambito-dellApple-Foundation-Program/",
    "importante": false,
    "corsi": []
   },
   {
    "id": "dmi-bacheca-bando-per-la-selezione-di-tutor-alla-pari-per-studenti-con-disabilita-",
-   "titolo": "Bando per la selezione di TUTOR ALLA PARI PER STUDENTI CON DISABILITA' E NEURODIVERSITA' - A.A. 2026/27",
+   "titolo": "Bando per la selezione di Tutor alla pari per studenti con disabilità e neurodiversità - A.A. 2026/27",
    "data": "2026-09-10",
    "fonte": "Dipartimento · Bacheca",
    "gruppo": "dipartimento",
    "categoria": "Bandi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00005/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00005/",
    "importante": true,
-   "corsi": [
-    "informatica",
-    "intelligenza-artificiale",
-    "matematica",
-    "matematica-magistrale",
-    "computer-science-ai"
-   ]
-  },
-  {
-   "id": "cds-2471-news-aggiornamento-date-avviso-precorsi-di-matematica-l-35",
-   "titolo": "Aggiornamento date: Avviso Precorsi di Matematica – L-35",
-   "data": "2026-09-08",
-   "fonte": "Matematica",
-   "gruppo": "corsi",
-   "categoria": "Scadenze",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Aggiornamento-date-Avviso-Precorsi-di-Matematica--L-35/",
-   "importante": false,
-   "corsi": [
-    "matematica"
-   ]
-  },
-  {
-   "id": "cds-2460-news-avviso-precorsi-di-matematica-l-31",
-   "titolo": "Avviso Precorsi di Matematica – L-31",
-   "data": "2026-09-08",
-   "fonte": "Informatica",
-   "gruppo": "corsi",
-   "categoria": "Scadenze",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Avviso-Precorsi-di-Matematica--L-31-00005/",
-   "importante": false,
-   "corsi": [
-    "informatica",
-    "intelligenza-artificiale"
-   ]
-  },
-  {
-   "id": "cds-2102-news-scadenze-prove-finali-sessione-autunnale-a-a-2025-26",
-   "titolo": "Scadenze Prove Finali sessione autunnale a.a.2025-26",
-   "data": "2026-09-02",
-   "fonte": "Matematica",
-   "gruppo": "corsi",
-   "categoria": "Scadenze",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Scadenze-Prove-Finali-sessione-autunnale-a.a.2025-26/",
-   "importante": true,
-   "corsi": [
-    "matematica"
-   ]
-  },
-  {
-   "id": "cds-2158-news-scadenze-seduta-di-laurea-sessione-autunnale-a-a-2025-26",
-   "titolo": "Scadenze seduta di Laurea sessione autunnale a.a.2025-26",
-   "data": "2026-09-02",
-   "fonte": "Matematica (magistrale)",
-   "gruppo": "corsi",
-   "categoria": "Scadenze",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Scadenze-seduta-di-Laurea-sessione-autunnale-a.a.2025-26/",
-   "importante": true,
-   "corsi": [
-    "matematica-magistrale"
-   ]
+   "corsi": []
   },
   {
    "id": "dmi-news-graduatoria-finale-di-selezione-per-l-ammissione-n-28-studenti-prima-c",
@@ -648,7 +247,7 @@
    "gruppo": "dipartimento",
    "categoria": "Bandi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Graduatoria-finale-di-selezione-per-lammissione-n.28-studenti-prima-coorte-2027-Apple-Foundation-Program/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Graduatoria-finale-di-selezione-per-lammissione-n.28-studenti-prima-coorte-2027-Apple-Foundation-Program/",
    "importante": true,
    "corsi": []
   },
@@ -660,7 +259,7 @@
    "gruppo": "dipartimento",
    "categoria": "Avvisi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Test-prima-coorte-Apple-Foundation-Program-2027/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Test-prima-coorte-Apple-Foundation-Program-2027/",
    "importante": false,
    "corsi": []
   },
@@ -672,7 +271,7 @@
    "gruppo": "dipartimento",
    "categoria": "Avvisi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Avviso-prima-coorte-2027-dellApple-Foundation-Program-UNIPA/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Avviso-prima-coorte-2027-dellApple-Foundation-Program-UNIPA/",
    "importante": false,
    "corsi": []
   }

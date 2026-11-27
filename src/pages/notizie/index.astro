@@ -1,9 +1,12 @@
 ---
 import Base from '../../layouts/Base.astro';
 import SchedaNotizia from '../../components/SchedaNotizia.astro';
+import PannelloErsu from '../../components/PannelloErsu.astro';
 import { tutteLeNotizie, GRUPPI, NOMI_CORSI, aggiornamentoAutomatico } from '../../data/notizie';
 
-const notizie = await tutteLeNotizie();
+const tutte = await tutteLeNotizie();
+// le notizie ERSU vanno nel pannello laterale dedicato
+const notizie = tutte.filter((n) => n.gruppo !== 'ersu');
 const conteggi = Object.fromEntries(GRUPPI.map((g) => [g.id, notizie.filter((n) => n.gruppo === g.id).length]));
 const aggiornato = new Date(aggiornamentoAutomatico).toLocaleString('it-IT', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' });
 ---
@@ -16,10 +19,12 @@ const aggiornato = new Date(aggiornamentoAutomatico).toLocaleString('it-IT', { d
       <p>Dipartimento, corsi di laurea, Albo di Ateneo ed ERSU: tutti gli avvisi in un posto solo, aggiornati in automatico.</p>
     </div>
 
-    <section class="sezione filtri-notizie">
+    <div class="notizie-layout sezione">
+    <div class="colonna-notizie">
+    <section class="filtri-notizie">
       <div class="filtro" role="group" aria-label="Fonte" id="filtro-fonte">
         <button type="button" class="chip" data-gruppo="" aria-pressed="true">Tutte <span class="conta">{notizie.length}</span></button>
-        {GRUPPI.filter((g) => conteggi[g.id] > 0).map((g) => (
+        {GRUPPI.filter((g) => g.id !== 'ersu' && conteggi[g.id] > 0).map((g) => (
           <button type="button" class="chip" data-gruppo={g.id} aria-pressed="false">{g.nome} <span class="conta">{conteggi[g.id]}</span></button>
         ))}
       </div>
@@ -33,7 +38,7 @@ const aggiornato = new Date(aggiornamentoAutomatico).toLocaleString('it-IT', { d
       </div>
     </section>
 
-    <section class="sezione" style="padding-top: 0; padding-bottom: 30px;">
+    <section style="padding-top: 18px;">
       {notizie.length === 0 ? (
         <p class="avviso">Ancora nessuna notizia.</p>
       ) : (
@@ -47,6 +52,9 @@ const aggiornato = new Date(aggiornamentoAutomatico).toLocaleString('it-IT', { d
         Dall'Albo mostriamo solo gli atti che riguardano gli studenti. Per i dettagli fa sempre fede la pagina originale.
       </p>
     </section>
+    </div>
+    <div id="ersu"><PannelloErsu notizie={tutte} /></div>
+    </div>
   </div>
 </Base>
 
@@ -94,5 +102,6 @@ const aggiornato = new Date(aggiornamentoAutomatico).toLocaleString('it-IT', { d
 
   // link diretti tipo /notizie/#ersu
   const daHash = location.hash.slice(1);
-  if (daHash) document.querySelector<HTMLButtonElement>(`#filtro-fonte .chip[data-gruppo="${daHash}"]`)?.click();
+  if (daHash === 'ersu') document.getElementById('ersu')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  else if (daHash) document.querySelector<HTMLButtonElement>(`#filtro-fonte .chip[data-gruppo="${daHash}"]`)?.click();
 </script>

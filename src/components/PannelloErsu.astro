@@ -1,0 +1,65 @@
+---
+// Pannello laterale dedicato alle notizie ERSU (borse di studio, posti letto, mense).
+import type { Notizia } from '../data/notizie';
+
+interface Props {
+  notizie: Notizia[];
+  massimo?: number;
+}
+const { notizie, massimo } = Astro.props;
+const ersu = notizie.filter((n) => n.gruppo === 'ersu');
+const lista = massimo ? ersu.slice(0, massimo) : ersu;
+const tipi = ['Borse di studio', 'Posti letto', 'Mense'].filter((t) => ersu.some((n) => n.categoria === t));
+const giorno = (d: Date) => d.toLocaleDateString('it-IT', { day: 'numeric', timeZone: 'Europe/Rome' });
+const mese = (d: Date) => d.toLocaleDateString('it-IT', { month: 'short', timeZone: 'Europe/Rome' }).replace('.', '');
+---
+
+<aside class="pannello-ersu" aria-labelledby="ersu-titolo">
+  <div class="ersu-testa">
+    <p class="ersu-piccolo">Diritto allo studio</p>
+    <h2 class="ersu-titolo" id="ersu-titolo">ERSU</h2>
+    <p class="ersu-sotto">borse, posti letto e mense</p>
+  </div>
+
+  {tipi.length > 1 && (
+    <div class="ersu-tab" role="group" aria-label="Filtra le notizie ERSU">
+      <button type="button" data-tipo="" aria-pressed="true">Tutto</button>
+      {tipi.map((t) => <button type="button" data-tipo={t} aria-pressed="false">{t === 'Borse di studio' ? 'Borse' : t}</button>)}
+    </div>
+  )}
+
+  {lista.length === 0 ? (
+    <p class="ersu-vuoto">Nessun avviso ERSU negli ultimi mesi.</p>
+  ) : (
+    <div class="ersu-lista">
+      {lista.map((n) => (
+        <a class="ersu-voce" href={n.link} target="_blank" rel="noopener" data-tipo={n.categoria}>
+          <span class="ersu-data"><b>{giorno(n.data)}</b><span>{mese(n.data)}</span></span>
+          <span>
+            <span class="ersu-tipo">{n.categoria}{n.importante && ' · importante'}</span>
+            <h4>{n.titolo}</h4>
+          </span>
+        </a>
+      ))}
+    </div>
+  )}
+
+  <div class="ersu-piede">
+    <a href="https://www.ersupalermo.it/" target="_blank" rel="noopener">Sito ERSU ↗</a>
+    <a href="https://www.ersupalermo.it/category/borse-di-studio/" target="_blank" rel="noopener">Bandi borse ↗</a>
+  </div>
+</aside>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.pannello-ersu').forEach((p) => {
+    const tasti = [...p.querySelectorAll<HTMLButtonElement>('.ersu-tab button')];
+    const voci = [...p.querySelectorAll<HTMLElement>('.ersu-voce')];
+    tasti.forEach((b) =>
+      b.addEventListener('click', () => {
+        tasti.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        const t = b.dataset.tipo;
+        voci.forEach((v) => (v.hidden = !!t && v.dataset.tipo !== t));
+      })
+    );
+  });
+</script>
