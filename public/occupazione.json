@@ -1,0 +1,4247 @@
+{
+ "aggiornato": "2026-11-26T21:00:00.000Z",
+ "fonte": "pdf",
+ "dal": "2026-11-23",
+ "al": "2027-01-15",
+ "aule": [
+  {
+   "oid": 559,
+   "id": "aula-1",
+   "nome": "Aula 1",
+   "etichetta": "Aula 1 · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 27,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=559",
+   "eventi": [
+    {
+     "i": "2026-11-23T11:30",
+     "f": "2026-11-23T14:00",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    },
+    {
+     "i": "2026-11-24T10:00",
+     "f": "2026-11-24T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-11-24T14:30",
+     "f": "2026-11-24T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-11-25T08:30",
+     "f": "2026-11-25T11:30",
+     "m": "Storia delle Matematiche",
+     "d": "C. Cerroni"
+    },
+    {
+     "i": "2026-11-25T11:30",
+     "f": "2026-11-25T13:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2026-11-26T09:00",
+     "f": "2026-11-26T11:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2026-11-26T11:30",
+     "f": "2026-11-26T14:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-11-27T10:00",
+     "f": "2026-11-27T12:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-11-30T08:30",
+     "f": "2026-11-30T10:30",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-11-30T11:30",
+     "f": "2026-11-30T14:00",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    },
+    {
+     "i": "2026-12-01T10:00",
+     "f": "2026-12-01T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-01T14:30",
+     "f": "2026-12-01T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-02T08:30",
+     "f": "2026-12-02T11:30",
+     "m": "Storia delle Matematiche",
+     "d": "C. Cerroni"
+    },
+    {
+     "i": "2026-12-02T11:30",
+     "f": "2026-12-02T13:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2026-12-03T09:00",
+     "f": "2026-12-03T11:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2026-12-03T11:30",
+     "f": "2026-12-03T14:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-04T10:00",
+     "f": "2026-12-04T12:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-07T11:30",
+     "f": "2026-12-07T14:00",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    },
+    {
+     "i": "2026-12-09T08:30",
+     "f": "2026-12-09T11:30",
+     "m": "Storia delle Matematiche",
+     "d": "C. Cerroni"
+    },
+    {
+     "i": "2026-12-09T11:30",
+     "f": "2026-12-09T13:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2026-12-10T09:00",
+     "f": "2026-12-10T11:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2026-12-10T11:30",
+     "f": "2026-12-10T14:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-11T10:00",
+     "f": "2026-12-11T12:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-14T11:30",
+     "f": "2026-12-14T14:00",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    },
+    {
+     "i": "2026-12-15T10:00",
+     "f": "2026-12-15T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-15T14:30",
+     "f": "2026-12-15T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-16T09:30",
+     "f": "2026-12-16T11:30",
+     "m": "Storia delle Matematiche",
+     "d": "C. Cerroni"
+    },
+    {
+     "i": "2026-12-16T11:30",
+     "f": "2026-12-16T13:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2026-12-17T09:00",
+     "f": "2026-12-17T11:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2026-12-17T11:30",
+     "f": "2026-12-17T14:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-18T10:00",
+     "f": "2026-12-18T12:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-21T11:30",
+     "f": "2026-12-21T14:00",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    },
+    {
+     "i": "2026-12-22T10:00",
+     "f": "2026-12-22T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-22T14:30",
+     "f": "2026-12-22T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2027-01-07T09:00",
+     "f": "2027-01-07T11:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2027-01-07T11:30",
+     "f": "2027-01-07T14:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2027-01-08T10:00",
+     "f": "2027-01-08T12:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2027-01-11T11:30",
+     "f": "2027-01-11T14:00",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    },
+    {
+     "i": "2027-01-12T10:00",
+     "f": "2027-01-12T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2027-01-12T14:30",
+     "f": "2027-01-12T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2027-01-13T11:30",
+     "f": "2027-01-13T13:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2027-01-14T09:00",
+     "f": "2027-01-14T11:30",
+     "m": "Didattica e Metodologia d'Insegnamento della Matematica - Mod. Metodologie per l'Insegnamento in Didattica della Matematica",
+     "d": "B. Di Paola"
+    },
+    {
+     "i": "2027-01-14T11:30",
+     "f": "2027-01-14T14:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2027-01-15T10:00",
+     "f": "2027-01-15T12:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    }
+   ]
+  },
+  {
+   "oid": 560,
+   "id": "aula-2",
+   "nome": "Aula 2",
+   "etichetta": "Aula 2 · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 40,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=560",
+   "eventi": [
+    {
+     "i": "2026-11-23T11:00",
+     "f": "2026-11-23T13:30",
+     "m": "Algebra 3",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-11-23T15:00",
+     "f": "2026-11-23T17:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-11-24T08:30",
+     "f": "2026-11-24T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2026-11-24T11:30",
+     "f": "2026-11-24T13:30",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-11-24T14:00",
+     "f": "2026-11-24T17:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-11-24T14:00",
+     "f": "2026-11-24T17:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-11-25T08:30",
+     "f": "2026-11-25T11:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-11-25T11:30",
+     "f": "2026-11-25T14:00",
+     "m": "Algebra 3",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-11-25T14:30",
+     "f": "2026-11-25T17:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-11-26T09:30",
+     "f": "2026-11-26T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2026-11-26T11:30",
+     "f": "2026-11-26T14:00",
+     "m": "Storia delle Matematiche",
+     "d": "C. Cerroni"
+    },
+    {
+     "i": "2026-11-26T14:30",
+     "f": "2026-11-26T17:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-11-27T08:30",
+     "f": "2026-11-27T10:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-11-27T10:30",
+     "f": "2026-11-27T13:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-11-30T11:00",
+     "f": "2026-11-30T13:30",
+     "m": "Algebra 3",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-11-30T15:00",
+     "f": "2026-11-30T17:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-01T08:30",
+     "f": "2026-12-01T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2026-12-01T11:30",
+     "f": "2026-12-01T13:30",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-12-01T14:00",
+     "f": "2026-12-01T17:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-01T14:00",
+     "f": "2026-12-01T17:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-02T08:30",
+     "f": "2026-12-02T11:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-02T11:30",
+     "f": "2026-12-02T14:00",
+     "m": "Algebra 3",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-02T14:30",
+     "f": "2026-12-02T17:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-12-03T09:30",
+     "f": "2026-12-03T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2026-12-03T11:30",
+     "f": "2026-12-03T14:00",
+     "m": "Storia delle Matematiche",
+     "d": "C. Cerroni"
+    },
+    {
+     "i": "2026-12-03T14:30",
+     "f": "2026-12-03T17:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-12-04T08:30",
+     "f": "2026-12-04T10:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-04T10:30",
+     "f": "2026-12-04T13:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-12-07T11:00",
+     "f": "2026-12-07T13:30",
+     "m": "Algebra 3",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-07T15:00",
+     "f": "2026-12-07T17:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-09T08:30",
+     "f": "2026-12-09T11:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-09T11:30",
+     "f": "2026-12-09T14:00",
+     "m": "Algebra 3",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-09T14:30",
+     "f": "2026-12-09T17:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-12-10T09:30",
+     "f": "2026-12-10T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2026-12-10T11:30",
+     "f": "2026-12-10T14:00",
+     "m": "Storia delle Matematiche",
+     "d": "C. Cerroni"
+    },
+    {
+     "i": "2026-12-10T14:30",
+     "f": "2026-12-10T17:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-12-11T08:30",
+     "f": "2026-12-11T10:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-11T10:30",
+     "f": "2026-12-11T13:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-12-14T11:00",
+     "f": "2026-12-14T13:30",
+     "m": "Algebra 3",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-14T15:00",
+     "f": "2026-12-14T17:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-15T08:30",
+     "f": "2026-12-15T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2026-12-15T11:30",
+     "f": "2026-12-15T13:30",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-12-15T14:00",
+     "f": "2026-12-15T17:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-15T14:00",
+     "f": "2026-12-15T17:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-16T08:30",
+     "f": "2026-12-16T11:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-16T11:30",
+     "f": "2026-12-16T14:00",
+     "m": "Algebra 3",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-16T14:30",
+     "f": "2026-12-16T17:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-12-17T09:30",
+     "f": "2026-12-17T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2026-12-17T11:30",
+     "f": "2026-12-17T14:00",
+     "m": "Storia delle Matematiche",
+     "d": "C. Cerroni"
+    },
+    {
+     "i": "2026-12-17T14:30",
+     "f": "2026-12-17T17:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-12-18T08:30",
+     "f": "2026-12-18T10:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-18T10:30",
+     "f": "2026-12-18T13:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-12-21T11:00",
+     "f": "2026-12-21T13:30",
+     "m": "Algebra 3",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-21T15:00",
+     "f": "2026-12-21T17:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-22T08:30",
+     "f": "2026-12-22T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2026-12-22T11:30",
+     "f": "2026-12-22T13:30",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2026-12-22T14:00",
+     "f": "2026-12-22T17:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-22T14:00",
+     "f": "2026-12-22T17:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2027-01-07T09:30",
+     "f": "2027-01-07T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2027-01-07T14:30",
+     "f": "2027-01-07T17:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2027-01-08T08:30",
+     "f": "2027-01-08T10:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2027-01-08T10:30",
+     "f": "2027-01-08T13:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2027-01-11T11:00",
+     "f": "2027-01-11T13:30",
+     "m": "Algebra 3",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2027-01-11T15:00",
+     "f": "2027-01-11T17:00",
+     "m": "Gruppi Topologici e Gruppi di Lie",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2027-01-12T08:30",
+     "f": "2027-01-12T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2027-01-12T11:30",
+     "f": "2027-01-12T13:30",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2027-01-12T14:00",
+     "f": "2027-01-12T17:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2027-01-12T14:00",
+     "f": "2027-01-12T17:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2027-01-13T08:30",
+     "f": "2027-01-13T11:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2027-01-13T14:30",
+     "f": "2027-01-13T17:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2027-01-14T09:30",
+     "f": "2027-01-14T11:30",
+     "m": "Meccanica Teorica",
+     "d": "M. Lombardo"
+    },
+    {
+     "i": "2027-01-14T14:30",
+     "f": "2027-01-14T17:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    },
+    {
+     "i": "2027-01-15T08:30",
+     "f": "2027-01-15T10:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2027-01-15T10:30",
+     "f": "2027-01-15T13:00",
+     "m": "Fisica 2",
+     "d": "B. Militello"
+    }
+   ]
+  },
+  {
+   "oid": 561,
+   "id": "aula-3",
+   "nome": "Aula 3",
+   "etichetta": "Aula 3 · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 40,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=561",
+   "eventi": [
+    {
+     "i": "2026-11-23T10:30",
+     "f": "2026-11-23T13:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2026-11-23T15:00",
+     "f": "2026-11-23T17:30",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-11-24T08:30",
+     "f": "2026-11-24T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-11-24T11:00",
+     "f": "2026-11-24T13:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-11-24T14:00",
+     "f": "2026-11-24T16:30",
+     "m": "Data Encryption and Codes",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-11-25T08:30",
+     "f": "2026-11-25T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-11-25T11:30",
+     "f": "2026-11-25T14:00",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-11-25T14:00",
+     "f": "2026-11-25T16:30",
+     "m": "Data Encryption and Codes",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-11-26T11:00",
+     "f": "2026-11-26T13:30",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-11-26T15:00",
+     "f": "2026-11-26T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-11-27T09:00",
+     "f": "2026-11-27T11:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-11-27T11:00",
+     "f": "2026-11-27T14:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-11-27T11:00",
+     "f": "2026-11-27T14:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-11-30T10:30",
+     "f": "2026-11-30T13:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2026-11-30T15:00",
+     "f": "2026-11-30T17:30",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-12-01T08:30",
+     "f": "2026-12-01T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-12-01T11:00",
+     "f": "2026-12-01T13:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-12-01T14:00",
+     "f": "2026-12-01T16:30",
+     "m": "Data Encryption and Codes",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-02T08:30",
+     "f": "2026-12-02T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-12-02T11:30",
+     "f": "2026-12-02T14:00",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-02T14:00",
+     "f": "2026-12-02T16:30",
+     "m": "Data Encryption and Codes",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-03T11:00",
+     "f": "2026-12-03T13:30",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-03T15:00",
+     "f": "2026-12-03T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-04T09:00",
+     "f": "2026-12-04T11:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-12-04T11:00",
+     "f": "2026-12-04T14:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-04T11:00",
+     "f": "2026-12-04T14:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-07T10:30",
+     "f": "2026-12-07T13:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2026-12-07T15:00",
+     "f": "2026-12-07T17:30",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-12-09T08:30",
+     "f": "2026-12-09T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-12-09T11:30",
+     "f": "2026-12-09T14:00",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-09T14:00",
+     "f": "2026-12-09T16:30",
+     "m": "Data Encryption and Codes",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-10T11:00",
+     "f": "2026-12-10T13:30",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-10T15:00",
+     "f": "2026-12-10T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-11T09:00",
+     "f": "2026-12-11T11:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-12-11T11:00",
+     "f": "2026-12-11T14:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-11T11:00",
+     "f": "2026-12-11T14:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-14T10:30",
+     "f": "2026-12-14T13:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2026-12-14T15:00",
+     "f": "2026-12-14T17:30",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-12-15T08:30",
+     "f": "2026-12-15T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-12-15T11:00",
+     "f": "2026-12-15T13:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-12-15T14:00",
+     "f": "2026-12-15T16:30",
+     "m": "Data Encryption and Codes",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-16T08:30",
+     "f": "2026-12-16T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-12-16T11:30",
+     "f": "2026-12-16T14:00",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-16T14:00",
+     "f": "2026-12-16T16:30",
+     "m": "Data Encryption and Codes",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2026-12-17T11:00",
+     "f": "2026-12-17T13:30",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-17T15:00",
+     "f": "2026-12-17T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2026-12-18T09:00",
+     "f": "2026-12-18T11:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-12-18T11:00",
+     "f": "2026-12-18T14:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-18T11:00",
+     "f": "2026-12-18T14:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-21T10:30",
+     "f": "2026-12-21T13:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2026-12-21T15:00",
+     "f": "2026-12-21T17:30",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2026-12-22T08:30",
+     "f": "2026-12-22T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-12-22T11:00",
+     "f": "2026-12-22T13:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-12-22T14:00",
+     "f": "2026-12-22T16:30",
+     "m": "Data Encryption and Codes",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2027-01-07T11:00",
+     "f": "2027-01-07T13:30",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2027-01-07T15:00",
+     "f": "2027-01-07T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2027-01-08T09:00",
+     "f": "2027-01-08T11:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2027-01-08T11:00",
+     "f": "2027-01-08T14:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2027-01-08T11:00",
+     "f": "2027-01-08T14:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2027-01-11T10:30",
+     "f": "2027-01-11T13:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2027-01-11T15:00",
+     "f": "2027-01-11T17:30",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2027-01-12T08:30",
+     "f": "2027-01-12T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2027-01-12T11:00",
+     "f": "2027-01-12T13:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2027-01-12T14:00",
+     "f": "2027-01-12T16:30",
+     "m": "Data Encryption and Codes",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2027-01-13T08:30",
+     "f": "2027-01-13T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2027-01-13T11:30",
+     "f": "2027-01-13T14:00",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2027-01-13T14:00",
+     "f": "2027-01-13T16:30",
+     "m": "Data Encryption and Codes",
+     "d": "G. Falcone"
+    },
+    {
+     "i": "2027-01-14T11:00",
+     "f": "2027-01-14T13:30",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2027-01-14T15:00",
+     "f": "2027-01-14T17:00",
+     "m": "Teoria delle Rappresentazioni",
+     "d": "D. La Mattina"
+    },
+    {
+     "i": "2027-01-15T09:00",
+     "f": "2027-01-15T11:00",
+     "m": "Analisi Superiore",
+     "d": "E. Tornatore"
+    },
+    {
+     "i": "2027-01-15T11:00",
+     "f": "2027-01-15T14:00",
+     "m": "Analisi Non Lineare - Mod. Calcolo delle Variazioni",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2027-01-15T11:00",
+     "f": "2027-01-15T14:00",
+     "m": "Analisi Non Lineare",
+     "d": "P. Candito"
+    }
+   ]
+  },
+  {
+   "oid": 562,
+   "id": "aula-4",
+   "nome": "Aula 4",
+   "etichetta": "Aula 4 · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 100,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=562",
+   "eventi": [
+    {
+     "i": "2026-11-23T08:30",
+     "f": "2026-11-23T11:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-11-23T11:00",
+     "f": "2026-11-23T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-11-23T14:00",
+     "f": "2026-11-23T16:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2026-11-24T08:30",
+     "f": "2026-11-24T11:00",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-11-24T11:00",
+     "f": "2026-11-24T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-11-24T14:30",
+     "f": "2026-11-24T17:00",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-11-25T08:30",
+     "f": "2026-11-25T11:00",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-11-25T15:00",
+     "f": "2026-11-25T17:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-11-26T08:30",
+     "f": "2026-11-26T11:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-11-26T11:30",
+     "f": "2026-11-26T14:00",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-11-27T08:30",
+     "f": "2026-11-27T11:00",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-11-27T11:00",
+     "f": "2026-11-27T14:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-11-30T08:30",
+     "f": "2026-11-30T11:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-11-30T11:00",
+     "f": "2026-11-30T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-11-30T14:00",
+     "f": "2026-11-30T16:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2026-12-01T08:30",
+     "f": "2026-12-01T11:00",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-12-01T11:00",
+     "f": "2026-12-01T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-12-01T14:30",
+     "f": "2026-12-01T17:00",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-12-02T08:30",
+     "f": "2026-12-02T11:00",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-12-02T15:00",
+     "f": "2026-12-02T17:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-12-03T08:30",
+     "f": "2026-12-03T11:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-12-03T11:30",
+     "f": "2026-12-03T14:00",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-12-04T08:30",
+     "f": "2026-12-04T11:00",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-04T11:00",
+     "f": "2026-12-04T14:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-07T08:30",
+     "f": "2026-12-07T11:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-12-07T11:00",
+     "f": "2026-12-07T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-12-07T14:00",
+     "f": "2026-12-07T16:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2026-12-09T08:30",
+     "f": "2026-12-09T11:00",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-12-09T15:00",
+     "f": "2026-12-09T17:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-12-10T08:30",
+     "f": "2026-12-10T11:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-12-10T11:30",
+     "f": "2026-12-10T14:00",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-12-11T08:30",
+     "f": "2026-12-11T11:00",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-11T11:00",
+     "f": "2026-12-11T14:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-14T08:30",
+     "f": "2026-12-14T11:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-12-14T11:00",
+     "f": "2026-12-14T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-12-14T14:00",
+     "f": "2026-12-14T16:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2026-12-15T08:30",
+     "f": "2026-12-15T11:00",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-12-15T11:00",
+     "f": "2026-12-15T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-12-15T14:30",
+     "f": "2026-12-15T17:00",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-12-16T08:30",
+     "f": "2026-12-16T11:00",
+     "m": "Calcolo delle Probabilità",
+     "d": "S. Modica"
+    },
+    {
+     "i": "2026-12-16T15:00",
+     "f": "2026-12-16T17:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-12-17T08:30",
+     "f": "2026-12-17T11:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-12-17T11:30",
+     "f": "2026-12-17T14:00",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-12-18T08:30",
+     "f": "2026-12-18T11:00",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-18T11:00",
+     "f": "2026-12-18T14:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-21T08:30",
+     "f": "2026-12-21T11:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-12-21T14:00",
+     "f": "2026-12-21T16:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2026-12-22T08:30",
+     "f": "2026-12-22T11:00",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2026-12-22T14:30",
+     "f": "2026-12-22T17:00",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2027-01-07T08:30",
+     "f": "2027-01-07T11:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2027-01-07T11:30",
+     "f": "2027-01-07T14:00",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2027-01-08T08:30",
+     "f": "2027-01-08T11:00",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2027-01-08T11:00",
+     "f": "2027-01-08T14:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2027-01-11T14:00",
+     "f": "2027-01-11T16:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2027-01-12T08:30",
+     "f": "2027-01-12T11:00",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2027-01-12T14:30",
+     "f": "2027-01-12T17:00",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2027-01-13T15:00",
+     "f": "2027-01-13T17:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2027-01-14T08:30",
+     "f": "2027-01-14T11:30",
+     "m": "Basi di Dati",
+     "d": "S. Mantaci"
+    },
+    {
+     "i": "2027-01-14T11:30",
+     "f": "2027-01-14T14:00",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2027-01-15T08:30",
+     "f": "2027-01-15T11:00",
+     "m": "Algebra Lineare",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2027-01-15T11:00",
+     "f": "2027-01-15T14:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    }
+   ]
+  },
+  {
+   "oid": 563,
+   "id": "aula-5",
+   "nome": "Aula 5",
+   "etichetta": "Aula 5 · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 50,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=563",
+   "eventi": [
+    {
+     "i": "2026-11-23T10:00",
+     "f": "2026-11-23T13:00",
+     "m": "Sistemi Dinamici con Laboratorio - Mod. Mappe, Equilibri, Stabilità",
+     "d": "G. Gambino"
+    },
+    {
+     "i": "2026-11-23T14:00",
+     "f": "2026-11-23T16:00",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-11-24T08:30",
+     "f": "2026-11-24T10:30",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-11-24T11:00",
+     "f": "2026-11-24T13:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2026-11-24T14:30",
+     "f": "2026-11-24T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2026-11-25T08:30",
+     "f": "2026-11-25T11:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2026-11-25T11:30",
+     "f": "2026-11-25T13:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-11-25T14:30",
+     "f": "2026-11-25T17:30",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-11-26T09:00",
+     "f": "2026-11-26T10:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-11-26T10:30",
+     "f": "2026-11-26T13:00",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-11-27T08:30",
+     "f": "2026-11-27T10:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-11-30T10:00",
+     "f": "2026-11-30T13:00",
+     "m": "Sistemi Dinamici con Laboratorio - Mod. Mappe, Equilibri, Stabilità",
+     "d": "G. Gambino"
+    },
+    {
+     "i": "2026-11-30T14:00",
+     "f": "2026-11-30T16:00",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-01T08:30",
+     "f": "2026-12-01T10:30",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-12-01T11:00",
+     "f": "2026-12-01T13:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2026-12-01T14:30",
+     "f": "2026-12-01T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2026-12-02T08:30",
+     "f": "2026-12-02T11:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2026-12-02T11:30",
+     "f": "2026-12-02T13:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-02T14:30",
+     "f": "2026-12-02T17:30",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-12-03T09:00",
+     "f": "2026-12-03T10:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-03T10:30",
+     "f": "2026-12-03T13:00",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-12-04T08:30",
+     "f": "2026-12-04T10:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-12-07T14:00",
+     "f": "2026-12-07T16:00",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-08T14:30",
+     "f": "2026-12-08T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2026-12-09T08:30",
+     "f": "2026-12-09T11:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2026-12-09T11:30",
+     "f": "2026-12-09T13:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-09T14:30",
+     "f": "2026-12-09T17:30",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-12-10T09:00",
+     "f": "2026-12-10T10:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-10T10:30",
+     "f": "2026-12-10T13:00",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-12-11T08:30",
+     "f": "2026-12-11T10:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-12-14T10:00",
+     "f": "2026-12-14T13:00",
+     "m": "Sistemi Dinamici con Laboratorio - Mod. Mappe, Equilibri, Stabilità",
+     "d": "G. Gambino"
+    },
+    {
+     "i": "2026-12-14T14:00",
+     "f": "2026-12-14T16:00",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-15T08:30",
+     "f": "2026-12-15T10:30",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-12-15T11:00",
+     "f": "2026-12-15T13:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2026-12-15T14:30",
+     "f": "2026-12-15T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2026-12-16T08:30",
+     "f": "2026-12-16T11:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2026-12-16T11:30",
+     "f": "2026-12-16T13:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-16T14:30",
+     "f": "2026-12-16T17:30",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-12-17T09:00",
+     "f": "2026-12-17T10:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-17T10:30",
+     "f": "2026-12-17T13:00",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-12-18T08:30",
+     "f": "2026-12-18T10:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2026-12-21T10:00",
+     "f": "2026-12-21T13:00",
+     "m": "Sistemi Dinamici con Laboratorio - Mod. Mappe, Equilibri, Stabilità",
+     "d": "G. Gambino"
+    },
+    {
+     "i": "2026-12-21T14:00",
+     "f": "2026-12-21T16:00",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-22T08:30",
+     "f": "2026-12-22T10:30",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2026-12-22T11:00",
+     "f": "2026-12-22T13:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2026-12-22T14:30",
+     "f": "2026-12-22T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2027-01-07T09:00",
+     "f": "2027-01-07T10:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2027-01-07T10:30",
+     "f": "2027-01-07T13:00",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2027-01-08T08:30",
+     "f": "2027-01-08T10:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    },
+    {
+     "i": "2027-01-11T14:00",
+     "f": "2027-01-11T16:00",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2027-01-12T08:30",
+     "f": "2027-01-12T10:30",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2027-01-12T11:00",
+     "f": "2027-01-12T13:30",
+     "m": "Psicologia ed Ergonomia Cognitiva",
+     "d": "B. Caci"
+    },
+    {
+     "i": "2027-01-12T14:30",
+     "f": "2027-01-12T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2027-01-13T08:30",
+     "f": "2027-01-13T11:30",
+     "m": "Aspetti Etici e Giuridici dell'Intelligenza Artificiale - Mod. Aspetti Giuridici dell'Intelligenza Artificiale",
+     "d": "R. Petruso"
+    },
+    {
+     "i": "2027-01-13T11:30",
+     "f": "2027-01-13T13:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2027-01-13T14:30",
+     "f": "2027-01-13T17:30",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2027-01-14T09:00",
+     "f": "2027-01-14T10:30",
+     "m": "Algebra 2",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2027-01-14T10:30",
+     "f": "2027-01-14T13:00",
+     "m": "Geometria 2",
+     "d": "A. Di Bartolo"
+    },
+    {
+     "i": "2027-01-15T08:30",
+     "f": "2027-01-15T10:30",
+     "m": "Modelli Computazionali",
+     "d": "G. Romana"
+    }
+   ]
+  },
+  {
+   "oid": 564,
+   "id": "aula-6",
+   "nome": "Aula 6",
+   "etichetta": "Aula 6 · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 100,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=564",
+   "eventi": [
+    {
+     "i": "2026-11-23T08:30",
+     "f": "2026-11-23T10:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-11-23T12:30",
+     "f": "2026-11-23T14:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-11-24T10:30",
+     "f": "2026-11-24T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-11-24T14:00",
+     "f": "2026-11-24T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2026-11-25T08:30",
+     "f": "2026-11-25T10:30",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-11-25T10:30",
+     "f": "2026-11-25T13:30",
+     "m": "Analisi Matematica 1 - Mod. Argomenti Introduttivi dell'Analisi",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-11-26T08:30",
+     "f": "2026-11-26T11:30",
+     "m": "Analisi Matematica 1 - Mod. Argomenti Introduttivi dell'Analisi",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-11-26T11:30",
+     "f": "2026-11-26T14:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-11-26T14:00",
+     "f": "2026-11-26T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2026-11-27T09:00",
+     "f": "2026-11-27T11:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-11-27T11:00",
+     "f": "2026-11-27T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-11-30T08:30",
+     "f": "2026-11-30T10:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-11-30T12:30",
+     "f": "2026-11-30T14:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-12-01T10:30",
+     "f": "2026-12-01T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-12-01T14:00",
+     "f": "2026-12-01T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2026-12-02T08:30",
+     "f": "2026-12-02T10:30",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-12-02T10:30",
+     "f": "2026-12-02T13:30",
+     "m": "Analisi Matematica 1 - Mod. Argomenti Introduttivi dell'Analisi",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-03T08:30",
+     "f": "2026-12-03T11:30",
+     "m": "Analisi Matematica 1 - Mod. Argomenti Introduttivi dell'Analisi",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-03T11:30",
+     "f": "2026-12-03T14:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-12-03T14:00",
+     "f": "2026-12-03T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2026-12-04T09:00",
+     "f": "2026-12-04T11:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-12-04T11:00",
+     "f": "2026-12-04T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-12-07T08:30",
+     "f": "2026-12-07T10:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-12-07T12:30",
+     "f": "2026-12-07T14:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-12-09T08:30",
+     "f": "2026-12-09T10:30",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-12-09T10:30",
+     "f": "2026-12-09T13:30",
+     "m": "Analisi Matematica 1 - Mod. Argomenti Introduttivi dell'Analisi",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-10T08:30",
+     "f": "2026-12-10T11:30",
+     "m": "Analisi Matematica 1 - Mod. Argomenti Introduttivi dell'Analisi",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-10T11:30",
+     "f": "2026-12-10T14:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-12-10T14:00",
+     "f": "2026-12-10T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2026-12-11T09:00",
+     "f": "2026-12-11T11:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-12-11T11:00",
+     "f": "2026-12-11T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-12-14T08:30",
+     "f": "2026-12-14T10:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-12-14T12:30",
+     "f": "2026-12-14T14:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-12-15T10:30",
+     "f": "2026-12-15T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-12-15T14:00",
+     "f": "2026-12-15T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2026-12-16T08:30",
+     "f": "2026-12-16T10:30",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-12-16T10:30",
+     "f": "2026-12-16T13:30",
+     "m": "Analisi Matematica 1 - Mod. Argomenti Introduttivi dell'Analisi",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-17T08:30",
+     "f": "2026-12-17T11:30",
+     "m": "Analisi Matematica 1 - Mod. Argomenti Introduttivi dell'Analisi",
+     "d": "P. Candito"
+    },
+    {
+     "i": "2026-12-17T11:30",
+     "f": "2026-12-17T14:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-12-17T14:00",
+     "f": "2026-12-17T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2026-12-18T09:00",
+     "f": "2026-12-18T11:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-12-18T11:00",
+     "f": "2026-12-18T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-12-21T08:30",
+     "f": "2026-12-21T10:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-12-21T12:30",
+     "f": "2026-12-21T14:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2026-12-22T10:30",
+     "f": "2026-12-22T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2026-12-22T14:00",
+     "f": "2026-12-22T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2027-01-07T14:00",
+     "f": "2027-01-07T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2027-01-08T09:00",
+     "f": "2027-01-08T11:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2027-01-08T11:00",
+     "f": "2027-01-08T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2027-01-11T08:30",
+     "f": "2027-01-11T10:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2027-01-11T12:30",
+     "f": "2027-01-11T14:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2027-01-12T10:30",
+     "f": "2027-01-12T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    },
+    {
+     "i": "2027-01-12T14:00",
+     "f": "2027-01-12T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2027-01-13T08:30",
+     "f": "2027-01-13T10:30",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2027-01-14T14:00",
+     "f": "2027-01-14T17:00",
+     "m": "Analisi Matematica 2 - Mod. Serie di Funzioni e Calcolo Differenziale ed Integrale",
+     "d": "B. Brandolini"
+    },
+    {
+     "i": "2027-01-15T09:00",
+     "f": "2027-01-15T11:00",
+     "m": "Geometria 1 C.I. - Mod. Algebra Lineare",
+     "d": "G. La Rosa"
+    },
+    {
+     "i": "2027-01-15T11:00",
+     "f": "2027-01-15T13:30",
+     "m": "Algebra 1",
+     "d": "F. Benanti"
+    }
+   ]
+  },
+  {
+   "oid": 565,
+   "id": "aula-7",
+   "nome": "Aula 7",
+   "etichetta": "Aula 7 · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 60,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=565",
+   "eventi": [
+    {
+     "i": "2026-11-23T10:30",
+     "f": "2026-11-23T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-11-24T08:30",
+     "f": "2026-11-24T11:00",
+     "m": "Laboratorio di Fisica",
+     "d": "A. Agliolo Gallitto"
+    },
+    {
+     "i": "2026-11-25T08:30",
+     "f": "2026-11-25T11:00",
+     "m": "Laboratorio di Fisica",
+     "d": "A. Agliolo Gallitto"
+    },
+    {
+     "i": "2026-11-25T11:30",
+     "f": "2026-11-25T13:30",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    },
+    {
+     "i": "2026-11-30T10:30",
+     "f": "2026-11-30T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-01T08:30",
+     "f": "2026-12-01T11:00",
+     "m": "Laboratorio di Fisica",
+     "d": "A. Agliolo Gallitto"
+    },
+    {
+     "i": "2026-12-02T08:30",
+     "f": "2026-12-02T11:00",
+     "m": "Laboratorio di Fisica",
+     "d": "A. Agliolo Gallitto"
+    },
+    {
+     "i": "2026-12-02T11:30",
+     "f": "2026-12-02T13:30",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    },
+    {
+     "i": "2026-12-07T10:30",
+     "f": "2026-12-07T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-09T08:30",
+     "f": "2026-12-09T11:00",
+     "m": "Laboratorio di Fisica",
+     "d": "A. Agliolo Gallitto"
+    },
+    {
+     "i": "2026-12-09T11:30",
+     "f": "2026-12-09T13:30",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    },
+    {
+     "i": "2026-12-14T10:30",
+     "f": "2026-12-14T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-15T08:30",
+     "f": "2026-12-15T11:00",
+     "m": "Laboratorio di Fisica",
+     "d": "A. Agliolo Gallitto"
+    },
+    {
+     "i": "2026-12-16T08:30",
+     "f": "2026-12-16T11:00",
+     "m": "Laboratorio di Fisica",
+     "d": "A. Agliolo Gallitto"
+    },
+    {
+     "i": "2026-12-16T11:30",
+     "f": "2026-12-16T13:30",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    },
+    {
+     "i": "2026-12-21T10:30",
+     "f": "2026-12-21T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2026-12-22T08:30",
+     "f": "2026-12-22T11:00",
+     "m": "Laboratorio di Fisica",
+     "d": "A. Agliolo Gallitto"
+    },
+    {
+     "i": "2027-01-11T10:30",
+     "f": "2027-01-11T12:30",
+     "m": "Algebra Non Commutativa",
+     "d": "F. Martino"
+    },
+    {
+     "i": "2027-01-12T08:30",
+     "f": "2027-01-12T11:00",
+     "m": "Laboratorio di Fisica",
+     "d": "A. Agliolo Gallitto"
+    },
+    {
+     "i": "2027-01-13T08:30",
+     "f": "2027-01-13T11:00",
+     "m": "Laboratorio di Fisica",
+     "d": "A. Agliolo Gallitto"
+    },
+    {
+     "i": "2027-01-13T11:30",
+     "f": "2027-01-13T13:30",
+     "m": "Complements of Mathematical Analysis",
+     "d": "F. Tulone"
+    }
+   ]
+  },
+  {
+   "oid": 566,
+   "id": "lab-1",
+   "nome": "Laboratorio 1",
+   "etichetta": "Lab. 1 · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 20,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=566",
+   "eventi": [
+    {
+     "i": "2026-11-23T10:30",
+     "f": "2026-11-23T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    },
+    {
+     "i": "2026-11-24T10:30",
+     "f": "2026-11-24T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2026-11-25T10:30",
+     "f": "2026-11-25T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    },
+    {
+     "i": "2026-11-30T10:30",
+     "f": "2026-11-30T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    },
+    {
+     "i": "2026-12-01T10:30",
+     "f": "2026-12-01T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2026-12-02T10:30",
+     "f": "2026-12-02T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    },
+    {
+     "i": "2026-12-07T10:30",
+     "f": "2026-12-07T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    },
+    {
+     "i": "2026-12-09T10:30",
+     "f": "2026-12-09T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    },
+    {
+     "i": "2026-12-14T10:30",
+     "f": "2026-12-14T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    },
+    {
+     "i": "2026-12-15T10:30",
+     "f": "2026-12-15T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2026-12-16T10:30",
+     "f": "2026-12-16T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    },
+    {
+     "i": "2026-12-21T10:30",
+     "f": "2026-12-21T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    },
+    {
+     "i": "2026-12-22T10:30",
+     "f": "2026-12-22T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2027-01-11T10:30",
+     "f": "2027-01-11T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    },
+    {
+     "i": "2027-01-12T10:30",
+     "f": "2027-01-12T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2027-01-13T10:30",
+     "f": "2027-01-13T13:00",
+     "m": "Nature Inspired Algorithms for Optimization",
+     "d": "R. Rizzo"
+    }
+   ]
+  },
+  {
+   "oid": 567,
+   "id": "lab-2",
+   "nome": "Laboratorio 2",
+   "etichetta": "Lab. 2 · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 12,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=567",
+   "eventi": []
+  },
+  {
+   "oid": 588,
+   "id": "lab-3",
+   "nome": "Laboratorio 3",
+   "etichetta": "Lab. 3 · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 25,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=588",
+   "eventi": [
+    {
+     "i": "2026-11-23T09:00",
+     "f": "2026-11-23T11:30",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-11-23T14:30",
+     "f": "2026-11-23T17:00",
+     "m": "Cloud and High Performance Computing",
+     "d": "F. Reale"
+    },
+    {
+     "i": "2026-11-24T10:00",
+     "f": "2026-11-24T13:00",
+     "m": "Pattern Discovery for Life Sciences",
+     "d": "C. Epifanio"
+    },
+    {
+     "i": "2026-11-24T14:30",
+     "f": "2026-11-24T17:00",
+     "m": "Information Retrieval and Natural Language Processing",
+     "d": "G. Pilato"
+    },
+    {
+     "i": "2026-11-25T10:00",
+     "f": "2026-11-25T13:00",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-11-25T14:30",
+     "f": "2026-11-25T17:00",
+     "m": "Information Retrieval and Natural Language Processing",
+     "d": "G. Pilato"
+    },
+    {
+     "i": "2026-11-26T10:30",
+     "f": "2026-11-26T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2026-11-26T14:30",
+     "f": "2026-11-26T17:00",
+     "m": "Cloud and High Performance Computing",
+     "d": "F. Reale"
+    },
+    {
+     "i": "2026-11-27T10:30",
+     "f": "2026-11-27T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-11-30T09:00",
+     "f": "2026-11-30T11:30",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-11-30T11:30",
+     "f": "2026-11-30T14:00",
+     "m": "Pattern Discovery for Life Sciences",
+     "d": "C. Epifanio"
+    },
+    {
+     "i": "2026-11-30T14:30",
+     "f": "2026-11-30T17:00",
+     "m": "Cloud and High Performance Computing",
+     "d": "F. Reale"
+    },
+    {
+     "i": "2026-12-01T10:00",
+     "f": "2026-12-01T13:00",
+     "m": "Pattern Discovery for Life Sciences",
+     "d": "C. Epifanio"
+    },
+    {
+     "i": "2026-12-01T14:30",
+     "f": "2026-12-01T17:00",
+     "m": "Information Retrieval and Natural Language Processing",
+     "d": "G. Pilato"
+    },
+    {
+     "i": "2026-12-02T10:00",
+     "f": "2026-12-02T13:00",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-02T14:30",
+     "f": "2026-12-02T17:00",
+     "m": "Information Retrieval and Natural Language Processing",
+     "d": "G. Pilato"
+    },
+    {
+     "i": "2026-12-03T10:30",
+     "f": "2026-12-03T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2026-12-03T14:30",
+     "f": "2026-12-03T17:00",
+     "m": "Cloud and High Performance Computing",
+     "d": "F. Reale"
+    },
+    {
+     "i": "2026-12-04T10:30",
+     "f": "2026-12-04T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-07T09:00",
+     "f": "2026-12-07T11:30",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-07T11:30",
+     "f": "2026-12-07T14:00",
+     "m": "Pattern Discovery for Life Sciences",
+     "d": "C. Epifanio"
+    },
+    {
+     "i": "2026-12-07T14:30",
+     "f": "2026-12-07T17:00",
+     "m": "Cloud and High Performance Computing",
+     "d": "F. Reale"
+    },
+    {
+     "i": "2026-12-09T10:00",
+     "f": "2026-12-09T13:00",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-09T14:30",
+     "f": "2026-12-09T17:00",
+     "m": "Information Retrieval and Natural Language Processing",
+     "d": "G. Pilato"
+    },
+    {
+     "i": "2026-12-10T10:30",
+     "f": "2026-12-10T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2026-12-10T14:30",
+     "f": "2026-12-10T17:00",
+     "m": "Cloud and High Performance Computing",
+     "d": "F. Reale"
+    },
+    {
+     "i": "2026-12-11T10:30",
+     "f": "2026-12-11T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-14T09:00",
+     "f": "2026-12-14T11:30",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-14T11:30",
+     "f": "2026-12-14T14:00",
+     "m": "Pattern Discovery for Life Sciences",
+     "d": "C. Epifanio"
+    },
+    {
+     "i": "2026-12-14T14:30",
+     "f": "2026-12-14T17:00",
+     "m": "Cloud and High Performance Computing",
+     "d": "F. Reale"
+    },
+    {
+     "i": "2026-12-15T10:00",
+     "f": "2026-12-15T13:00",
+     "m": "Pattern Discovery for Life Sciences",
+     "d": "C. Epifanio"
+    },
+    {
+     "i": "2026-12-15T14:30",
+     "f": "2026-12-15T17:00",
+     "m": "Information Retrieval and Natural Language Processing",
+     "d": "G. Pilato"
+    },
+    {
+     "i": "2026-12-16T10:00",
+     "f": "2026-12-16T13:00",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-16T14:30",
+     "f": "2026-12-16T17:00",
+     "m": "Information Retrieval and Natural Language Processing",
+     "d": "G. Pilato"
+    },
+    {
+     "i": "2026-12-17T10:30",
+     "f": "2026-12-17T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2026-12-17T14:30",
+     "f": "2026-12-17T17:00",
+     "m": "Cloud and High Performance Computing",
+     "d": "F. Reale"
+    },
+    {
+     "i": "2026-12-18T10:30",
+     "f": "2026-12-18T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2026-12-21T09:00",
+     "f": "2026-12-21T11:30",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-21T11:30",
+     "f": "2026-12-21T14:00",
+     "m": "Pattern Discovery for Life Sciences",
+     "d": "C. Epifanio"
+    },
+    {
+     "i": "2026-12-21T14:30",
+     "f": "2026-12-21T17:00",
+     "m": "Cloud and High Performance Computing",
+     "d": "F. Reale"
+    },
+    {
+     "i": "2026-12-22T10:00",
+     "f": "2026-12-22T13:00",
+     "m": "Pattern Discovery for Life Sciences",
+     "d": "C. Epifanio"
+    },
+    {
+     "i": "2026-12-22T14:30",
+     "f": "2026-12-22T17:00",
+     "m": "Information Retrieval and Natural Language Processing",
+     "d": "G. Pilato"
+    },
+    {
+     "i": "2027-01-07T10:30",
+     "f": "2027-01-07T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2027-01-08T10:30",
+     "f": "2027-01-08T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    },
+    {
+     "i": "2027-01-11T09:00",
+     "f": "2027-01-11T11:30",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2027-01-12T14:30",
+     "f": "2027-01-12T17:00",
+     "m": "Information Retrieval and Natural Language Processing",
+     "d": "G. Pilato"
+    },
+    {
+     "i": "2027-01-13T10:00",
+     "f": "2027-01-13T13:00",
+     "m": "Knowledge Representation and Reasoning",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2027-01-13T14:30",
+     "f": "2027-01-13T17:00",
+     "m": "Information Retrieval and Natural Language Processing",
+     "d": "G. Pilato"
+    },
+    {
+     "i": "2027-01-14T10:30",
+     "f": "2027-01-14T13:00",
+     "m": "Artificial Intelligence and Deep Learning",
+     "d": "G. Lo Bosco"
+    },
+    {
+     "i": "2027-01-15T10:30",
+     "f": "2027-01-15T13:30",
+     "m": "Calcolo delle Probabilità",
+     "d": "G. Sanfilippo"
+    }
+   ]
+  },
+  {
+   "oid": 2068,
+   "id": "lab-bib",
+   "nome": "Laboratorio Biblioteca",
+   "etichetta": "Lab. Bib · Ed. 34",
+   "edificio": "Edificio 34",
+   "posti": 50,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=2068",
+   "eventi": [
+    {
+     "i": "2026-11-23T10:30",
+     "f": "2026-11-23T12:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-11-23T14:30",
+     "f": "2026-11-23T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2026-11-24T08:30",
+     "f": "2026-11-24T10:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-11-24T10:30",
+     "f": "2026-11-24T13:00",
+     "m": "Sistemi Dinamici con Laboratorio - Mod. Mappe, Equilibri, Stabilità",
+     "d": "G. Gambino"
+    },
+    {
+     "i": "2026-11-25T08:30",
+     "f": "2026-11-25T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-11-25T11:00",
+     "f": "2026-11-25T14:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-11-25T14:30",
+     "f": "2026-11-25T17:00",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-11-26T08:30",
+     "f": "2026-11-26T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-11-26T11:30",
+     "f": "2026-11-26T13:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-11-26T15:00",
+     "f": "2026-11-26T17:30",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-11-27T08:30",
+     "f": "2026-11-27T11:00",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-11-27T11:00",
+     "f": "2026-11-27T13:30",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-11-30T10:30",
+     "f": "2026-11-30T12:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-11-30T14:30",
+     "f": "2026-11-30T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2026-12-01T10:30",
+     "f": "2026-12-01T13:00",
+     "m": "Sistemi Dinamici con Laboratorio - Mod. Mappe, Equilibri, Stabilità",
+     "d": "G. Gambino"
+    },
+    {
+     "i": "2026-12-02T08:30",
+     "f": "2026-12-02T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-12-02T11:00",
+     "f": "2026-12-02T14:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-12-02T14:30",
+     "f": "2026-12-02T17:00",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-12-03T08:30",
+     "f": "2026-12-03T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-12-03T11:30",
+     "f": "2026-12-03T13:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-12-03T15:00",
+     "f": "2026-12-03T17:30",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-04T08:30",
+     "f": "2026-12-04T11:00",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-12-04T11:00",
+     "f": "2026-12-04T13:30",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-12-07T10:30",
+     "f": "2026-12-07T12:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-12-07T14:30",
+     "f": "2026-12-07T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2026-12-09T08:30",
+     "f": "2026-12-09T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-12-09T11:00",
+     "f": "2026-12-09T14:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-12-09T14:30",
+     "f": "2026-12-09T17:00",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-12-10T08:30",
+     "f": "2026-12-10T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-12-10T11:30",
+     "f": "2026-12-10T13:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-12-10T15:00",
+     "f": "2026-12-10T17:30",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-11T08:30",
+     "f": "2026-12-11T11:00",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-12-11T11:00",
+     "f": "2026-12-11T13:30",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-12-14T10:30",
+     "f": "2026-12-14T12:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-12-14T14:30",
+     "f": "2026-12-14T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2026-12-15T08:30",
+     "f": "2026-12-15T10:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-12-15T10:30",
+     "f": "2026-12-15T13:00",
+     "m": "Sistemi Dinamici con Laboratorio - Mod. Mappe, Equilibri, Stabilità",
+     "d": "G. Gambino"
+    },
+    {
+     "i": "2026-12-16T08:30",
+     "f": "2026-12-16T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-12-16T11:00",
+     "f": "2026-12-16T14:00",
+     "m": "Informatica Teorica",
+     "d": "G. Castiglione"
+    },
+    {
+     "i": "2026-12-16T14:30",
+     "f": "2026-12-16T17:00",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-12-17T08:30",
+     "f": "2026-12-17T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-12-17T11:30",
+     "f": "2026-12-17T13:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-12-17T15:00",
+     "f": "2026-12-17T17:30",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-18T08:30",
+     "f": "2026-12-18T11:00",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-12-18T11:00",
+     "f": "2026-12-18T13:30",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2026-12-21T10:30",
+     "f": "2026-12-21T12:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-12-21T14:30",
+     "f": "2026-12-21T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2026-12-22T08:30",
+     "f": "2026-12-22T10:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2026-12-22T10:30",
+     "f": "2026-12-22T13:00",
+     "m": "Sistemi Dinamici con Laboratorio - Mod. Mappe, Equilibri, Stabilità",
+     "d": "G. Gambino"
+    },
+    {
+     "i": "2027-01-07T08:30",
+     "f": "2027-01-07T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2027-01-07T11:30",
+     "f": "2027-01-07T13:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2027-01-07T15:00",
+     "f": "2027-01-07T17:30",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2027-01-08T08:30",
+     "f": "2027-01-08T11:00",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2027-01-08T11:00",
+     "f": "2027-01-08T13:30",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2027-01-11T10:30",
+     "f": "2027-01-11T12:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2027-01-11T14:30",
+     "f": "2027-01-11T17:30",
+     "m": "Principi di Intelligenza Artificiale",
+     "d": "D. Amato"
+    },
+    {
+     "i": "2027-01-12T08:30",
+     "f": "2027-01-12T10:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2027-01-13T08:30",
+     "f": "2027-01-13T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2027-01-13T14:30",
+     "f": "2027-01-13T17:00",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2027-01-14T08:30",
+     "f": "2027-01-14T11:00",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    },
+    {
+     "i": "2027-01-14T11:30",
+     "f": "2027-01-14T13:30",
+     "m": "Programmazione con Laboratorio - Mod. Programmazione Strutturata",
+     "d": "D. Tegolo"
+    },
+    {
+     "i": "2027-01-14T15:00",
+     "f": "2027-01-14T17:30",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2027-01-15T08:30",
+     "f": "2027-01-15T11:00",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2027-01-15T11:00",
+     "f": "2027-01-15T13:30",
+     "m": "Visione Artificiale",
+     "d": "C. Valenti"
+    }
+   ]
+  },
+  {
+   "oid": 3911,
+   "id": "aula-magna-consorzio",
+   "nome": "Aula Magna",
+   "etichetta": "Aula Magna · Consorzio Agrario",
+   "edificio": "Ex Consorzio Agrario",
+   "posti": 184,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=3911",
+   "eventi": [
+    {
+     "i": "2026-11-23T08:30",
+     "f": "2026-11-23T11:30",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2026-11-23T11:30",
+     "f": "2026-11-23T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2026-11-24T08:30",
+     "f": "2026-11-24T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-11-24T11:00",
+     "f": "2026-11-24T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-11-25T08:30",
+     "f": "2026-11-25T11:00",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-11-25T11:00",
+     "f": "2026-11-25T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2026-11-26T08:30",
+     "f": "2026-11-26T11:00",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2026-11-26T11:00",
+     "f": "2026-11-26T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-11-30T08:30",
+     "f": "2026-11-30T11:30",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2026-11-30T11:30",
+     "f": "2026-11-30T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2026-12-01T08:30",
+     "f": "2026-12-01T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-01T11:00",
+     "f": "2026-12-01T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-02T08:30",
+     "f": "2026-12-02T11:00",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-02T11:00",
+     "f": "2026-12-02T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2026-12-03T08:30",
+     "f": "2026-12-03T11:00",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2026-12-03T11:00",
+     "f": "2026-12-03T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-07T11:30",
+     "f": "2026-12-07T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2026-12-09T08:30",
+     "f": "2026-12-09T11:00",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-09T11:00",
+     "f": "2026-12-09T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2026-12-10T08:30",
+     "f": "2026-12-10T11:00",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2026-12-10T11:00",
+     "f": "2026-12-10T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-11T08:30",
+     "f": "2026-12-11T11:00",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2026-12-14T08:30",
+     "f": "2026-12-14T11:30",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2026-12-14T11:30",
+     "f": "2026-12-14T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2026-12-15T08:30",
+     "f": "2026-12-15T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-15T11:00",
+     "f": "2026-12-15T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-16T08:30",
+     "f": "2026-12-16T11:00",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-16T11:00",
+     "f": "2026-12-16T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2026-12-17T08:30",
+     "f": "2026-12-17T11:00",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2026-12-17T11:00",
+     "f": "2026-12-17T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-21T08:30",
+     "f": "2026-12-21T11:30",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2026-12-21T11:30",
+     "f": "2026-12-21T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2026-12-22T08:30",
+     "f": "2026-12-22T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-22T11:00",
+     "f": "2026-12-22T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2027-01-07T08:30",
+     "f": "2027-01-07T11:00",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2027-01-07T11:00",
+     "f": "2027-01-07T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2027-01-11T08:30",
+     "f": "2027-01-11T11:30",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2027-01-11T11:30",
+     "f": "2027-01-11T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2027-01-12T08:30",
+     "f": "2027-01-12T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2027-01-12T11:00",
+     "f": "2027-01-12T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2027-01-13T08:30",
+     "f": "2027-01-13T11:00",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2027-01-13T11:00",
+     "f": "2027-01-13T14:00",
+     "m": "Geometria",
+     "d": "P. Mercuri"
+    },
+    {
+     "i": "2027-01-14T08:30",
+     "f": "2027-01-14T11:00",
+     "m": "Analisi Matematica I",
+     "d": "D. Caponetti"
+    },
+    {
+     "i": "2027-01-14T11:00",
+     "f": "2027-01-14T14:00",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    }
+   ]
+  },
+  {
+   "oid": 3912,
+   "id": "lab-c1",
+   "nome": "Lab. Informatico C1",
+   "etichetta": "Lab. Informatico C1 · Consorzio Agrario",
+   "edificio": "Ex Consorzio Agrario",
+   "posti": 54,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=3912",
+   "eventi": [
+    {
+     "i": "2026-11-23T08:30",
+     "f": "2026-11-23T10:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-11-23T10:30",
+     "f": "2026-11-23T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-11-23T10:30",
+     "f": "2026-11-23T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-11-23T15:00",
+     "f": "2026-11-23T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-11-24T08:30",
+     "f": "2026-11-24T11:00",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-11-24T11:00",
+     "f": "2026-11-24T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-11-24T11:00",
+     "f": "2026-11-24T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-11-24T14:30",
+     "f": "2026-11-24T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-11-25T11:00",
+     "f": "2026-11-25T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-11-25T11:00",
+     "f": "2026-11-25T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-11-25T14:30",
+     "f": "2026-11-25T17:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-11-26T08:30",
+     "f": "2026-11-26T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-11-26T11:00",
+     "f": "2026-11-26T13:30",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-11-27T08:30",
+     "f": "2026-11-27T11:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-11-30T08:30",
+     "f": "2026-11-30T10:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-11-30T10:30",
+     "f": "2026-11-30T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-11-30T10:30",
+     "f": "2026-11-30T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-11-30T15:00",
+     "f": "2026-11-30T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-01T08:30",
+     "f": "2026-12-01T11:00",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-01T11:00",
+     "f": "2026-12-01T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-01T11:00",
+     "f": "2026-12-01T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-01T14:30",
+     "f": "2026-12-01T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-02T11:00",
+     "f": "2026-12-02T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-02T11:00",
+     "f": "2026-12-02T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-02T14:30",
+     "f": "2026-12-02T17:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-03T08:30",
+     "f": "2026-12-03T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-12-03T11:00",
+     "f": "2026-12-03T13:30",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-12-03T15:00",
+     "f": "2026-12-03T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-04T08:30",
+     "f": "2026-12-04T11:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-04T11:00",
+     "f": "2026-12-04T13:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-07T08:30",
+     "f": "2026-12-07T10:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-12-07T10:30",
+     "f": "2026-12-07T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-07T10:30",
+     "f": "2026-12-07T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-07T15:00",
+     "f": "2026-12-07T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-08T11:00",
+     "f": "2026-12-08T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-08T11:00",
+     "f": "2026-12-08T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-09T11:00",
+     "f": "2026-12-09T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-09T11:00",
+     "f": "2026-12-09T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-09T14:30",
+     "f": "2026-12-09T17:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-10T08:30",
+     "f": "2026-12-10T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-12-10T11:00",
+     "f": "2026-12-10T13:30",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-12-10T15:00",
+     "f": "2026-12-10T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-11T08:30",
+     "f": "2026-12-11T11:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-11T11:00",
+     "f": "2026-12-11T13:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-14T08:30",
+     "f": "2026-12-14T10:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-12-14T10:30",
+     "f": "2026-12-14T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-14T10:30",
+     "f": "2026-12-14T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-14T15:00",
+     "f": "2026-12-14T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-15T08:30",
+     "f": "2026-12-15T11:00",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-15T11:00",
+     "f": "2026-12-15T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-15T11:00",
+     "f": "2026-12-15T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-15T14:30",
+     "f": "2026-12-15T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-16T11:00",
+     "f": "2026-12-16T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-16T11:00",
+     "f": "2026-12-16T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-16T14:30",
+     "f": "2026-12-16T17:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-17T08:30",
+     "f": "2026-12-17T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2026-12-17T11:00",
+     "f": "2026-12-17T13:30",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2026-12-17T15:00",
+     "f": "2026-12-17T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-18T08:30",
+     "f": "2026-12-18T11:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-18T11:00",
+     "f": "2026-12-18T13:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-21T08:30",
+     "f": "2026-12-21T10:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-12-21T10:30",
+     "f": "2026-12-21T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-21T10:30",
+     "f": "2026-12-21T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-21T15:00",
+     "f": "2026-12-21T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-22T08:30",
+     "f": "2026-12-22T11:00",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2026-12-22T11:00",
+     "f": "2026-12-22T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-22T11:00",
+     "f": "2026-12-22T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2026-12-22T14:30",
+     "f": "2026-12-22T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2027-01-07T08:30",
+     "f": "2027-01-07T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2027-01-07T11:00",
+     "f": "2027-01-07T13:30",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2027-01-07T15:00",
+     "f": "2027-01-07T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2027-01-08T08:30",
+     "f": "2027-01-08T11:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2027-01-08T11:00",
+     "f": "2027-01-08T13:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2027-01-11T08:30",
+     "f": "2027-01-11T10:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2027-01-11T10:30",
+     "f": "2027-01-11T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2027-01-11T10:30",
+     "f": "2027-01-11T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2027-01-11T15:00",
+     "f": "2027-01-11T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2027-01-12T08:30",
+     "f": "2027-01-12T11:00",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2027-01-12T11:00",
+     "f": "2027-01-12T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2027-01-12T11:00",
+     "f": "2027-01-12T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2027-01-12T14:30",
+     "f": "2027-01-12T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2027-01-13T11:00",
+     "f": "2027-01-13T13:30",
+     "m": "Ingegneria e Sicurezza del Software",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2027-01-13T11:00",
+     "f": "2027-01-13T13:30",
+     "m": "Ingegneria del Software per IA",
+     "d": "S. Rombo"
+    },
+    {
+     "i": "2027-01-13T14:30",
+     "f": "2027-01-13T17:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2027-01-14T08:30",
+     "f": "2027-01-14T11:00",
+     "m": "Natural Language Processing",
+     "d": "S. Calderaro"
+    },
+    {
+     "i": "2027-01-14T11:00",
+     "f": "2027-01-14T13:30",
+     "m": "Visione Artificiale",
+     "d": "F. Bellavia"
+    },
+    {
+     "i": "2027-01-14T15:00",
+     "f": "2027-01-14T17:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    },
+    {
+     "i": "2027-01-15T08:30",
+     "f": "2027-01-15T11:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2027-01-15T11:00",
+     "f": "2027-01-15T13:30",
+     "m": "Programmazione con Laboratorio I",
+     "d": "D. Garlisi"
+    }
+   ]
+  },
+  {
+   "oid": 3913,
+   "id": "lab-c2",
+   "nome": "Lab. Informatico C2",
+   "etichetta": "Lab. Informatico C2 · Consorzio Agrario",
+   "edificio": "Ex Consorzio Agrario",
+   "posti": 54,
+   "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=3913",
+   "eventi": [
+    {
+     "i": "2026-11-23T10:30",
+     "f": "2026-11-23T13:30",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-11-24T14:30",
+     "f": "2026-11-24T17:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-11-26T08:30",
+     "f": "2026-11-26T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-11-26T11:00",
+     "f": "2026-11-26T13:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-11-26T14:30",
+     "f": "2026-11-26T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-11-27T10:30",
+     "f": "2026-11-27T13:30",
+     "m": "Matematica Discreta",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-11-30T10:30",
+     "f": "2026-11-30T13:30",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-01T14:30",
+     "f": "2026-12-01T17:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-03T08:30",
+     "f": "2026-12-03T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-03T11:00",
+     "f": "2026-12-03T13:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-12-03T14:30",
+     "f": "2026-12-03T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-07T10:30",
+     "f": "2026-12-07T13:30",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-10T08:30",
+     "f": "2026-12-10T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-10T11:00",
+     "f": "2026-12-10T13:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-12-10T14:30",
+     "f": "2026-12-10T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-14T10:30",
+     "f": "2026-12-14T13:30",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-15T14:30",
+     "f": "2026-12-15T17:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2026-12-17T08:30",
+     "f": "2026-12-17T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2026-12-17T11:00",
+     "f": "2026-12-17T13:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2026-12-17T14:30",
+     "f": "2026-12-17T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-21T10:30",
+     "f": "2026-12-21T13:30",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2026-12-22T14:30",
+     "f": "2026-12-22T17:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2027-01-07T08:30",
+     "f": "2027-01-07T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2027-01-07T11:00",
+     "f": "2027-01-07T13:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2027-01-07T14:30",
+     "f": "2027-01-07T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2027-01-11T10:30",
+     "f": "2027-01-11T13:30",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    },
+    {
+     "i": "2027-01-12T14:30",
+     "f": "2027-01-12T17:00",
+     "m": "Linguaggi di Programmazione",
+     "d": "G. Fici"
+    },
+    {
+     "i": "2027-01-14T08:30",
+     "f": "2027-01-14T11:00",
+     "m": "Programmazione con Laboratorio",
+     "d": "M. Sciortino"
+    },
+    {
+     "i": "2027-01-14T11:00",
+     "f": "2027-01-14T13:30",
+     "m": "Reti di Calcolatori",
+     "d": "F. Giuliano"
+    },
+    {
+     "i": "2027-01-14T14:30",
+     "f": "2027-01-14T17:00",
+     "m": "Logica Computazionale",
+     "d": "M. Tabacchi"
+    }
+   ]
+  }
+ ]
+}

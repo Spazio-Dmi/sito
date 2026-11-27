@@ -58,6 +58,14 @@ const notizie = (await getCollection('notizie'))
     </div>
   </section>
 
+  <section class="sezione" id="home-aule" hidden>
+    <div class="contenitore">
+      <h2>Aule libere adesso</h2>
+      <div class="home-libere" id="home-libere"></div>
+      <p style="margin-top: 20px;"><a class="bottone chiaro" href="/aule/">Stato di tutte le aule →</a></p>
+    </div>
+  </section>
+
   <section class="sezione">
     <div class="contenitore">
       <h2>Ultime notizie</h2>
@@ -81,6 +89,37 @@ const notizie = (await getCollection('notizie'))
 
 <script>
   import { statoOggi, type InfoBiblioteca } from '../scripts/biblioteca';
+  import { caricaOccupazione, statoAula } from '../scripts/occupazione';
+
+  caricaOccupazione().then((occ) => {
+    if (!occ) return;
+    const lista = document.getElementById('home-libere');
+    const sezione = document.getElementById('home-aule');
+    if (!lista || !sezione) return;
+    const libere = occ.aule.map((a) => ({ a, s: statoAula(a, occ) })).filter((x) => x.s.stato === 'libera');
+    const chiuso = occ.aule.some((a) => statoAula(a, occ).stato === 'chiuso');
+    if (!libere.length && !chiuso) return;
+    for (const { a, s } of libere) {
+      const voce = document.createElement('a');
+      voce.className = 'adesso-voce';
+      voce.href = `/aule/#${a.id}`;
+      const nome = document.createElement('span');
+      nome.className = 'adesso-nome';
+      nome.textContent = a.nome;
+      const det = document.createElement('span');
+      det.className = 'adesso-dettaglio';
+      det.textContent = `${a.edificio === 'Edificio 34' ? 'Ed. 34' : 'Consorzio'} · ${s.testo.replace(/^Libera /, '')}`;
+      voce.append(nome, det);
+      lista.append(voce);
+    }
+    if (!libere.length) {
+      const p = document.createElement('p');
+      p.className = 'avviso';
+      p.textContent = 'In questo momento gli edifici sono chiusi (aperti lunedì–venerdì, 8:00–19:30).';
+      lista.append(p);
+    }
+    sezione.hidden = false;
+  });
   const card = document.getElementById('home-bib');
   const testo = document.getElementById('home-bib-testo');
   if (card?.dataset.info && testo) {

@@ -374,3 +374,37 @@ a.lez-aula:hover { color: var(--accento); }
 .box-nero .oggi-lista a.lez-aula:hover { color: var(--accento); }
 .scheda-corso .chip { min-height: 40px; padding: 6px 14px; }
 @media (max-width: 600px) { .titolo-pagina .anni-link .pillola { display: none; } }
+
+/* ---------- Aule libere / occupate ---------- */
+:root { --verde: #1f8a4c; --verde-chiaro: #d8f5e1; --rosso: #c0392b; --rosso-chiaro: #fbe0dc; }
+.piantina .spia { fill: transparent; stroke: none; pointer-events: none; }
+.piantina .stato-libera .spia { fill: var(--verde); stroke: var(--bianco); stroke-width: 4; }
+.piantina .stato-occupata .spia { fill: var(--rosso); stroke: var(--bianco); stroke-width: 4; }
+.spia-pill { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--bianco); flex: none; vertical-align: -2px; }
+.spia-pill.libera { background: var(--verde); }
+.spia-pill.occupata { background: var(--rosso); }
+.adesso-box { display: flex; flex-direction: column; gap: 14px; }
+.adesso-colonne { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.adesso-titolo { margin: 0 0 10px; font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: 1.6rem; text-transform: uppercase; display: flex; align-items: center; gap: 10px; }
+.adesso-lista { display: flex; flex-wrap: wrap; gap: 8px; }
+.adesso-voce { display: flex; flex-direction: column; text-decoration: none; background: var(--bianco); color: var(--nero); border-radius: 12px; padding: 8px 12px; border-left: 6px solid var(--verde); min-width: 140px; }
+.adesso-voce.occupata { border-left-color: var(--rosso); }
+.adesso-voce:hover { color: var(--nero); transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--accento); }
+.adesso-nome { font-weight: 800; }
+.adesso-dettaglio { font-size: 0.78rem; font-weight: 600; color: var(--grigio); }
+.adesso-vuoto { margin: 0; font-weight: 600; opacity: 0.85; }
+.adesso-nota { margin: 0; font-size: 0.78rem; font-weight: 600; color: #bdb6c2; }
+.info-stato { margin: 14px 0 0 !important; display: inline-block; padding: 6px 12px; border-radius: 999px; font-weight: 800 !important; font-size: 0.85rem; }
+.info-stato.libera { background: var(--verde-chiaro); color: #11502c; }
+.info-stato.occupata { background: var(--rosso-chiaro); color: #7a1d12; }
+.info-stato.chiuso, .info-stato.sconosciuto { background: #333; color: var(--bianco); }
+.info-oggi { margin-top: 12px; display: flex; flex-direction: column; gap: 6px; font-size: 0.85rem; }
+.info-oggi-titolo { font-size: 0.72rem !important; font-weight: 800 !important; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.75; }
+.info-oggi-riga { display: flex; gap: 10px; font-weight: 600; }
+.info-oggi-ora { font-weight: 800; white-space: nowrap; color: #f0c7ea; }
+@media (max-width: 700px) { .adesso-colonne { grid-template-columns: 1fr; } .adesso-voce { min-width: 0; flex: 1 1 140px; } }
+
+/* home: aule libere adesso */
+.home-libere { display: flex; flex-wrap: wrap; gap: 10px; }
+.home-libere .adesso-voce { background: var(--bianco); border: 3px solid var(--nero); border-left: 8px solid var(--verde); border-radius: 14px; }
+.box-nero a.adesso-voce, .box-nero a.adesso-voce:hover { color: var(--nero); }

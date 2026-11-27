@@ -79,17 +79,22 @@ export interface AltraAula {
 }
 
 export const ALTRE_AULE: AltraAula[] = [
+  { id: 'lab-2', nome: 'Laboratorio 2', edificio: 'Edificio 34', dove: 'Posizione da confermare.', daConfermare: true },
   { id: 'lab-3', nome: 'Laboratorio 3', edificio: 'Edificio 34', dove: 'Posizione da confermare.', daConfermare: true },
   { id: 'aula-magna-consorzio', nome: 'Aula Magna', edificio: 'Ex Consorzio Agrario', dove: 'Via Archirafi 11. Piantina in arrivo.' },
   { id: 'lab-c1', nome: 'Laboratorio Informatico C1', edificio: 'Ex Consorzio Agrario', dove: 'Via Archirafi 11. Piantina in arrivo.' },
   { id: 'lab-c2', nome: 'Laboratorio Informatico C2', edificio: 'Ex Consorzio Agrario', dove: 'Via Archirafi 11. Piantina in arrivo.' },
 ];
 
+// Stanze di cui leggiamo il calendario da UniPa (vedi strumenti/sync-aule.mjs)
+export const CON_CALENDARIO = ['aula-1', 'aula-2', 'aula-3', 'aula-4', 'aula-5', 'aula-6', 'aula-7', 'lab-1', 'lab-2', 'lab-3', 'lab-bib', 'aula-magna-consorzio', 'lab-c1', 'lab-c2'];
+
 // Dal nome dell'aula negli orari all'identificativo nella pagina /aule/
 export function idAula(aula: string): string {
   const n = aula.match(/^Aula (\d) · Ed\. 34/);
   if (n) return `aula-${n[1]}`;
   if (/^Lab\. 1 · Ed\. 34/.test(aula)) return 'lab-1';
+  if (/^Lab\. 2/.test(aula)) return 'lab-2';
   if (/^Lab\. 3/.test(aula)) return 'lab-3';
   if (/^Lab\. Bib/.test(aula)) return 'lab-bib';
   if (/^Aula Magna · Consorzio/.test(aula)) return 'aula-magna-consorzio';

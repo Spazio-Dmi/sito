@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { STANZE, STANZE_BIBLIOTECA, PIANI, PIANO_BIBLIOTECA, ALTRE_AULE } from '../data/aule';
+import { STANZE, STANZE_BIBLIOTECA, PIANI, PIANO_BIBLIOTECA, ALTRE_AULE, CON_CALENDARIO } from '../data/aule';
 
 const tutte = [...STANZE, ...STANZE_BIBLIOTECA];
 const cliccabili = tutte.filter((s) => s.breve !== '' || s.tipo === 'aula');
@@ -35,6 +35,23 @@ const centro = (s: (typeof tutte)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s.
           <h3>Ex Consorzio Agrario</h3>
           <p>Via Archirafi 11 · Aula Magna, Lab. Informatici C1 e C2. Apri in Maps ↗</p>
         </a>
+      </div>
+    </section>
+
+    <section class="sezione" id="adesso" hidden>
+      <div class="box-nero adesso-box">
+        <p class="oggi-etichetta" id="adesso-quando">Adesso</p>
+        <div class="adesso-colonne">
+          <div>
+            <h3 class="adesso-titolo"><span class="spia-pill libera"></span> Libere</h3>
+            <div class="adesso-lista" id="lista-libere"></div>
+          </div>
+          <div>
+            <h3 class="adesso-titolo"><span class="spia-pill occupata"></span> Occupate</h3>
+            <div class="adesso-lista" id="lista-occupate"></div>
+          </div>
+        </div>
+        <p class="adesso-nota" id="adesso-nota"></p>
       </div>
     </section>
 
@@ -80,6 +97,7 @@ const centro = (s: (typeof tutte)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s.
                     aria-label={attiva ? s.nome : undefined}
                   >
                     <rect x={s.x} y={s.y} width={s.w} height={s.h} />
+                    {CON_CALENDARIO.includes(s.id) && <circle class="spia" cx={s.x + s.w - 26} cy={s.y + 26} r="13" />}
                     {numero && <text class="num-aula" x={cx} y={cy + 4} text-anchor="middle">{s.breve}</text>}
                     {numero && <text class="sotto-aula" x={cx} y={cy + 48} text-anchor="middle">AULA</text>}
                     {!numero && s.breve && (
@@ -98,12 +116,16 @@ const centro = (s: (typeof tutte)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s.
           <p class="mappa-info-edificio" id="info-edificio">Edificio 34 · Via Archirafi 34</p>
           <h3 id="info-nome">Tocca una stanza</h3>
           <p id="info-dove">Entri da via Archirafi (la freccia in basso). Il corridoio attraversa tutto il piano terra; dietro le scale c'è l'uscita verso il cortile con i laboratori B e C.</p>
+          <p class="info-stato" id="info-stato" hidden></p>
+          <div class="info-oggi" id="info-oggi" hidden></div>
           <ul class="legenda">
             <li><span class="quad tipo-aula"></span> Aule</li>
             <li><span class="quad tipo-lab"></span> Laboratori</li>
             <li><span class="quad tipo-studio"></span> Studio</li>
             <li><span class="quad tipo-servizio"></span> Servizi</li>
             <li><span class="quad tipo-ufficio"></span> Uffici</li>
+            <li><span class="spia-pill libera"></span> Libera ora</li>
+            <li><span class="spia-pill occupata"></span> Occupata ora</li>
           </ul>
           <p class="nota-orari" style="margin-top: 12px;">Schema indicativo, non in scala.</p>
         </aside>
@@ -145,6 +167,9 @@ const centro = (s: (typeof tutte)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s.
 </Base>
 
 <script>
+  import { caricaOccupazione, statoAula, eventiDelGiorno, bella, ora, quandoAggiornato, type Occupazione } from '../scripts/occupazione';
+  let occ: Occupazione | null = null;
+  let selezionata = '';
   const pannello = document.getElementById('mappa-info');
   const info = JSON.parse(pannello?.dataset.info ?? '{}') as Record<string, { nome: string; dove: string; edificio: string }>;
   const pianoDi = JSON.parse(pannello?.dataset.piani ?? '{}') as Record<string, string>;
@@ -172,6 +197,8 @@ const centro = (s: (typeof tutte)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s.
     const stanze = document.querySelectorAll<SVGGElement>(`.stanza[data-id="${id}"]`);
     stanze.forEach((s) => s.classList.add('selezionata'));
     document.querySelectorAll(`.voce-aula[data-id="${id}"]`).forEach((e) => e.classList.add('selezionata'));
+    selezionata = id;
+    mostraStatoAula();
     scrivi('info-edificio', voce.edificio);
     scrivi('info-nome', voce.nome);
     scrivi('info-dove', voce.dove);
@@ -214,4 +241,72 @@ const centro = (s: (typeof tutte)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s.
   };
   window.addEventListener('hashchange', daIndirizzo);
   daIndirizzo();
+
+  // ---------- aule libere / occupate ----------
+  function crea(tag: string, classe: string, testo?: string) {
+    const e = document.createElement(tag);
+    e.className = classe;
+    if (testo !== undefined) e.textContent = testo;
+    return e;
+  }
+
+  function mostraStatoAula() {
+    const statoEl = document.getElementById('info-stato');
+    const oggiEl = document.getElementById('info-oggi');
+    if (!statoEl || !oggiEl) return;
+    const aula = occ?.aule.find((a) => a.id === selezionata);
+    if (!occ || !aula) { statoEl.hidden = true; oggiEl.hidden = true; return; }
+    const s = statoAula(aula, occ);
+    statoEl.textContent = s.stato === 'occupata' && s.evento ? `${s.testo} · ${bella(s.evento.m)}` : s.testo;
+    statoEl.className = `info-stato ${s.stato}`;
+    statoEl.hidden = false;
+    const eventi = eventiDelGiorno(aula);
+    oggiEl.replaceChildren(crea('p', 'info-oggi-titolo', eventi.length ? 'Oggi in questa stanza' : 'Oggi nessuna lezione in calendario'));
+    for (const e of eventi) {
+      const riga = crea('div', 'info-oggi-riga');
+      riga.append(crea('span', 'info-oggi-ora', `${ora(e.i)}–${ora(e.f)}`), crea('span', '', bella(e.m)));
+      oggiEl.append(riga);
+    }
+    oggiEl.hidden = false;
+  }
+
+  function aggiornaStati() {
+    if (!occ) return;
+    const libere = document.getElementById('lista-libere')!;
+    const occupate = document.getElementById('lista-occupate')!;
+    libere.replaceChildren();
+    occupate.replaceChildren();
+    let chiuso = false;
+    let sconosciuto = false;
+    for (const aula of occ.aule) {
+      const s = statoAula(aula, occ);
+      document.querySelectorAll(`.stanza[data-id="${aula.id}"]`).forEach((g) => {
+        g.classList.remove('stato-libera', 'stato-occupata');
+        if (s.stato === 'libera' || s.stato === 'occupata') g.classList.add(`stato-${s.stato}`);
+      });
+      if (s.stato === 'chiuso') { chiuso = true; continue; }
+      if (s.stato === 'sconosciuto') { sconosciuto = true; continue; }
+      const voce = crea('a', `adesso-voce ${s.stato}`) as HTMLAnchorElement;
+      voce.href = `#${aula.id}`;
+      voce.append(crea('span', 'adesso-nome', aula.nome), crea('span', 'adesso-dettaglio', `${aula.edificio === 'Edificio 34' ? 'Ed. 34' : 'Consorzio'} · ${s.testo.replace(/^(Libera|Occupata) /, '')}`));
+      if (s.stato === 'occupata' && s.evento) voce.title = bella(s.evento.m);
+      voce.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', `#${aula.id}`); seleziona(aula.id, true); });
+      (s.stato === 'libera' ? libere : occupate).append(voce);
+    }
+    const quando = document.getElementById('adesso-quando')!;
+    const nota = document.getElementById('adesso-nota')!;
+    const orario = new Date().toLocaleString('it-IT', { weekday: 'long', hour: '2-digit', minute: '2-digit' });
+    quando.textContent = `Adesso · ${orario}`;
+    if (!libere.children.length) libere.append(crea('p', 'adesso-vuoto', chiuso ? 'Gli edifici sono chiusi in questo momento (aperti lun–ven 8:00–19:30).' : sconosciuto ? 'Non ci sono dati per oggi.' : 'Nessuna aula libera.'));
+    if (!occupate.children.length) occupate.append(crea('p', 'adesso-vuoto', '—'));
+    nota.textContent = `Dati dal calendario aule UniPa${occ.fonte === 'offweb' ? `, aggiornati il ${quandoAggiornato(occ)}` : ' (calendari delle lezioni)'}. Eventi non in calendario (riunioni, esami straordinari) potrebbero non comparire.`;
+    document.getElementById('adesso')!.hidden = false;
+    mostraStatoAula();
+  }
+
+  caricaOccupazione().then((dati) => {
+    occ = dati;
+    aggiornaStati();
+    setInterval(aggiornaStati, 60_000);
+  });
 </script>

@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import fs from 'node:fs';
 import dati from '../../../data/orari.json';
 
 export function getStaticPaths() {
@@ -27,12 +28,70 @@ const materie = chiavi.map((k, i) => ({ ...viste.get(k)!, colore: PALETTE[i % PA
 const indice = new Map(chiavi.map((k, i) => [k, i]));
 
 // Dati compatti per il browser: [giorno, inizio, fine, materia, aula]
-const settimane = corso.settimane.map((s) => ({
-  dal: s.dal,
-  l: s.lezioni
-    .filter((l) => l.anno === anno && GIORNI.includes(l.giorno))
-    .map((l) => [GIORNI.indexOf(l.giorno), l.inizio, l.fine, indice.get(chiave(l))!, l.aula]),
-}));
+type Riga = [number, string, string, number, string];
+const lunediDi = (g: string) => {
+  const d = new Date(g + 'T12:00:00Z');
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+  return d.toISOString().slice(0, 10);
+};
+const daPdf = new Map<string, Riga[]>(
+  corso.settimane.map((s) => [
+    lunediDi(s.dal),
+    s.lezioni
+      .filter((l) => l.anno === anno && GIORNI.includes(l.giorno))
+      .map((l) => [GIORNI.indexOf(l.giorno), l.inizio, l.fine, indice.get(chiave(l))!, l.aula] as Riga),
+  ])
+);
+
+// Se c'è il calendario aggiornato da UniPa (public/occupazione.json, scaricato in automatico),
+// le settimane che copre prendono il posto di quelle dei PDF.
+const norm = (t: string) =>
+  t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/\(\s*\d+\s*cfu\s*\)/g, ' ').replace(/['’`]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const cognome = (d: string) => norm(d).split(' ').filter((p) => p.length > 2).pop() ?? '';
+const candidati = chiavi.map((k, i) => {
+  const [insegnamento, docente] = k.split('|');
+  return { i, pieno: norm(insegnamento), nome: norm(materie[i].nome), cognome: cognome(docente) };
+});
+function materiaDi(evento: { m: string; d: string }) {
+  const m = norm(evento.m);
+  const doc = norm(evento.d);
+  // stessa materia e (se UniPa lo indica) stesso docente: materie con lo stesso nome
+  // possono essere insegnate in altri corsi da altri docenti
+  const trovati = candidati.filter(
+    (c) => (m === c.pieno || m === c.nome || m.startsWith(c.nome + ' mod ')) && (!doc || !c.cognome || doc.includes(c.cognome))
+  );
+  return trovati[0]?.i;
+}
+
+let occupazione: { fonte: string; dal: string; al: string; aggiornato: string; aule: { etichetta: string; eventi: { i: string; f: string; m: string; d: string }[] }[] } | null = null;
+try { occupazione = JSON.parse(fs.readFileSync(`${process.cwd()}/public/occupazione.json`, 'utf8')); } catch {}
+
+const dalVivo = new Map<string, Riga[]>();
+if (occupazione && occupazione.fonte === 'offweb') {
+  for (const aula of occupazione.aule) {
+    for (const e of aula.eventi) {
+      const m = materiaDi(e);
+      if (m === undefined) continue;
+      const giorno = e.i.slice(0, 10);
+      const g = (new Date(giorno + 'T12:00:00Z').getUTCDay() + 6) % 7;
+      if (g > 4) continue;
+      const sett = lunediDi(giorno);
+      if (!dalVivo.has(sett)) dalVivo.set(sett, []);
+      dalVivo.get(sett)!.push([g, e.i.slice(11, 16), e.f.slice(11, 16), m, aula.etichetta]);
+    }
+  }
+}
+const tutteLeSettimane = [...new Set([...daPdf.keys(), ...dalVivo.keys()])].sort();
+const senzaDoppioni = (righe: Riga[]) => {
+  const visti = new Set<string>();
+  return righe.filter((r) => { const k = `${r[0]}|${r[1]}|${r[3]}|${r[4]}`; if (visti.has(k)) return false; visti.add(k); return true; });
+};
+const settimane = tutteLeSettimane.map((dal) => ({ dal, l: senzaDoppioni(dalVivo.get(dal) ?? daPdf.get(dal) ?? []) }));
+const usaDalVivo = dalVivo.size > 0;
+const aggiornatoVivo = usaDalVivo && occupazione
+  ? new Date(occupazione.aggiornato).toLocaleString('it-IT', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' })
+  : '';
 
 const json = JSON.stringify({ materie, settimane }).replace(/</g, '\\u003c');
 const titolo = `${corso.nome} · ${anno}° anno`;
@@ -86,7 +145,10 @@ const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('
         ))}
       </div>
       <p class="nota-orari" style="margin-bottom: 40px;">
-        Dati presi dai calendari ufficiali delle lezioni UniPa, aggiornati al {aggiornato}. In caso di dubbi fa sempre fede il sito ufficiale del corso di laurea.
+        {usaDalVivo
+          ? `Orari letti in automatico dal calendario aule UniPa (ultimo aggiornamento: ${aggiornatoVivo}); per le altre settimane, dai calendari delle lezioni del ${aggiornato}.`
+          : `Dati presi dai calendari ufficiali delle lezioni UniPa, aggiornati al ${aggiornato}.`}
+        In caso di dubbi fa sempre fede il sito ufficiale del corso di laurea.
       </p>
     </section>
   </div>
