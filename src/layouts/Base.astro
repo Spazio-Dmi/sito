@@ -6,7 +6,8 @@ interface Props {
   descrizione?: string;
 }
 
-const { titolo, descrizione = 'Notizie, orari e appunti per gli studenti del Dipartimento di Matematica e Informatica.' } = Astro.props;
+const INSTAGRAM = 'https://www.instagram.com/spaziodmi/';
+const { titolo, descrizione = 'Spazio DMI, una community per gli studenti del Dipartimento di Matematica e Informatica: notizie, orari, aule libere e biblioteca.' } = Astro.props;
 const titoloCompleto = titolo ? `${titolo} · Spazio DMI` : 'Spazio DMI';
 const percorso = Astro.url.pathname;
 
@@ -14,7 +15,6 @@ const voci = [
   { href: '/', testo: 'Home' },
   { href: '/notizie/', testo: 'Notizie' },
   { href: '/orari/', testo: 'Orari' },
-  { href: '/appunti/', testo: 'Appunti' },
   { href: '/aule/', testo: 'Aule' },
   { href: '/biblioteca/', testo: 'Biblioteca' },
 ];
@@ -30,6 +30,7 @@ function attivo(href: string) {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#2a0d27" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>{titoloCompleto}</title>
@@ -59,6 +60,10 @@ function attivo(href: string) {
           {voci.map((v) => (
             <a href={v.href} class={attivo(v.href) ? 'attivo' : ''}>{v.testo}</a>
           ))}
+          <a href={INSTAGRAM} class="nav-ig" target="_blank" rel="noopener" aria-label="Spazio DMI su Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2" /><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor" /></svg>
+            <span class="nav-ig-testo">Instagram</span>
+          </a>
         </nav>
       </div>
     </header>
@@ -68,16 +73,29 @@ function attivo(href: string) {
     </main>
 
     <footer class="footer">
-      <div class="contenitore">
-        <span class="footer-logo">
-          <img src="/logo-bianco.png" alt="" width="44" height="44" class="logo-img" />
-          © {new Date().getFullYear()} Spazio DMI · Dipartimento di Matematica e Informatica
-        </span>
-        <span class="mano">fatto da studenti, per studenti</span>
+      <div class="contenitore footer-griglia">
+        <div class="footer-marchio">
+          <img src="/logo-bianco.png" alt="" width="64" height="64" class="footer-logo-img" />
+          <div>
+            <p class="footer-nome">Spazio DMI</p>
+            <p class="mano">una community per studenti</p>
+          </div>
+        </div>
+        <nav class="footer-link" aria-label="Collegamenti">
+          {voci.map((v) => <a href={v.href}>{v.testo}</a>)}
+        </nav>
+        <a class="footer-ig" href={INSTAGRAM} target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2" /><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor" /></svg>
+          @spaziodmi
+        </a>
+      </div>
+      <div class="contenitore footer-fondo">
+        © {new Date().getFullYear()} Spazio DMI · Dipartimento di Matematica e Informatica · Università di Palermo
       </div>
     </footer>
 
     <script>
+      // menu a tendina su telefono
       const header = document.getElementById('header');
       const bottone = document.getElementById('menu-bottone');
       bottone?.addEventListener('click', () => {
@@ -85,6 +103,34 @@ function attivo(href: string) {
         bottone.setAttribute('aria-expanded', String(aperto));
         bottone.setAttribute('aria-label', aperto ? 'Chiudi il menu' : 'Apri il menu');
       });
+
+      // intestazione con ombra quando si scorre
+      const ombra = () => header?.classList.toggle('scorrendo', window.scrollY > 8);
+      window.addEventListener('scroll', ombra, { passive: true });
+      ombra();
+
+      // animazione di comparsa degli elementi mentre si scorre la pagina
+      const fermo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!fermo && 'IntersectionObserver' in window) {
+        const osserva = new IntersectionObserver(
+          (voci) => voci.forEach((v) => {
+            if (v.isIntersecting) {
+              v.target.classList.add('visibile');
+              osserva.unobserve(v.target);
+            }
+          }),
+          { rootMargin: '0px 0px -40px 0px', threshold: 0.08 }
+        );
+        const daAnimare = document.querySelectorAll<HTMLElement>(
+          '.sezione .scheda, .sezione h2, .titolo-sezione, .box-nero, .blocco-orario, .contribuisci, .mappa-scorri, .materia, .ig-banner'
+        );
+        daAnimare.forEach((el) => {
+          const fratelli = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
+          el.style.setProperty('--ritardo', `${Math.min(fratelli, 6) * 70}ms`);
+          el.classList.add('rivela');
+          osserva.observe(el);
+        });
+      }
     </script>
   </body>
 </html>

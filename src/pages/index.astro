@@ -23,33 +23,53 @@ const notizie = (await getCollection('notizie'))
 
 <Base>
   <section class="hero">
-    <div class="contenitore">
-      <img src="/logo.png" alt="Logo di Spazio DMI" width="220" height="220" class="hero-logo" />
-      <h1>SPAZIO <span class="viola">DMI</span></h1>
-      <p class="scritta-mano">fatto da studenti, per studenti!</p>
-      <p class="sottotitolo">Notizie, orari e appunti per chi studia al Dipartimento di Matematica e Informatica.</p>
+    <div class="contenitore hero-griglia">
+      <div class="hero-testo">
+        <div class="informa hero-informa"><span class="pallino"></span> Dipartimento di Matematica e Informatica · UniPa</div>
+        <h1>
+          <span class="hero-riga">SPAZIO</span>
+          <span class="hero-riga viola">DMI</span>
+        </h1>
+        <p class="scritta-mano">una community per studenti!</p>
+        <p class="sottotitolo">Notizie, orari delle lezioni, aule libere in tempo reale e biblioteca: tutto quello che serve a chi studia al DMI, in un posto solo.</p>
+        <div class="hero-azioni">
+          <a class="bottone bottone-chiaro-hero" href="/orari/">Orari di oggi →</a>
+          <a class="bottone bottone-contorno" href="/aule/">Aule libere</a>
+        </div>
+      </div>
+      <div class="hero-logo-box" aria-hidden="true">
+        <img src="/logo-bianco.png" alt="" width="320" height="320" class="hero-logo" />
+      </div>
     </div>
   </section>
 
+  <div class="nastro" aria-hidden="true">
+    <div class="nastro-scorre">
+      {[0, 1].map(() => (
+        <span>SPAZIO DMI <i>✦</i> UNA COMMUNITY PER STUDENTI <i>✦</i> NOTIZIE <i>✦</i> ORARI <i>✦</i> AULE LIBERE <i>✦</i> BIBLIOTECA <i>✦</i> @SPAZIODMI <i>✦</i> </span>
+      ))}
+    </div>
+  </div>
+
   <section class="sezione">
     <div class="contenitore">
-      <div class="griglia">
-        <a class="scheda" href="/notizie/">
+      <div class="griglia griglia-4">
+        <a class="scheda scheda-colore" href="/notizie/" style="--colore: #74226C">
           <div class="scheda-icona">📣</div>
           <h3>Notizie</h3>
           <p>Avvisi, eventi e novità dal dipartimento e dall'associazione.</p>
         </a>
-        <a class="scheda" href="/orari/">
+        <a class="scheda scheda-colore" href="/orari/" style="--colore: #0F7B78">
           <div class="scheda-icona">🗓️</div>
           <h3>Orari</h3>
-          <p>Le lezioni della settimana per corso di laurea e anno, con aule e docenti.</p>
+          <p>Le lezioni di oggi e della settimana, per corso di laurea e anno.</p>
         </a>
-        <a class="scheda" href="/appunti/">
-          <div class="scheda-icona">📚</div>
-          <h3>Appunti</h3>
-          <p>Appunti e materiali condivisi, organizzati per corso.</p>
+        <a class="scheda scheda-colore" href="/aule/" style="--colore: #D9622B">
+          <div class="scheda-icona">📍</div>
+          <h3>Aule</h3>
+          <p>Mappa del dipartimento e aule libere in tempo reale.</p>
         </a>
-        <a class="scheda" href="/biblioteca/" id="home-bib" data-info={infoBiblioteca ? JSON.stringify(infoBiblioteca) : ''}>
+        <a class="scheda scheda-colore" href="/biblioteca/" id="home-bib" style="--colore: #2F5DA8" data-info={infoBiblioteca ? JSON.stringify(infoBiblioteca) : ''}>
           <div class="scheda-icona">🏛️</div>
           <h3>Biblioteca</h3>
           <p id="home-bib-testo">Orari, avvisi e servizi della biblioteca di Matematica e Informatica.</p>
@@ -60,7 +80,7 @@ const notizie = (await getCollection('notizie'))
 
   <section class="sezione" id="home-aule" hidden>
     <div class="contenitore">
-      <h2>Aule libere adesso</h2>
+      <h2><span class="spia-pill libera pulsa"></span> Aule libere adesso</h2>
       <div class="home-libere" id="home-libere"></div>
       <p style="margin-top: 20px;"><a class="bottone chiaro" href="/aule/">Stato di tutte le aule →</a></p>
     </div>
@@ -77,6 +97,22 @@ const notizie = (await getCollection('notizie'))
         </div>
       )}
       <p style="margin-top: 28px;"><a class="bottone" href="/notizie/">Tutte le notizie →</a></p>
+    </div>
+  </section>
+
+  <section class="sezione">
+    <div class="contenitore">
+      <a class="ig-banner" href="https://www.instagram.com/spaziodmi/" target="_blank" rel="noopener">
+        <span class="ig-icona" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="46" height="46"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" /><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor" /></svg>
+        </span>
+        <span class="ig-testo">
+          <span class="ig-piccolo">Seguici su Instagram</span>
+          <span class="ig-grande">@spaziodmi</span>
+          <span class="ig-mano">avvisi, eventi e novità dal DMI</span>
+        </span>
+        <span class="ig-freccia" aria-hidden="true">→</span>
+      </a>
     </div>
   </section>
 

@@ -10,6 +10,7 @@ Da oggi trovate qui tutto quello che serve a chi studia al **Dipartimento di Mat
 
 - le **notizie** e gli avvisi più importanti;
 - gli **orari** delle lezioni;
-- gli **appunti** condivisi dagli studenti, divisi per corso.
+- le **aule libere** in tempo reale e la mappa del dipartimento;
+- gli orari della **biblioteca**.
 
-Il sito è appena nato e crescerà con il vostro aiuto. Se avete appunti da condividere, scriveteci!
+Il sito è appena nato e crescerà con il vostro aiuto. Seguiteci anche su Instagram: [@spaziodmi](https://www.instagram.com/spaziodmi/)!
