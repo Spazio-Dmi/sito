@@ -1,0 +1,279 @@
+{
+ "aggiornato": "2026-11-27T21:00:00.000Z",
+ "notizie": [
+  {
+   "id": "dmi-news-recruiting-day-online-best-engage",
+   "titolo": "Recruiting Day online Best Engage",
+   "data": "2026-11-24",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Lavoro e tirocini",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Recruiting-Day-online-Best-Engage/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-avviso-test-di-attribuzione-ofa-30-novembre-2026",
+   "titolo": "Avviso test di attribuzione OFA | 30 novembre 2026",
+   "data": "2026-11-20",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Scadenze",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Avviso-test-di-attribuzione-OFA--30-novembre-2026-00003/",
+   "importante": true,
+   "corsi": [
+    "informatica"
+   ]
+  },
+  {
+   "id": "dmi-bacheca-aggiornamento-bando-per-l-elezione-del-coordinatore-del-consiglio-inte",
+   "titolo": "Aggiornamento: Bando per l'elezione del Coordinatore del Consiglio Interclasse dei Corsi di Studio in Informatica 2026/2029",
+   "data": "2026-11-18",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Aggiornamento-Bando-per-lelezione-del-Coordinatore-del-Consiglio-Interclasse-dei-Corsi-di-Studio-in-Informatica-2026-2029/",
+   "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "ersu-quarto-scorrimento-graduatorie-servizio-abitativo-posto-letto-a-a-2026",
+   "titolo": "QUARTO scorrimento graduatorie servizio abitativo (posto letto) a.a. 2026/2027",
+   "data": "2026-11-12",
+   "fonte": "ERSU Palermo",
+   "gruppo": "ersu",
+   "categoria": "Posti letto",
+   "riassunto": "",
+   "link": "https://www.ersupalermo.it/2026/11/12/quarto-scorrimento-graduatorie-servizio-abitativo-posto-letto-a-a-2026-2027/",
+   "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "ersu-designazione-dei-primi-assegnatari-di-primo-anno-di-borsa-di-studio",
+   "titolo": "Designazione dei primi assegnatari di primo anno di borsa di studio",
+   "data": "2026-11-06",
+   "fonte": "ERSU Palermo",
+   "gruppo": "ersu",
+   "categoria": "Borse di studio",
+   "riassunto": "",
+   "link": "https://www.ersupalermo.it/2026/11/06/designazione-degli-assegnatari-di-primo-anno-di-borsa-di-studio/",
+   "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-recruiting-day-online-reply",
+   "titolo": "Recruiting Day online Reply",
+   "data": "2026-11-03",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Lavoro e tirocini",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Recruiting-Day-online-Reply-00003/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-le-culture-contano-formiamoci-in-presenza",
+   "titolo": "Le Culture Contano formiamoci... in presenza",
+   "data": "2026-10-30",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Avvisi",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Le-Culture-Contano-formiamoci...-in-presenza/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "ersu-terzo-scorrimento-graduatorie-servizio-abitativo-posto-letto-a-a-2026-",
+   "titolo": "Terzo scorrimento graduatorie servizio abitativo (posto letto) a.a. 2026/2027",
+   "data": "2026-10-29",
+   "fonte": "ERSU Palermo",
+   "gruppo": "ersu",
+   "categoria": "Posti letto",
+   "riassunto": "",
+   "link": "https://www.ersupalermo.it/2026/10/29/terzo-scorrimento-graduatorie-servizio-abitativo-posto-letto-a-a-2026-2027/",
+   "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "cds-2460-bacheca-corso-e-learning-english-b1",
+   "titolo": "Corso E-learning English B1",
+   "data": "2026-10-28",
+   "fonte": "Informatica",
+   "gruppo": "corsi",
+   "categoria": "Bacheca",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Corso-E-learning-English-B1-00002/",
+   "importante": false,
+   "corsi": [
+    "informatica"
+   ]
+  },
+  {
+   "id": "cds-2460-news-incontro-col-mondo-del-lavoro",
+   "titolo": "Incontro col mondo del lavoro",
+   "data": "2026-10-26",
+   "fonte": "Informatica",
+   "gruppo": "corsi",
+   "categoria": "Lavoro e tirocini",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Incontro-col-mondo-del-lavoro-00001/",
+   "importante": false,
+   "corsi": [
+    "informatica"
+   ]
+  },
+  {
+   "id": "cds-2460-news-incontro-con-il-mondo-del-lavoro",
+   "titolo": "Incontro con il mondo del lavoro",
+   "data": "2026-10-23",
+   "fonte": "Informatica",
+   "gruppo": "corsi",
+   "categoria": "Lavoro e tirocini",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Incontro-con-il-mondo-del-lavoro-00005/",
+   "importante": false,
+   "corsi": [
+    "informatica"
+   ]
+  },
+  {
+   "id": "dmi-news-dall-idea-all-impresa-yes-i-start-up-sicilia-ii",
+   "titolo": "Dall'idea all'impresa: Yes I Start Up Sicilia II",
+   "data": "2026-10-13",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Avvisi",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Dallidea-allimpresa-Yes-I-Start-Up-Sicilia-II-00001/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-webinar-presentazione-horizon-bcg-edizione-2027-aperte-le-candidature",
+   "titolo": "Webinar \"Presentazione Horizon@BCG Edizione 2027 - aperte le candidature\"",
+   "data": "2026-10-13",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Eventi",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Webinar-Presentazione-HorizonBCG-Edizione-2027---aperte-le-candidature/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "dmi-bacheca-secondo-bando-di-selezione-incarichi-di-attivita-didattica-integrativa",
+   "titolo": "Secondo bando di selezione incarichi di attività didattica integrativa A.A. 2026/2027",
+   "data": "2026-10-12",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Secondo-bando-di-selezione-incarichi-di-attivit-didattica-integrativa-A.A.-2026-2027/",
+   "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "cds-2460-news-lezioni-07-ottobre-2026",
+   "titolo": "Lezioni 07 ottobre 2026",
+   "data": "2026-10-06",
+   "fonte": "Informatica",
+   "gruppo": "corsi",
+   "categoria": "Didattica",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Lezioni-07-ottobre-2026-00001/",
+   "importante": false,
+   "corsi": [
+    "informatica"
+   ]
+  },
+  {
+   "id": "dmi-news-recruiting-day-online-tintschl-ag",
+   "titolo": "Recruiting Day online Tintschl AG",
+   "data": "2026-09-29",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Lavoro e tirocini",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Recruiting-Day-online-Tintschl-AG/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-aggiornamento-date-avviso-precorsi-di-matematica-l-35-ed-l-31",
+   "titolo": "Aggiornamento date: Avviso Precorsi di Matematica – L-35 ed L-31",
+   "data": "2026-09-17",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Scadenze",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Aggiornamento-date-Avviso-Precorsi-di-Matematica--L-35-ed-L-31/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-aggiornamento-approvazione-atti-conferimento-di-un-incarico-di-student",
+   "titolo": "Aggiornamento: Approvazione atti conferimento di un incarico di studente tutor nell'ambito dell'Apple Foundation Program",
+   "data": "2026-09-10",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/AggiornamentoApprovazione-atti-conferimento-di-un-incarico-di-studente-tutor-nellambito-dellApple-Foundation-Program/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "dmi-bacheca-bando-per-la-selezione-di-tutor-alla-pari-per-studenti-con-disabilita-",
+   "titolo": "Bando per la selezione di Tutor alla pari per studenti con disabilità e neurodiversità - A.A. 2026/27",
+   "data": "2026-09-10",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00005/",
+   "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-graduatoria-finale-di-selezione-per-l-ammissione-n-28-studenti-prima-c",
+   "titolo": "Graduatoria finale di selezione per l'ammissione n.28 studenti prima coorte 2027 Apple Foundation Program",
+   "data": "2026-09-01",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Graduatoria-finale-di-selezione-per-lammissione-n.28-studenti-prima-coorte-2027-Apple-Foundation-Program/",
+   "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-test-prima-coorte-apple-foundation-program-2027",
+   "titolo": "Test prima coorte Apple Foundation Program 2027",
+   "data": "2026-08-27",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Avvisi",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Test-prima-coorte-Apple-Foundation-Program-2027/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-avviso-prima-coorte-2027-dell-apple-foundation-program-unipa",
+   "titolo": "Avviso prima coorte 2027 dell'Apple Foundation Program UNIPA",
+   "data": "2026-08-10",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Avvisi",
+   "riassunto": "",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/Avviso-prima-coorte-2027-dellApple-Foundation-Program-UNIPA/",
+   "importante": false,
+   "corsi": []
+  }
+ ]
+}

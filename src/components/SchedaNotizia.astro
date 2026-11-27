@@ -1,22 +1,37 @@
 ---
-import type { CollectionEntry } from 'astro:content';
 import Calendario from './Calendario.astro';
+import type { Notizia } from '../data/notizie';
+import { NOMI_CORSI } from '../data/notizie';
 
 interface Props {
-  notizia: CollectionEntry<'notizie'>;
+  notizia: Notizia;
+  riassunto?: boolean;
 }
 
-const { notizia } = Astro.props;
-const { titolo, data, categoria, in_evidenza } = notizia.data;
+const { notizia: n, riassunto = false } = Astro.props;
+const corsi = n.corsi.map((c) => NOMI_CORSI[c]).filter(Boolean);
+let sito = '';
+try { sito = new URL(n.link).hostname.replace('www.', ''); } catch {}
 ---
 
-<a class="scheda notizia" href={`/notizie/${notizia.id}/`}>
-  <Calendario data={data} />
+<a
+  class={`scheda notizia gruppo-${n.gruppo}`}
+  href={n.link}
+  target={n.esterna ? '_blank' : undefined}
+  rel={n.esterna ? 'noopener' : undefined}
+  data-gruppo={n.gruppo}
+  data-corsi={n.corsi.join(' ')}
+  data-cerca={`${n.titolo} ${n.fonte} ${n.categoria} ${n.riassunto}`.toLowerCase()}
+>
+  <Calendario data={n.data} />
   <div class="testo">
     <div class="etichette">
-      <span class="pillola">{categoria}</span>
-      {in_evidenza && <span class="pillola piena">Importante</span>}
+      <span class={`pillola fonte fonte-${n.gruppo}`}>{n.gruppo === 'corsi' && corsi.length ? corsi.join(' · ') : n.fonte}</span>
+      <span class="pillola">{n.categoria}</span>
+      {n.importante && <span class="pillola piena">Importante</span>}
     </div>
-    <h3>{titolo}</h3>
+    <h3>{n.titolo}</h3>
+    {riassunto && n.riassunto && <p class="notizia-riassunto">{n.riassunto}</p>}
+    {n.esterna && <span class="notizia-esterna">Leggi su {sito || 'il sito ufficiale'} ↗</span>}
   </div>
 </a>

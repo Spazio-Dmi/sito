@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import SchedaNotizia from '../components/SchedaNotizia.astro';
+import { tutteLeNotizie } from '../data/notizie';
 import Contribuisci from '../components/Contribuisci.astro';
 
 const [bib] = await getCollection('biblioteca');
@@ -16,9 +17,9 @@ const infoBiblioteca = bib
     }
   : null;
 
-const notizie = (await getCollection('notizie'))
-  .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf())
-  .slice(0, 3);
+const tutte = await tutteLeNotizie();
+// le 5 più recenti, da tutte le fonti
+const notizie = tutte.slice(0, 5);
 ---
 
 <Base>
@@ -89,6 +90,7 @@ const notizie = (await getCollection('notizie'))
   <section class="sezione">
     <div class="contenitore">
       <h2>Ultime notizie</h2>
+      <p class="sotto-titolo-sezione">Dipartimento, corsi di laurea, Albo di Ateneo ed ERSU, aggiornate in automatico.</p>
       {notizie.length === 0 ? (
         <p class="avviso">Ancora nessuna notizia pubblicata.</p>
       ) : (
@@ -96,7 +98,10 @@ const notizie = (await getCollection('notizie'))
           {notizie.map((n) => <SchedaNotizia notizia={n} />)}
         </div>
       )}
-      <p style="margin-top: 28px;"><a class="bottone" href="/notizie/">Tutte le notizie →</a></p>
+      <div class="azioni-notizie">
+        <a class="bottone" href="/notizie/">Tutte le notizie →</a>
+        <a class="bottone chiaro" href="/notizie/#ersu">Borse e posti letto ERSU</a>
+      </div>
     </div>
   </section>
 

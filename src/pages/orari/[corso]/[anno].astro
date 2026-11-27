@@ -2,6 +2,8 @@
 import Base from '../../../layouts/Base.astro';
 import fs from 'node:fs';
 import dati from '../../../data/orari.json';
+import SchedaNotizia from '../../../components/SchedaNotizia.astro';
+import { tutteLeNotizie } from '../../../data/notizie';
 
 export function getStaticPaths() {
   return dati.corsi.flatMap((c) => c.anni.map((a) => ({ params: { corso: c.id, anno: String(a) }, props: { corso: c, anno: a } })));
@@ -93,6 +95,8 @@ const aggiornatoVivo = usaDalVivo && occupazione
   ? new Date(occupazione.aggiornato).toLocaleString('it-IT', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' })
   : '';
 
+const avvisiCorso = (await tutteLeNotizie()).filter((n) => n.corsi.includes(corso.id)).slice(0, 3);
+
 const json = JSON.stringify({ materie, settimane }).replace(/</g, '\\u003c');
 const titolo = `${corso.nome} · ${anno}° anno`;
 const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -117,6 +121,16 @@ const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('
         <div id="oggi-contenuto"><p>Caricamento…</p></div>
       </div>
     </section>
+
+    {avvisiCorso.length > 0 && (
+      <section class="sezione">
+        <h2 class="titolo-sezione">Avvisi del corso</h2>
+        <div class="lista-notizie">
+          {avvisiCorso.map((n) => <SchedaNotizia notizia={n} />)}
+        </div>
+        <p style="margin-top: 18px;"><a class="bottone chiaro bottone-piccolo" href="/notizie/">Tutte le notizie →</a></p>
+      </section>
+    )}
 
     <section class="sezione">
       <div class="settimana-nav">

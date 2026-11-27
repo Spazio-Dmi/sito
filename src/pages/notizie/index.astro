@@ -1,28 +1,98 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import SchedaNotizia from '../../components/SchedaNotizia.astro';
+import { tutteLeNotizie, GRUPPI, NOMI_CORSI, aggiornamentoAutomatico } from '../../data/notizie';
 
-const notizie = (await getCollection('notizie')).sort(
-  (a, b) => b.data.data.valueOf() - a.data.data.valueOf()
-);
+const notizie = await tutteLeNotizie();
+const conteggi = Object.fromEntries(GRUPPI.map((g) => [g.id, notizie.filter((n) => n.gruppo === g.id).length]));
+const aggiornato = new Date(aggiornamentoAutomatico).toLocaleString('it-IT', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' });
 ---
 
-<Base titolo="Notizie">
+<Base titolo="Notizie" descrizione="Le notizie per gli studenti del DMI: dipartimento, corsi di laurea, Albo di Ateneo, ERSU e Spazio DMI, tutte in un posto.">
   <div class="contenitore">
     <div class="titolo-pagina">
       <div class="informa"><span class="pallino"></span> Spazio DMI informa</div>
       <h1>Notizie</h1>
-      <p>Avvisi, eventi e novità per gli studenti del DMI.</p>
+      <p>Dipartimento, corsi di laurea, Albo di Ateneo ed ERSU: tutti gli avvisi in un posto solo, aggiornati in automatico.</p>
     </div>
-    <section class="sezione" style="padding-bottom: 60px;">
+
+    <section class="sezione filtri-notizie">
+      <div class="filtro" role="group" aria-label="Fonte" id="filtro-fonte">
+        <button type="button" class="chip" data-gruppo="" aria-pressed="true">Tutte <span class="conta">{notizie.length}</span></button>
+        {GRUPPI.filter((g) => conteggi[g.id] > 0).map((g) => (
+          <button type="button" class="chip" data-gruppo={g.id} aria-pressed="false">{g.nome} <span class="conta">{conteggi[g.id]}</span></button>
+        ))}
+      </div>
+      <div class="filtri-riga">
+        <select class="selettore" id="filtro-corso" aria-label="Corso di laurea">
+          <option value="">Tutti i corsi di laurea</option>
+          {Object.entries(NOMI_CORSI).map(([id, nome]) => <option value={id}>{nome}</option>)}
+        </select>
+        <input class="ricerca" type="search" id="cerca-notizie" placeholder="🔍  Cerca (es. borse, OFA, posto letto…)" aria-label="Cerca nelle notizie" />
+        <label class="solo-importanti"><input type="checkbox" id="solo-importanti" /> Solo importanti</label>
+      </div>
+    </section>
+
+    <section class="sezione" style="padding-top: 0; padding-bottom: 30px;">
       {notizie.length === 0 ? (
-        <p class="avviso">Ancora nessuna notizia pubblicata.</p>
+        <p class="avviso">Ancora nessuna notizia.</p>
       ) : (
-        <div class="lista-notizie">
-          {notizie.map((n) => <SchedaNotizia notizia={n} />)}
+        <div class="lista-notizie" id="lista-notizie">
+          {notizie.map((n) => <SchedaNotizia notizia={n} riassunto />)}
         </div>
       )}
+      <p class="avviso" id="nessun-risultato" hidden>Nessuna notizia corrisponde ai filtri.</p>
+      <p class="nota-orari">
+        Le notizie di dipartimento, corsi di laurea, Albo di Ateneo ed ERSU vengono raccolte in automatico dai siti ufficiali (ultimo aggiornamento: {aggiornato}).
+        Dall'Albo mostriamo solo gli atti che riguardano gli studenti. Per i dettagli fa sempre fede la pagina originale.
+      </p>
     </section>
   </div>
 </Base>
+
+<script>
+  const schede = [...document.querySelectorAll<HTMLElement>('#lista-notizie .notizia')];
+  const corso = document.getElementById('filtro-corso') as HTMLSelectElement | null;
+  const cerca = document.getElementById('cerca-notizie') as HTMLInputElement | null;
+  const importanti = document.getElementById('solo-importanti') as HTMLInputElement | null;
+  const vuoto = document.getElementById('nessun-risultato');
+  let gruppo = '';
+
+  function filtra() {
+    const testo = (cerca?.value ?? '').trim().toLowerCase();
+    const c = corso?.value ?? '';
+    let visibili = 0;
+    for (const s of schede) {
+      const ok =
+        (!gruppo || s.dataset.gruppo === gruppo) &&
+        (!c || (s.dataset.corsi ?? '').split(' ').includes(c)) &&
+        (!testo || (s.dataset.cerca ?? '').includes(testo)) &&
+        (!importanti?.checked || !!s.querySelector('.pillola.piena'));
+      s.hidden = !ok;
+      if (ok) visibili++;
+    }
+    if (vuoto) vuoto.hidden = visibili > 0;
+  }
+
+  document.querySelectorAll<HTMLButtonElement>('#filtro-fonte .chip').forEach((b) =>
+    b.addEventListener('click', () => {
+      gruppo = b.dataset.gruppo ?? '';
+      document.querySelectorAll('#filtro-fonte .chip').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      if (gruppo && gruppo !== 'corsi' && corso) corso.value = '';
+      filtra();
+    })
+  );
+  corso?.addEventListener('change', () => {
+    if (corso.value) {
+      gruppo = '';
+      document.querySelectorAll<HTMLButtonElement>('#filtro-fonte .chip').forEach((x) => x.setAttribute('aria-pressed', String(!x.dataset.gruppo)));
+    }
+    filtra();
+  });
+  cerca?.addEventListener('input', filtra);
+  importanti?.addEventListener('change', filtra);
+
+  // link diretti tipo /notizie/#ersu
+  const daHash = location.hash.slice(1);
+  if (daHash) document.querySelector<HTMLButtonElement>(`#filtro-fonte .chip[data-gruppo="${daHash}"]`)?.click();
+</script>

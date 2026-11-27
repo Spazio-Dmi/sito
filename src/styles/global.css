@@ -598,3 +598,35 @@ a.scheda:hover .scheda-icona { transform: rotate(-8deg) scale(1.08); }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .rivela:not(.visibile) { opacity: 1; }
 }
+
+/* ---------- Notizie raccolte in automatico ---------- */
+.filtri-notizie { padding-bottom: 18px; display: flex; flex-direction: column; gap: 14px; }
+.filtri-riga { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.filtri-riga .ricerca { margin: 0; flex: 1 1 260px; }
+.selettore { font: inherit; font-weight: 700; font-size: 16px; padding: 12px 16px; border: var(--bordo); border-radius: 999px; background: var(--bianco); color: var(--nero); min-height: 48px; }
+.selettore:focus { outline: none; box-shadow: 5px 5px 0 var(--accento); }
+.solo-importanti { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 0.9rem; cursor: pointer; }
+.solo-importanti input { width: 20px; height: 20px; accent-color: var(--accento); }
+.chip .conta { font-size: 0.72rem; font-weight: 800; background: var(--accento-chiaro); color: var(--accento-scuro); border-radius: 999px; padding: 1px 8px; }
+.chip[aria-pressed="true"] .conta { background: rgba(255, 255, 255, 0.2); color: #fff; }
+.notizia { align-items: flex-start; }
+.notizia h3 { overflow-wrap: anywhere; }
+.notizia-riassunto { margin: 6px 0 0 !important; font-size: 0.9rem; color: var(--grigio); font-weight: 500 !important; }
+.notizia-esterna { display: inline-block; margin-top: 8px; font-size: 0.8rem; font-weight: 800; color: var(--accento); }
+.pillola.fonte { border-color: transparent; color: #fff; }
+.fonte-spaziodmi { background: var(--accento); }
+.fonte-dipartimento { background: #2f5da8; }
+.fonte-corsi { background: #0f7b78; }
+.fonte-albo { background: #5b5b9a; }
+.fonte-ersu { background: #d9622b; }
+.sotto-titolo-sezione { margin: -6px 0 18px; font-weight: 600; color: var(--grigio); }
+.azioni-notizie { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 28px; }
+@media (max-width: 600px) {
+  .notizia { gap: 14px; }
+  .notizia .calendario { width: 64px; }
+  .notizia .calendario .numero { font-size: 1.8rem; }
+}
+@media (max-width: 600px) {
+  .notizia .calendario .giorno-sett { font-size: 0.52rem; letter-spacing: 0.02em; }
+  .notizia .calendario .mese { font-size: 0.5rem; letter-spacing: 0.02em; }
+}
