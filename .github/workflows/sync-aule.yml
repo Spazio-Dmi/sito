@@ -1,29 +1,38 @@
-name: Sincronizza aule
+name: Aggiorna dati da UniPa ed ERSU
 
 on:
   schedule:
-    - cron: '17 4 * * *'   # ogni giorno alle 5:17 ora italiana (4:17 UTC)
-  workflow_dispatch:        # permette di lanciarlo a mano
+    - cron: '47 5,8,11,14,17 * * 1-5'
+    - cron: '47 9,18 * * 0,6'
+  workflow_dispatch:
 
 permissions:
-  contents: write           # serve per salvare il file aggiornato
+  contents: write
+
+concurrency:
+  group: sync-unipa
+  cancel-in-progress: false
 
 jobs:
-  sync:
+  aggiorna:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
-
-      - name: Scarica il calendario delle aule
-        run: node strumenti/sync-aule.mjs
-
-      - name: Salva se ci sono cambiamenti
+          node-version: 22
+      - name: Aule e orari (calendario aule UniPa)
+        run: node strumenti/sync-aule.mjs || echo "::warning::Aggiornamento aule non riuscito, restano i dati precedenti"
+      - name: Notizie (dipartimento, corsi, Albo, ERSU)
+        run: node strumenti/sync-notizie.mjs || echo "::warning::Aggiornamento notizie non riuscito, restano i dati precedenti"
+      - name: Salva se ci sono novità
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add public/occupazione.json
-          git diff --staged --quiet || (git commit -m "Aggiorna occupazione aule" && git push)
+          if git diff --quiet -- public/occupazione.json src/data/notizie-auto.json; then
+            echo "Nessuna novità da salvare."
+            exit 0
+          fi
+          git config user.name "spaziodmi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/occupazione.json src/data/notizie-auto.json
+          git commit -m "Aggiorna dati da UniPa ed ERSU"
+          git push
