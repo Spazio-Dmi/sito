@@ -9,7 +9,16 @@ export const APERTURA = '08:00';
 export const CHIUSURA = '19:30';
 
 const due = (n: number) => String(n).padStart(2, '0');
-export const adesso = (d = new Date()) => `${d.getFullYear()}-${due(d.getMonth() + 1)}-${due(d.getDate())}T${due(d.getHours())}:${due(d.getMinutes())}`;
+const fmtRoma = new Intl.DateTimeFormat('sv-SE', {
+  timeZone: 'Europe/Rome',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+  hour: '2-digit',
+  minute: '2-digit',
+  hourCycle: 'h23',
+});
+export const adesso = (d = new Date()) => fmtRoma.format(d).replace(' ', 'T');
 export const ora = (t: string) => t.slice(11, 16);
 
 export interface Stato {
@@ -32,8 +41,9 @@ export function statoAula(aula: AulaOcc, dati: Occupazione, quando = new Date())
   const ts = adesso(quando);
   const giorno = ts.slice(0, 10);
   const hhmm = ts.slice(11);
+  const dow = new Date(giorno + 'T12:00:00Z').getUTCDay();
   if (giorno < dati.dal || giorno > dati.al) return { stato: 'sconosciuto', testo: 'Nessun dato per oggi' };
-  if (quando.getDay() === 0 || quando.getDay() === 6 || hhmm < APERTURA || hhmm >= CHIUSURA) return { stato: 'chiuso', testo: 'Edificio chiuso' };
+  if (dow === 0 || dow === 6 || hhmm < APERTURA || hhmm >= CHIUSURA) return { stato: 'chiuso', testo: 'Edificio chiuso' };
 
   const oggi = aula.eventi.filter((e) => e.i.startsWith(giorno)).sort((a, b) => a.i.localeCompare(b.i));
   const incorso = oggi.find((e) => e.i <= ts && ts < e.f);
@@ -76,5 +86,5 @@ export function bella(testo: string) {
 
 export function quandoAggiornato(dati: Occupazione) {
   const d = new Date(dati.aggiornato);
-  return d.toLocaleString('it-IT', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+  return d.toLocaleString('it-IT', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' });
 }

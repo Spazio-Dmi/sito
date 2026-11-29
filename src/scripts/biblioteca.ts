@@ -17,11 +17,18 @@ export interface Stato {
 }
 
 const GIORNI = ['domenica', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'];
+const fmtRoma = new Intl.DateTimeFormat('sv-SE', {
+  timeZone: 'Europe/Rome',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+  hour: '2-digit',
+  minute: '2-digit',
+  hourCycle: 'h23',
+});
 
 export function isoLocale(d: Date): string {
-  const m = String(d.getMonth() + 1).padStart(2, '0');
-  const g = String(d.getDate()).padStart(2, '0');
-  return `${d.getFullYear()}-${m}-${g}`;
+  return fmtRoma.format(d).slice(0, 10);
 }
 
 function fasce(testo: string): [number, number][] {
@@ -34,9 +41,10 @@ function fasce(testo: string): [number, number][] {
 const hhmm = (min: number) => `${String(Math.floor(min / 60)).padStart(2, '0')}:${String(min % 60).padStart(2, '0')}`;
 
 export function statoOggi(info: InfoBiblioteca, ora: Date = new Date()): Stato {
-  const oggi = isoLocale(ora);
-  const giorno = ora.getDay();
-  const mese = ora.getMonth() + 1;
+  const ts = fmtRoma.format(ora);
+  const oggi = ts.slice(0, 10);
+  const giorno = new Date(oggi + 'T12:00:00Z').getUTCDay();
+  const mese = Number(oggi.slice(5, 7));
   const avviso = info.avvisi.find((a) => a.data === oggi);
 
   if (giorno === 0 || giorno === 6) {
@@ -59,7 +67,7 @@ export function statoOggi(info: InfoBiblioteca, ora: Date = new Date()): Stato {
   if (avviso?.chiusura === 'mattina') f = f.filter(([, b]) => b > 14 * 60).map(([a, b]) => [Math.max(a, 14 * 60), b]);
 
   const orarioOggi = f.length ? f.map(([a, b]) => `${hhmm(a)} – ${hhmm(b)}`).join(' / ') : 'Chiusa';
-  const minuti = ora.getHours() * 60 + ora.getMinutes();
+  const minuti = Number(ts.slice(11, 13)) * 60 + Number(ts.slice(14, 16));
   const adesso = f.find(([a, b]) => minuti >= a && minuti < b);
   const prossima = f.find(([a]) => a > minuti);
 

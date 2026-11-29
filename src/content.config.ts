@@ -13,31 +13,6 @@ const notizie = defineCollection({
   }),
 });
 
-// CORSI: un file .md per ogni corso, con il link alla cartella degli appunti
-const corsi = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/corsi' }),
-  schema: z.object({
-    nome: z.string(),
-    corso_di_laurea: z.string(),
-    anno: z.coerce.number().int().min(1).max(5),
-    semestre: z.coerce.number().int().min(1).max(2).optional(),
-    docente: z.string().optional(),
-    link_appunti: z.string().optional(),
-  }),
-});
-
-// ORARI (vecchio formato, non più usato: gli orari delle lezioni sono in src/data/orari.json)
-const orari = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/orari' }),
-  schema: z.object({
-    titolo: z.string(),
-    corso_di_laurea: z.string(),
-    anno: z.coerce.number().int().min(1).max(5),
-    aggiornato: z.coerce.date(),
-    link_ufficiale: z.string().optional(),
-  }),
-});
-
 // BIBLIOTECA: un solo file, src/content/biblioteca/biblioteca.md
 const biblioteca = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/biblioteca' }),
@@ -67,4 +42,4 @@ const biblioteca = defineCollection({
   }),
 });
 
-export const collections = { notizie, corsi, orari, biblioteca };
+export const collections = { notizie, biblioteca };

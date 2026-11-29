@@ -33,6 +33,7 @@ export const NOMI_CORSI: Record<string, string> = {
   matematica: 'Matematica',
   'matematica-magistrale': 'Matematica (magistrale)',
   'computer-science-ai': 'Computer Science and AI',
+  'data-algorithms-mi': 'Data, Algorithms and Machine Intelligence',
 };
 
 export async function tutteLeNotizie(): Promise<Notizia[]> {

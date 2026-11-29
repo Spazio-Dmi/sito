@@ -134,7 +134,7 @@ const telefonoLink = b.telefono ? `tel:${b.telefono.replace(/[^\d+]/g, '')}` : '
       const el = document.getElementById(id);
       if (el) el.textContent = testo;
     };
-    imposta('bib-oggi', `Oggi · ${ora.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long' })}`);
+    imposta('bib-oggi', `Oggi · ${ora.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Rome' })}`);
     imposta('bib-etichetta', s.etichetta);
     imposta('bib-orario', s.orarioOggi);
     imposta('bib-dettaglio', s.dettaglio);
@@ -147,12 +147,12 @@ const telefonoLink = b.telefono ? `tel:${b.telefono.replace(/[^\d+]/g, '')}` : '
       }
     }
 
-    // evidenzia il giorno di oggi nella tabella
+    // evidenzia il giorno di oggi nella tabella (in ora italiana)
+    const oggi = isoLocale(ora);
     const nomi = ['sabato', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'];
-    document.querySelector(`tr[data-giorno="${nomi[ora.getDay()]}"]`)?.classList.add('oggi');
+    document.querySelector(`tr[data-giorno="${nomi[new Date(oggi + 'T12:00:00Z').getUTCDay()]}"]`)?.classList.add('oggi');
 
     // nasconde gli avvisi già passati
-    const oggi = isoLocale(ora);
     document.querySelectorAll<HTMLElement>('.bib-voce-avviso').forEach((el) => {
       if ((el.dataset.data ?? '') < oggi) el.hidden = true;
     });

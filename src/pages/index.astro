@@ -49,34 +49,28 @@ const notizie = tutte.filter((n) => n.gruppo !== 'ersu').slice(0, 5);
 
   <div class="nastro" aria-hidden="true">
     <div class="nastro-scorre">
-      {[0, 1].map(() => (
-        <span>SPAZIO DMI <i>✦</i> UNA COMMUNITY PER STUDENTI <i>✦</i> NOTIZIE <i>✦</i> ORARI <i>✦</i> AULE LIBERE <i>✦</i> BIBLIOTECA <i>✦</i> @SPAZIODMI <i>✦</i> </span>
+      {[0, 1, 2, 3].map(() => (
+        <span>SPAZIO DMI <i>✦</i> UNA COMMUNITY PER STUDENTI <i>✦</i> NOTIZIE <i>✦</i> ORARI <i>✦</i> AULE LIBERE <i>✦</i> BIBLIOTECA <i>✦</i> @SPAZIODMI <i>✦</i></span>
       ))}
     </div>
   </div>
 
   <section class="sezione">
     <div class="contenitore">
-      <div class="griglia griglia-4">
-        <a class="scheda scheda-colore" href="/notizie/" style="--colore: #74226C">
-          <div class="scheda-icona">📣</div>
-          <h3>Notizie</h3>
-          <p>Avvisi, eventi e novità dal dipartimento e dall'associazione.</p>
-        </a>
-        <a class="scheda scheda-colore" href="/orari/" style="--colore: #0F7B78">
-          <div class="scheda-icona">🗓️</div>
-          <h3>Orari</h3>
-          <p>Le lezioni di oggi e della settimana, per corso di laurea e anno.</p>
-        </a>
-        <a class="scheda scheda-colore" href="/aule/" style="--colore: #D9622B">
-          <div class="scheda-icona">📍</div>
-          <h3>Aule</h3>
-          <p>Mappa del dipartimento e aule libere in tempo reale.</p>
-        </a>
-        <a class="scheda scheda-colore" href="/biblioteca/" id="home-bib" style="--colore: #2F5DA8" data-info={infoBiblioteca ? JSON.stringify(infoBiblioteca) : ''}>
+      <div class="griglia griglia-2">
+        <a class="scheda scheda-colore scheda-oggi" href="/biblioteca/" id="home-bib" style="--colore: #2F5DA8" data-info={infoBiblioteca ? JSON.stringify(infoBiblioteca) : ''}>
           <div class="scheda-icona">🏛️</div>
-          <h3>Biblioteca</h3>
-          <p id="home-bib-testo">Orari, avvisi e servizi della biblioteca di Matematica e Informatica.</p>
+          <div>
+            <h3>Biblioteca oggi</h3>
+            <p id="home-bib-testo">Orari, avvisi e servizi della biblioteca di Matematica e Informatica.</p>
+          </div>
+        </a>
+        <a class="scheda scheda-colore scheda-oggi" href="/orari/" id="home-orari" style="--colore: #0F7B78">
+          <div class="scheda-icona">🗓️</div>
+          <div>
+            <h3 id="home-orari-titolo">I tuoi orari</h3>
+            <p id="home-orari-testo">Scegli il tuo corso di laurea per vedere subito le lezioni di oggi →</p>
+          </div>
         </a>
       </div>
     </div>
@@ -184,4 +178,15 @@ const notizie = tutte.filter((n) => n.gruppo !== 'ersu').slice(0, 5);
     testo.append(stato, document.createElement('br'), `Oggi: ${s.orarioOggi}`);
     if (s.avviso) testo.append(document.createElement('br'), `⚠ ${s.avviso.testo}`);
   }
+  try {
+    const ultimo = JSON.parse(localStorage.getItem('orari-ultimo') ?? 'null') as { href: string; nome: string } | null;
+    const orariCard = document.getElementById('home-orari') as HTMLAnchorElement | null;
+    const orariTitolo = document.getElementById('home-orari-titolo');
+    const orariTesto = document.getElementById('home-orari-testo');
+    if (ultimo && orariCard && orariTitolo && orariTesto) {
+      orariCard.href = ultimo.href;
+      orariTitolo.textContent = ultimo.nome;
+      orariTesto.textContent = 'Vai subito alle lezioni di oggi e della settimana →';
+    }
+  } catch {}
 </script>

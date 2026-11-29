@@ -295,7 +295,7 @@ const centro = (s: (typeof tutte)[number]) => ({ cx: s.x + s.w / 2, cy: s.y + s.
     }
     const quando = document.getElementById('adesso-quando')!;
     const nota = document.getElementById('adesso-nota')!;
-    const orario = new Date().toLocaleString('it-IT', { weekday: 'long', hour: '2-digit', minute: '2-digit' });
+    const orario = new Date().toLocaleString('it-IT', { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' });
     quando.textContent = `Adesso · ${orario}`;
     if (!libere.children.length) libere.append(crea('p', 'adesso-vuoto', chiuso ? 'Gli edifici sono chiusi in questo momento (aperti lun–ven 8:00–19:30).' : sconosciuto ? 'Non ci sono dati per oggi.' : 'Nessuna aula libera.'));
     if (!occupate.children.length) occupate.append(crea('p', 'adesso-vuoto', '—'));

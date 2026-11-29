@@ -28,7 +28,7 @@ const CORSI = [
   { codice: '2389', sito: 'cds/matematica2389', nome: 'Matematica (magistrale)', corso: 'matematica-magistrale' },
   { codice: '2158', sito: 'cds/matematica2158', nome: 'Matematica (magistrale)', corso: 'matematica-magistrale' },
   { codice: '2323', sito: 'cds/computerscienceandartificialintelligence2323', nome: 'Computer Science and AI', corso: 'computer-science-ai' },
-  { codice: '2270', sito: 'cds/dataalgorithmsandmachineintelligence2270', nome: 'Data, Algorithms and Machine Intelligence', corso: '' },
+  { codice: '2270', sito: 'cds/dataalgorithmsandmachineintelligence2270', nome: 'Data, Algorithms and Machine Intelligence', corso: 'data-algorithms-mi' },
 ];
 
 // ---------- utilità ----------

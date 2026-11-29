@@ -122,16 +122,6 @@ const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('
       </div>
     </section>
 
-    {avvisiCorso.length > 0 && (
-      <section class="sezione">
-        <h2 class="titolo-sezione">Avvisi del corso</h2>
-        <div class="lista-notizie">
-          {avvisiCorso.map((n) => <SchedaNotizia notizia={n} />)}
-        </div>
-        <p style="margin-top: 18px;"><a class="bottone chiaro bottone-piccolo" href="/notizie/">Tutte le notizie →</a></p>
-      </section>
-    )}
-
     <section class="sezione">
       <div class="settimana-nav">
         <button type="button" class="freccia" id="sett-prec" aria-label="Settimana precedente">←</button>
@@ -146,6 +136,16 @@ const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('
         <noscript><p class="avviso">Per vedere gli orari serve JavaScript attivo nel browser.</p></noscript>
       </div>
     </section>
+
+    {avvisiCorso.length > 0 && (
+      <section class="sezione">
+        <h2 class="titolo-sezione">Avvisi del corso</h2>
+        <div class="lista-notizie">
+          {avvisiCorso.map((n) => <SchedaNotizia notizia={n} />)}
+        </div>
+        <p style="margin-top: 18px;"><a class="bottone chiaro bottone-piccolo" href="/notizie/">Tutte le notizie →</a></p>
+      </section>
+    )}
 
     <section class="sezione">
       <h2 class="titolo-sezione">Materie</h2>
@@ -179,10 +179,20 @@ const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('
   const { materie, settimane } = JSON.parse(el?.textContent ?? '{"materie":[],"settimane":[]}') as { materie: Materia[]; settimane: { dal: string; l: Lez[] }[] };
   const NOMI = ['Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì'];
 
-  const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-  const lunediDi = (s: string) => { const d = new Date(s + 'T12:00:00'); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return d; };
-  const piu = (d: Date, n: number) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
-  const fmt = (d: Date, o: Intl.DateTimeFormatOptions) => d.toLocaleDateString('it-IT', o);
+  const fmtRoma = new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'Europe/Rome',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    hourCycle: 'h23',
+  });
+  const adessoRoma = (d = new Date()) => fmtRoma.format(d);
+  const iso = (d: Date) => `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`;
+  const lunediDi = (s: string) => { const d = new Date(s + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d; };
+  const piu = (d: Date, n: number) => { const x = new Date(d); x.setUTCDate(x.getUTCDate() + n); return x; };
+  const fmt = (d: Date, o: Intl.DateTimeFormatOptions) => d.toLocaleDateString('it-IT', { timeZone: 'UTC', ...o });
   const crea = (tag: string, classe?: string, testo?: string) => {
     const e = document.createElement(tag);
     if (classe) e.className = classe;
@@ -216,8 +226,9 @@ const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('
   // ---- riquadro "Oggi" ----
   function disegnaOggi() {
     const ora = new Date();
-    const oggi = iso(ora);
-    const hhmm = `${String(ora.getHours()).padStart(2, '0')}:${String(ora.getMinutes()).padStart(2, '0')}`;
+    const ts = adessoRoma(ora);
+    const oggi = ts.slice(0, 10);
+    const hhmm = ts.slice(11, 16);
     const etichetta = document.getElementById('oggi-etichetta')!;
     const box = document.getElementById('oggi-contenuto')!;
     box.replaceChildren();
@@ -225,7 +236,7 @@ const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('
     const rimaste = diOggi.filter((x) => x.l[2] > hhmm);
 
     if (rimaste.length) {
-      etichetta.textContent = `Oggi · ${fmt(ora, { weekday: 'long', day: 'numeric', month: 'long' })}`;
+      etichetta.textContent = `Oggi · ${ora.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Rome' })}`;
       const lista = crea('div', 'oggi-lista');
       for (const x of diOggi) {
         const riga = scheda(x.l);
@@ -255,7 +266,7 @@ const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('
   const prec = document.getElementById('sett-prec') as HTMLButtonElement;
   const succ = document.getElementById('sett-succ') as HTMLButtonElement;
   const settimanaDiOggi = () => {
-    const oggi = iso(new Date());
+    const oggi = adessoRoma().slice(0, 10);
     let scelta = 0;
     settimane.forEach((s, i) => { if (iso(lunediDi(s.dal)) <= oggi) scelta = i; });
     return scelta;
@@ -270,10 +281,10 @@ const aggiornato = new Date(dati.aggiornato + 'T12:00:00Z').toLocaleDateString('
     if (!s) return;
     const lun = lunediDi(s.dal);
     const ven = piu(lun, 4);
-    document.getElementById('sett-titolo')!.textContent = lun.getMonth() === ven.getMonth()
-      ? `${lun.getDate()} – ${fmt(ven, { day: 'numeric', month: 'long' })}`
+    document.getElementById('sett-titolo')!.textContent = lun.getUTCMonth() === ven.getUTCMonth()
+      ? `${lun.getUTCDate()} – ${fmt(ven, { day: 'numeric', month: 'long' })}`
       : `${fmt(lun, { day: 'numeric', month: 'short' })} – ${fmt(ven, { day: 'numeric', month: 'short' })}`;
-    const oggi = iso(new Date());
+    const oggi = adessoRoma().slice(0, 10);
     NOMI.forEach((nome, i) => {
       const data = piu(lun, i);
       const col = crea('div', 'giorno');

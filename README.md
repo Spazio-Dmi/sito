@@ -1,19 +1,18 @@
 # Sito di Spazio DMI
 
-Notizie, orari e appunti per gli studenti del Dipartimento di Matematica e Informatica.
+Notizie, orari delle lezioni, aule libere e biblioteca per gli studenti del Dipartimento di Matematica e Informatica (UniPa).
 
-Lo stile riprende quello dei post di Spazio DMI: sfondo bianco a puntini, viola `#74226C`,
-titoli in Anton, testo in Montserrat, scritte "a mano" in Caveat.
+Lo stile riprende quello dei post di Spazio DMI: sfondo a puntini, viola `#74226C`, titoli in Anton, testo in Montserrat, scritte "a mano" in Caveat (con supporto tema chiaro/scuro).
 
 ## Dove sono i contenuti
 
-| Cosa | Cartella | Un file per… |
+| Cosa | Dove | Come si aggiorna |
 |---|---|---|
-| Notizie | `src/content/notizie/` | ogni notizia |
-| Orari | `src/content/orari/` | ogni corso di laurea / anno |
-| Corsi e appunti | `src/content/corsi/` | ogni corso (con il link alla cartella OneDrive) |
-
-Di solito non serve toccare questi file a mano: si modificano dal pannello **Pages CMS**.
+| Notizie di Spazio DMI | `src/content/notizie/` | Un file `.md` per ogni notizia |
+| Notizie automatiche (DMI, CdS, Albo, ERSU) | `src/data/notizie-auto.json` | Script `strumenti/sync-notizie.mjs` (GitHub Actions) |
+| Orari delle lezioni | `src/data/orari.json` | Estratti dai PDF con `strumenti/importa_orari.py` e integrati con `public/occupazione.json` |
+| Occupazione e mappa aule | `public/occupazione.json` e `src/data/aule.ts` | Script `strumenti/sync-aule.mjs` (GitHub Actions) |
+| Biblioteca | `src/content/biblioteca/biblioteca.md` | Orari, contatti e avvisi in frontmatter + testo dei servizi |
 
 ## Per chi sviluppa
 
@@ -21,6 +20,13 @@ Di solito non serve toccare questi file a mano: si modificano dal pannello **Pag
 npm install     # la prima volta
 npm run dev     # anteprima su http://localhost:4321
 npm run build   # crea il sito nella cartella dist/
+```
+
+Aggiornamento manuale dei dati esterni:
+
+```bash
+node strumenti/sync-aule.mjs
+node strumenti/sync-notizie.mjs
 ```
 
 Colori e stile: `src/styles/global.css`. Intestazione e piè di pagina: `src/layouts/Base.astro`.
