@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T10:35:00.211Z",
+ "aggiornato": "2026-11-29T19:38:24.264Z",
  "notizie": [
   {
    "id": "albo-decreto-approvazione-atti-d-r-n-12986-del-27-11-2026-bando-premio-di-s",
@@ -405,7 +405,9 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Domanda-di-rimborso-spese-per-tirocini-curriculari-00004/",
    "importante": false,
-   "corsi": []
+   "corsi": [
+    "data-algorithms-mi"
+   ]
   },
   {
    "id": "dmi-news-dall-idea-all-impresa-yes-i-start-up-sicilia-ii",
@@ -456,7 +458,8 @@
    "corsi": [
     "informatica",
     "intelligenza-artificiale",
-    "computer-science-ai"
+    "computer-science-ai",
+    "data-algorithms-mi"
    ]
   },
   {
