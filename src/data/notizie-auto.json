@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-11-30T10:02:06.482Z",
+ "aggiornato": "2026-11-30T12:47:09.765Z",
  "notizie": [
+  {
+   "id": "albo-bando-n-7-per-il-conferimento-di-incarichi-di-insegnamento-nei-corsi-d",
+   "titolo": "Bando n.7 per il conferimento di incarichi di insegnamento nei Corsi di Studio afferenti al Dipartimento SEAS - A.A. 2026/2027 - Docenti di riferimento",
+   "data": "2026-11-30",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006449214-UNPACLE-a1fcf8cc-4c6b-440b-b7e4-682a24cdea44-000.pdf",
+   "importante": true,
+   "scade": "2026-12-04",
+   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Economiche, Aziendali e Statistiche - SEAS",
+   "corsi": []
+  },
   {
    "id": "albo-decreto-approvazione-atti-d-r-n-12986-del-27-11-2026-bando-premio-di-s",
    "titolo": "Decreto approvazione atti - D.R . n. 12986 del 27.11.2026 - BANDO \"PREMIO DI STUDIO FRANCESCO FORESTA \"",
@@ -262,20 +276,6 @@
    "corsi": []
   },
   {
-   "id": "albo-dr-12190-2026-bando-elezioni-studenti-cds-2027-2029-integrazione",
-   "titolo": "DR 12190-2026 - Bando elezioni Studenti CdS 2027-2029 - Integrazione",
-   "data": "2026-11-11",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006422439-UNPACLE-bd54bec2-bd48-42be-b31b-5306aad479f5-000.pdf",
-   "importante": true,
-   "scade": "2026-12-17",
-   "ufficio": "Università degli Studi di Palermo - Settore Organi collegiali ed elezioni - SEVOC",
-   "corsi": []
-  },
-  {
    "id": "ersu-designazione-dei-primi-assegnatari-di-primo-anno-di-borsa-di-studio",
    "titolo": "DESIGNAZIONE DEI PRIMI ASSEGNATARI DI PRIMO ANNO DI BORSA DI STUDIO",
    "data": "2026-11-06",
@@ -324,14 +324,14 @@
    "corsi": []
   },
   {
-   "id": "cds-2460-news-corso-e-learning-english-b1",
+   "id": "cds-2460-bacheca-corso-e-learning-english-b1",
    "titolo": "Corso E-learning English B1",
    "data": "2026-10-28",
    "fonte": "Informatica",
    "gruppo": "corsi",
-   "categoria": "Avvisi",
+   "categoria": "Bacheca",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Corso-E-learning-English-B1-00002/",
+   "link": "http://www.unipa.it/Corso-E-learning-English-B1-00002/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -361,7 +361,7 @@
    "gruppo": "corsi",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Incontro-col-mondo-del-lavoro-00001/",
+   "link": "http://www.unipa.it/Incontro-col-mondo-del-lavoro-00001/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -376,7 +376,7 @@
    "gruppo": "corsi",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Incontro-con-il-mondo-del-lavoro-00005/",
+   "link": "http://www.unipa.it/Incontro-con-il-mondo-del-lavoro-00005/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -441,7 +441,7 @@
    "gruppo": "corsi",
    "categoria": "Didattica",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Lezioni-07-ottobre-2026-00001/",
+   "link": "http://www.unipa.it/Lezioni-07-ottobre-2026-00001/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -472,7 +472,7 @@
    "gruppo": "corsi",
    "categoria": "Avvisi",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/25-anniversario-del-Corso-di-Laurea-in-Informatica/",
+   "link": "http://www.unipa.it/25-anniversario-del-Corso-di-Laurea-in-Informatica/",
    "importante": false,
    "corsi": [
     "informatica"
@@ -596,7 +596,7 @@
    "gruppo": "corsi",
    "categoria": "Scadenze",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Avviso-Precorsi-di-Matematica--L-31-00005/",
+   "link": "http://www.unipa.it/Avviso-Precorsi-di-Matematica--L-31-00005/",
    "importante": false,
    "corsi": [
     "informatica",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T10:01:01.217Z",
+ "aggiornato": "2026-11-30T12:46:34.385Z",
  "fonte": "offweb",
  "dal": "2026-11-30",
  "al": "2027-01-10",
@@ -2434,8 +2434,8 @@
     {
      "i": "2026-12-09T14:00",
      "f": "2026-12-09T16:30",
-     "m": "Mod. PROPEDEUTICA E SISTEMATICA CHIRURGICA - MODULO II",
-     "d": "Prof.ssa GRACEFFA GIUSEPPA"
+     "m": "Mod. PATOLOGIA GENERALE I",
+     "d": "Prof.ssa CANDORE GIUSEPPINA"
     },
     {
      "i": "2026-12-09T16:30",
@@ -2499,12 +2499,6 @@
     },
     {
      "i": "2026-12-15T14:00",
-     "f": "2026-12-15T16:30",
-     "m": "Mod. PATOLOGIA GENERALE I",
-     "d": "Prof.ssa CANDORE GIUSEPPINA"
-    },
-    {
-     "i": "2026-12-15T16:30",
      "f": "2026-12-15T19:00",
      "m": "Mod. PROPEDEUTICA E SISTEMATICA CHIRURGICA - MODULO II",
      "d": "Prof.ssa GRACEFFA GIUSEPPA"
