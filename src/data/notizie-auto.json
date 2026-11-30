@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T07:01:47.857Z",
+ "aggiornato": "2026-11-30T10:02:06.482Z",
  "notizie": [
   {
    "id": "albo-decreto-approvazione-atti-d-r-n-12986-del-27-11-2026-bando-premio-di-s",
@@ -324,26 +324,14 @@
    "corsi": []
   },
   {
-   "id": "ersu-terzo-scorrimento-graduatorie-servizio-abitativo-posto-letto-a-a-2026-",
-   "titolo": "Terzo scorrimento graduatorie servizio abitativo (posto letto) a.a. 2026/2027",
-   "data": "2026-10-29",
-   "fonte": "ERSU Palermo",
-   "gruppo": "ersu",
-   "categoria": "Posti letto",
-   "riassunto": "Sono state pubblicate, su Albo online dell’Ente, le graduatorie “servizio abitativo” con designazione dei nuovi assegnatari di posto letto per il terzo scorrimento per l’a.",
-   "link": "https://www.ersupalermo.it/2026/10/29/terzo-scorrimento-graduatorie-servizio-abitativo-posto-letto-a-a-2026-2027/",
-   "importante": true,
-   "corsi": []
-  },
-  {
-   "id": "cds-2460-bacheca-corso-e-learning-english-b1",
+   "id": "cds-2460-news-corso-e-learning-english-b1",
    "titolo": "Corso E-learning English B1",
    "data": "2026-10-28",
    "fonte": "Informatica",
    "gruppo": "corsi",
-   "categoria": "Bacheca",
+   "categoria": "Avvisi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Corso-E-learning-English-B1-00002/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Corso-E-learning-English-B1-00002/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -373,7 +361,7 @@
    "gruppo": "corsi",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "http://www.unipa.it/Incontro-col-mondo-del-lavoro-00001/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Incontro-col-mondo-del-lavoro-00001/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -388,7 +376,7 @@
    "gruppo": "corsi",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "http://www.unipa.it/Incontro-con-il-mondo-del-lavoro-00005/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Incontro-con-il-mondo-del-lavoro-00005/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -453,7 +441,7 @@
    "gruppo": "corsi",
    "categoria": "Didattica",
    "riassunto": "",
-   "link": "http://www.unipa.it/Lezioni-07-ottobre-2026-00001/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Lezioni-07-ottobre-2026-00001/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -484,7 +472,7 @@
    "gruppo": "corsi",
    "categoria": "Avvisi",
    "riassunto": "",
-   "link": "http://www.unipa.it/25-anniversario-del-Corso-di-Laurea-in-Informatica/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/25-anniversario-del-Corso-di-Laurea-in-Informatica/",
    "importante": false,
    "corsi": [
     "informatica"
@@ -524,7 +512,7 @@
    "gruppo": "corsi",
    "categoria": "Avvisi",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/matematica2102/Commissione-e-Laureandi-L-35-00001/",
+   "link": "http://www.unipa.it/Commissione-e-Laureandi-L-35-00001/",
    "importante": false,
    "corsi": [
     "matematica"
@@ -581,6 +569,7 @@
    "corsi": [
     "informatica",
     "intelligenza-artificiale",
+    "matematica",
     "matematica-magistrale",
     "computer-science-ai"
    ]
@@ -607,7 +596,7 @@
    "gruppo": "corsi",
    "categoria": "Scadenze",
    "riassunto": "",
-   "link": "http://www.unipa.it/Avviso-Precorsi-di-Matematica--L-31-00005/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/informatica2460/Avviso-Precorsi-di-Matematica--L-31-00005/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -622,7 +611,7 @@
    "gruppo": "corsi",
    "categoria": "Scadenze",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/matematica2102/Scadenze-Prove-Finali-sessione-autunnale-a.a.2025-26/",
+   "link": "http://www.unipa.it/Scadenze-Prove-Finali-sessione-autunnale-a.a.2025-26/",
    "importante": true,
    "corsi": [
     "matematica"
