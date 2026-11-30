@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T19:38:24.264Z",
+ "aggiornato": "2026-11-30T07:01:47.857Z",
  "notizie": [
   {
    "id": "albo-decreto-approvazione-atti-d-r-n-12986-del-27-11-2026-bando-premio-di-s",
@@ -524,7 +524,7 @@
    "gruppo": "corsi",
    "categoria": "Avvisi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Commissione-e-Laureandi-L-35-00001/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/matematica2102/Commissione-e-Laureandi-L-35-00001/",
    "importante": false,
    "corsi": [
     "matematica"
@@ -581,7 +581,6 @@
    "corsi": [
     "informatica",
     "intelligenza-artificiale",
-    "matematica",
     "matematica-magistrale",
     "computer-science-ai"
    ]
@@ -623,7 +622,7 @@
    "gruppo": "corsi",
    "categoria": "Scadenze",
    "riassunto": "",
-   "link": "http://www.unipa.it/Scadenze-Prove-Finali-sessione-autunnale-a.a.2025-26/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/matematica2102/Scadenze-Prove-Finali-sessione-autunnale-a.a.2025-26/",
    "importante": true,
    "corsi": [
     "matematica"
