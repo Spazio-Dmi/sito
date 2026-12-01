@@ -1,6 +1,48 @@
 {
- "aggiornato": "2026-11-30T15:48:10.258Z",
+ "aggiornato": "2026-12-01T11:07:04.276Z",
  "notizie": [
+  {
+   "id": "albo-avviso-per-n-2-incarichi-di-docenza-su-fondi-pj-gest-sis-erasmus-resp-",
+   "titolo": "Avviso per n. 2 incarichi di docenza su fondi PJ_GEST_SIS_ERASMUS - Resp. Prof. Vincenzo Pinello",
+   "data": "2026-12-01",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006450706-UNPACLE-c4b4d8bf-f226-4081-9b25-f0ec17ae1dbc-000.pdf",
+   "importante": false,
+   "scade": "2026-12-16",
+   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Umanistiche",
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-di-ammissione-al-master-di-i-livello-impianto-e-gestione-degli-a",
+   "titolo": "Bando di ammissione al Master di I livello “Impianto e Gestione degli Accessi Vascolari Centrali e Periferici” per l’A.A. 2026/2027 (scade il 29/01/2027) – Coordinatore Prof. Santi Maurizio Raineri",
+   "data": "2026-12-01",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006450707-UNPACLE-f383b88e-8bdb-4d2d-8375-3961df24433c-000.pdf",
+   "importante": true,
+   "scade": "2027-01-29",
+   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-di-ammissione-al-master-di-i-livello-infermieristica-in-area-cri",
+   "titolo": "Bando di ammissione al Master di I livello “Infermieristica in Area Critica e dell’Emergenza Territoriale” per l’A.A. 2026/2027 (scade il 29/01/2027) – Coordinatore Dott. Pasquale Iozzo",
+   "data": "2026-12-01",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006450769-UNPACLE-7046a06e-abf0-4129-97cf-88d491a48da8-000.pdf",
+   "importante": true,
+   "scade": "2027-01-29",
+   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
+   "corsi": []
+  },
   {
    "id": "albo-bando-n-7-per-il-conferimento-di-incarichi-di-insegnamento-nei-corsi-d",
    "titolo": "Bando n.7 per il conferimento di incarichi di insegnamento nei Corsi di Studio afferenti al Dipartimento SEAS - A.A. 2026/2027 - Docenti di riferimento",
@@ -210,20 +252,6 @@
    "corsi": []
   },
   {
-   "id": "albo-bando-erasmus-bip-di-ateneo-bando-prot-216333-del-19-11-2026-rep-decre",
-   "titolo": "Bando Erasmus+ BIP di Ateneo - Bando Prot. 216333 del 19/11/2026 - Rep. Decreti n. 12582/2026",
-   "data": "2026-11-19",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006433650-UNPACLE-13d43bae-f1dd-4489-836d-ec47d1d02f9c-000.pdf",
-   "importante": true,
-   "scade": "2026-12-17",
-   "ufficio": "Universita' degli Studi di Palermo - U.O. Projects and Funding - Progetti e finanziamenti",
-   "corsi": []
-  },
-  {
    "id": "dmi-bacheca-aggiornamento-bando-per-l-elezione-del-coordinatore-del-consiglio-inte",
    "titolo": "Aggiornamento: Bando per l’elezione del Coordinatore del Consiglio Interclasse dei Corsi di Studio in Informatica 2026/2029",
    "data": "2026-11-18",
@@ -233,34 +261,6 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Aggiornamento-Bando-per-lelezione-del-Coordinatore-del-Consiglio-Interclasse-dei-Corsi-di-Studio-in-Informatica-2026-2029/",
    "importante": true,
-   "corsi": []
-  },
-  {
-   "id": "albo-dr-12382-2026-bando-elezioni-studenti-cds-2027-2029-integrazione-commi",
-   "titolo": "DR 12382-2026 - Bando Elezioni Studenti CdS 2027-2029 - integrazione Commissione elettorale",
-   "data": "2026-11-17",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006429475-UNPACLE-45dab4b8-2bb3-499a-ada8-66487f1a4d58-000.pdf",
-   "importante": true,
-   "scade": "2026-12-02",
-   "ufficio": "Università degli Studi di Palermo - Settore Organi collegiali ed elezioni - SEVOC",
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-di-ammissione-al-master-di-ii-livello-analista-delle-politiche-i",
-   "titolo": "Bando di ammissione al Master di II livello “Analista delle Politiche Internazionali di Difesa e Sicurezza” per l’A.A. 2026/2027 (scade il 04/01/2027) – Coordinatore Prof. Giorgio Scichilone",
-   "data": "2026-11-16",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006428185-UNPACLE-b41649ef-729d-43a2-a155-b7a64a4e6956-000.pdf",
-   "importante": true,
-   "scade": "2027-01-04",
-   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
    "corsi": []
   },
   {
