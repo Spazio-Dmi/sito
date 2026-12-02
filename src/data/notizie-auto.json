@@ -1,6 +1,32 @@
 {
- "aggiornato": "2026-12-02T07:55:25.613Z",
+ "aggiornato": "2026-12-02T11:04:06.010Z",
  "notizie": [
+  {
+   "id": "albo-albo-delle-associazioni-studentesche",
+   "titolo": "ALBO DELLE ASSOCIAZIONI STUDENTESCHE",
+   "data": "2026-12-02",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006452239-UNPACLE-9f63d0e2-2b7b-445a-8380-33fe791ba5fa-000.pdf",
+   "importante": false,
+   "scade": "2027-02-28",
+   "ufficio": "Università degli Studi di Palermo - AREA DIDATTICA E SERVIZI AGLI STUDENTI - U.O. Iniziative culturali e sociali, campus life e rapporti con ERSU",
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-bando-apple-per-il-conferimento-di-1-incarico-di-prestazione-d-opera-i",
+   "titolo": "Bando Apple per il conferimento di 1 incarico di prestazione d'opera intellettuale",
+   "data": "2026-12-02",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Bando-Apple-per-il-conferimento-di-1-incarico-di-prestazione-dopera-intellettuale/",
+   "importante": true,
+   "corsi": []
+  },
   {
    "id": "albo-avviso-per-n-2-incarichi-di-docenza-su-fondi-pj-gest-sis-erasmus-resp-",
    "titolo": "Avviso per n. 2 incarichi di docenza su fondi PJ_GEST_SIS_ERASMUS - Resp. Prof. Vincenzo Pinello",
@@ -222,20 +248,6 @@
    "corsi": []
   },
   {
-   "id": "albo-provvedimento-di-approvazione-atti-concorsuali-per-una-prestazione-d-o",
-   "titolo": "Provvedimento di approvazione atti concorsuali per una prestazione d’opera intellettuale (art. 2229) sul progetto: Erasmus+ CBHE AquaVET – “Knowledge Exchange in Aquatic Animals Medicine and…",
-   "data": "2026-11-23",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006436493-UNPACLE-04798990-d998-4c81-a3cf-4fa627fd3219-000.pdf",
-   "importante": false,
-   "scade": "2026-12-08",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze della Terra e del Mare (DiSTeM)",
-   "corsi": []
-  },
-  {
    "id": "dmi-news-avviso-test-di-attribuzione-ofa-30-novembre-2026",
    "titolo": "Avviso test di attribuzione OFA | 30 novembre 2026",
    "data": "2026-11-20",
@@ -335,7 +347,7 @@
    "gruppo": "corsi",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/computerscienceandartificialintelligence2323/Domanda-di-rimborso-spese-per-tirocini-curriculari-00007/",
+   "link": "http://www.unipa.it/Domanda-di-rimborso-spese-per-tirocini-curriculari-00007/",
    "importante": false,
    "corsi": [
     "computer-science-ai"
@@ -640,18 +652,6 @@
    "categoria": "Avvisi",
    "riassunto": "",
    "link": "http://www.unipa.it/Test-prima-coorte-Apple-Foundation-Program-2027/",
-   "importante": false,
-   "corsi": []
-  },
-  {
-   "id": "dmi-news-avviso-prima-coorte-2027-dell-apple-foundation-program-unipa",
-   "titolo": "Avviso prima coorte 2027 dell'Apple Foundation Program UNIPA",
-   "data": "2026-08-10",
-   "fonte": "Dipartimento · News",
-   "gruppo": "dipartimento",
-   "categoria": "Avvisi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Avviso-prima-coorte-2027-dellApple-Foundation-Program-UNIPA/",
    "importante": false,
    "corsi": []
   }
