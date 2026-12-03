@@ -1,6 +1,32 @@
 {
- "aggiornato": "2026-12-03T07:57:16.296Z",
+ "aggiornato": "2026-12-03T11:12:30.260Z",
  "notizie": [
+  {
+   "id": "albo-avviso-sulla-data-di-svolgimento-dei-colloqui-selettivi-relativi-alla-",
+   "titolo": "Avviso sulla data di svolgimento dei colloqui selettivi relativi alla procedura di valutazione comparativa per titoli e colloquio per il conferimento di un incarico di prestazione d’opera…",
+   "data": "2026-12-03",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006454210-UNPACLE-e0c97b92-af82-4058-80a3-6df71c8cbd98-000.pdf",
+   "importante": false,
+   "scade": "2026-12-15",
+   "ufficio": "Università degli Studi di Palermo AREA DIDATTICA E SERVIZI AGLI STUDENTI SETTORE ORIENTAMENTO, CONVENZIONI DELLA DIDATTICA E TIROCINI",
+   "corsi": []
+  },
+  {
+   "id": "ersu-proroga-dei-termini-per-la-regolarizzazione-della-richiesta-benefici-a",
+   "titolo": "Proroga dei termini per la regolarizzazione della richiesta benefici a.a. 2026/2027 per gli studenti internazionali",
+   "data": "2026-12-03",
+   "fonte": "ERSU Palermo",
+   "gruppo": "ersu",
+   "categoria": "ERSU",
+   "riassunto": "Al fine di garantire il diritto allo studio agli studenti internazionali, in particolare per quelli provenienti da aree di conflitto e contesti di crisi umanitaria, ancora in attesa di rilascio dei visti d’ingresso in Italia, con Decreto…",
+   "link": "https://www.ersupalermo.it/2026/12/03/proroga-dei-termini-per-la-regolarizzazione-della-richiesta-benefici-a-a-2026-2027-per-gli-studenti-internazionali/",
+   "importante": false,
+   "corsi": []
+  },
   {
    "id": "albo-albo-delle-associazioni-studentesche",
    "titolo": "ALBO DELLE ASSOCIAZIONI STUDENTESCHE",
@@ -234,20 +260,6 @@
    "corsi": []
   },
   {
-   "id": "albo-avviso-per-n-6-inarichi-di-docenza-progetto-pj-gest-sis-erasmus-resp-p",
-   "titolo": "AVVISO PER N. 6 INARICHI DI DOCENZA - PROGETTO PJ_GEST_SIS_ERASMUS - RESP. PROF. VINCENZO PINELLO",
-   "data": "2026-11-23",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006436600-UNPACLE-2fcfde2b-7bd7-4f8d-8bb1-e9f8593831b0-000.pdf",
-   "importante": false,
-   "scade": "2026-12-03",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Umanistiche",
-   "corsi": []
-  },
-  {
    "id": "dmi-news-avviso-test-di-attribuzione-ofa-30-novembre-2026",
    "titolo": "Avviso test di attribuzione OFA | 30 novembre 2026",
    "data": "2026-11-20",
@@ -347,7 +359,7 @@
    "gruppo": "corsi",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "http://www.unipa.it/Domanda-di-rimborso-spese-per-tirocini-curriculari-00007/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/computerscienceandartificialintelligence2323/Domanda-di-rimborso-spese-per-tirocini-curriculari-00007/",
    "importante": false,
    "corsi": [
     "computer-science-ai"
