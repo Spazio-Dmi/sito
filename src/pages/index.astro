@@ -130,7 +130,7 @@ const notizie = tutte.filter((n) => n.gruppo !== 'ersu').slice(0, 5);
 </Base>
 
 <script>
-  import { statoOggi, type InfoBiblioteca } from '../scripts/biblioteca';
+  import { statoOggi, caricaPostiBiblioteca, type InfoBiblioteca } from '../scripts/biblioteca';
   import { caricaOccupazione, statoAula } from '../scripts/occupazione';
 
   caricaOccupazione().then((occ) => {
@@ -177,6 +177,15 @@ const notizie = tutte.filter((n) => n.gruppo !== 'ersu').slice(0, 5);
     stato.textContent = `${s.etichetta} ora`;
     testo.append(stato, document.createElement('br'), `Oggi: ${s.orarioOggi}`);
     if (s.avviso) testo.append(document.createElement('br'), `⚠ ${s.avviso.testo}`);
+    if (s.aperta) {
+      caricaPostiBiblioteca().then((p) => {
+        if (!p) return;
+        const posti = document.createElement('span');
+        posti.className = 'bib-posti-home';
+        posti.textContent = ` · ${p.liberi}/${p.totali} posti liberi`;
+        stato.after(posti);
+      });
+    }
   }
   try {
     const ultimo = JSON.parse(localStorage.getItem('orari-ultimo') ?? 'null') as { href: string; nome: string } | null;

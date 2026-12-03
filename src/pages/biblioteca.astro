@@ -36,6 +36,11 @@ const telefonoLink = b.telefono ? `tel:${b.telefono.replace(/[^\d+]/g, '')}` : '
         <p class="bib-etichetta" id="bib-etichetta">Orari</p>
         <p class="bib-orario" id="bib-orario">{b.periodo_orari}</p>
         <p class="bib-dettaglio" id="bib-dettaglio"></p>
+        <div class="bib-posti" id="bib-posti" hidden>
+          <p class="bib-posti-testo" id="bib-posti-testo"></p>
+          <div class="bib-barra" aria-hidden="true"><span class="bib-barra-fill" id="bib-barra-fill"></span></div>
+          <a class="bib-fonte-live" href="https://enusweb.unipa.it/bibliotrack/" target="_blank" rel="noopener">Dati live · Bibliotrack UniPa ↗</a>
+        </div>
         <p class="bib-avviso" id="bib-avviso" hidden></p>
       </div>
 
@@ -123,7 +128,7 @@ const telefonoLink = b.telefono ? `tel:${b.telefono.replace(/[^\d+]/g, '')}` : '
 </Base>
 
 <script>
-  import { statoOggi, isoLocale, type InfoBiblioteca } from '../scripts/biblioteca';
+  import { statoOggi, isoLocale, caricaPostiBiblioteca, type InfoBiblioteca } from '../scripts/biblioteca';
 
   const box = document.getElementById('bib-stato');
   if (box?.dataset.info) {
@@ -145,6 +150,23 @@ const telefonoLink = b.telefono ? `tel:${b.telefono.replace(/[^\d+]/g, '')}` : '
         av.textContent = `⚠ ${s.avviso.testo}`;
         av.hidden = false;
       }
+    }
+
+    const aggiornaPosti = async () => {
+      if (!statoOggi(info).aperta) return;
+      const p = await caricaPostiBiblioteca();
+      const wrap = document.getElementById('bib-posti');
+      const testo = document.getElementById('bib-posti-testo');
+      const fill = document.getElementById('bib-barra-fill');
+      if (!p || !wrap || !testo || !fill) return;
+      testo.textContent = p.liberi > 0 ? `${p.liberi} su ${p.totali} posti liberi` : `Nessun posto libero (0/${p.totali})`;
+      fill.style.width = `${Math.min(100, Math.max(0, p.percentuale))}%`;
+      fill.classList.toggle('piena', p.liberi === 0);
+      wrap.hidden = false;
+    };
+    if (s.aperta) {
+      aggiornaPosti();
+      setInterval(aggiornaPosti, 60_000);
     }
 
     // evidenzia il giorno di oggi nella tabella (in ora italiana)

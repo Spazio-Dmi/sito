@@ -75,3 +75,35 @@ export function statoOggi(info: InfoBiblioteca, ora: Date = new Date()): Stato {
   if (prossima) return { aperta: false, etichetta: 'Chiusa', dettaglio: `Apre alle ${hhmm(prossima[0])}`, orarioOggi, avviso };
   return { aperta: false, etichetta: 'Chiusa', dettaglio: f.length ? 'Per oggi ha già chiuso.' : 'Oggi è chiusa.', orarioOggi, avviso };
 }
+
+export interface PostiBiblioteca {
+  liberi: number;
+  occupati: number;
+  totali: number;
+  percentuale: number;
+}
+
+const BIBLIOTRACK_URL = 'https://enusweb.unipa.it/bibliotrack/get_data.php';
+
+export async function caricaPostiBiblioteca(): Promise<PostiBiblioteca | null> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 6000);
+  try {
+    const r = await fetch(BIBLIOTRACK_URL, { cache: 'no-store', signal: controller.signal });
+    if (!r.ok) return null;
+    const dati = (await r.json()) as Record<string, { titolo?: string; liberi?: number; occupati?: number; totali?: number; percentuale_occupazione?: number }[]>;
+    const archirafi = Array.isArray(dati?.CAMPUS_ARCHIRAFI) ? dati.CAMPUS_ARCHIRAFI : [];
+    const dmi = archirafi.find((s) => /matematica\s+e\s+informatica/i.test(s.titolo ?? ''));
+    if (!dmi || typeof dmi.liberi !== 'number' || typeof dmi.totali !== 'number') return null;
+    return {
+      liberi: dmi.liberi,
+      occupati: dmi.occupati ?? Math.max(0, dmi.totali - dmi.liberi),
+      totali: dmi.totali,
+      percentuale: dmi.percentuale_occupazione ?? (dmi.totali > 0 ? Math.round(((dmi.totali - dmi.liberi) / dmi.totali) * 100) : 0),
+    };
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
