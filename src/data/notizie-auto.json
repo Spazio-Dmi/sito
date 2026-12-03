@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T16:50:20.408Z",
+ "aggiornato": "2026-12-03T19:31:56.026Z",
  "notizie": [
   {
    "id": "albo-avviso-sulla-data-di-svolgimento-dei-colloqui-selettivi-relativi-alla-",
@@ -336,16 +336,17 @@
    "corsi": []
   },
   {
-   "id": "cds-2461-bacheca-corso-e-learning-english-b1",
+   "id": "cds-2460-bacheca-corso-e-learning-english-b1",
    "titolo": "Corso E-learning English B1",
    "data": "2026-10-28",
-   "fonte": "Intelligenza Artificiale",
+   "fonte": "Informatica",
    "gruppo": "corsi",
    "categoria": "Bacheca",
    "riassunto": "",
-   "link": "http://www.unipa.it/Corso-E-learning-English-B1-00001/",
+   "link": "http://www.unipa.it/Corso-E-learning-English-B1-00002/",
    "importante": false,
    "corsi": [
+    "informatica",
     "intelligenza-artificiale",
     "matematica"
    ]
@@ -578,6 +579,7 @@
    "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00005/",
    "importante": true,
    "corsi": [
+    "informatica",
     "intelligenza-artificiale",
     "matematica",
     "matematica-magistrale",
