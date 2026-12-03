@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T16:49:40.859Z",
+ "aggiornato": "2026-12-03T07:57:16.296Z",
  "notizie": [
   {
    "id": "albo-albo-delle-associazioni-studentesche",
@@ -208,20 +208,6 @@
    "corsi": []
   },
   {
-   "id": "albo-bando-per-il-rinnovo-dei-rappresentanti-degli-studenti-e-delle-student",
-   "titolo": "BANDO PER IL RINNOVO DEI RAPPRESENTANTI DEGLI STUDENTI E DELLE STUDENTESSE NEI CONSIGLI DI CORSO DI STUDIO (CCS/CICS) — BIENNIO 2026/2028, INTEGRATIVE BIENNIO 2025-2027",
-   "data": "2026-11-24",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006440605-UNPACLE-5f8effa5-6ac2-4e5e-8585-41576e65ac9d-000.pdf",
-   "importante": true,
-   "scade": "2026-12-02",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Ingegneria",
-   "corsi": []
-  },
-  {
    "id": "dmi-news-recruiting-day-online-best-engage",
    "titolo": "Recruiting Day online Best Engage",
    "data": "2026-11-24",
@@ -245,6 +231,20 @@
    "importante": true,
    "scade": "2026-12-12",
    "ufficio": "Università degli Studi di Palermo AREA DIDATTICA E SERVIZI AGLI STUDENTI SETTORE MIGLIORAMENTO ALLA DIDATTICA TLC E RAPPORTI CON ASSOCIAZIONI STUDENTESCHE ED ERSU",
+   "corsi": []
+  },
+  {
+   "id": "albo-avviso-per-n-6-inarichi-di-docenza-progetto-pj-gest-sis-erasmus-resp-p",
+   "titolo": "AVVISO PER N. 6 INARICHI DI DOCENZA - PROGETTO PJ_GEST_SIS_ERASMUS - RESP. PROF. VINCENZO PINELLO",
+   "data": "2026-11-23",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006436600-UNPACLE-2fcfde2b-7bd7-4f8d-8bb1-e9f8593831b0-000.pdf",
+   "importante": false,
+   "scade": "2026-12-03",
+   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Umanistiche",
    "corsi": []
   },
   {
