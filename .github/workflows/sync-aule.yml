@@ -25,14 +25,16 @@ jobs:
         run: node strumenti/sync-aule.mjs || echo "::warning::Aggiornamento aule non riuscito, restano i dati precedenti"
       - name: Notizie (dipartimento, corsi, Albo, ERSU)
         run: node strumenti/sync-notizie.mjs || echo "::warning::Aggiornamento notizie non riuscito, restano i dati precedenti"
+      - name: Biblioteca (orari e avvisi UniPa)
+        run: node strumenti/sync-biblioteca.mjs || echo "::warning::Aggiornamento biblioteca non riuscito, restano i dati precedenti"
       - name: Salva se ci sono novità
         run: |
-          if git diff --quiet -- public/occupazione.json src/data/notizie-auto.json; then
+          if git diff --quiet -- public/occupazione.json src/data/notizie-auto.json src/content/biblioteca/biblioteca.md; then
             echo "Nessuna novità da salvare."
             exit 0
           fi
           git config user.name "spaziodmi-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/occupazione.json src/data/notizie-auto.json
+          git add public/occupazione.json src/data/notizie-auto.json src/content/biblioteca/biblioteca.md
           git commit -m "Aggiorna dati da UniPa ed ERSU"
           git push

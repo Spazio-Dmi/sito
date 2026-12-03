@@ -12,7 +12,7 @@ Lo stile riprende quello dei post di Spazio DMI: sfondo a puntini, viola `#74226
 | Notizie automatiche (DMI, CdS, Albo, ERSU) | `src/data/notizie-auto.json` | Script `strumenti/sync-notizie.mjs` (GitHub Actions) |
 | Orari delle lezioni | `src/data/orari.json` | Estratti dai PDF con `strumenti/importa_orari.py` e integrati con `public/occupazione.json` |
 | Occupazione e mappa aule | `public/occupazione.json` e `src/data/aule.ts` | Script `strumenti/sync-aule.mjs` (GitHub Actions) |
-| Biblioteca | `src/content/biblioteca/biblioteca.md` | Orari, contatti e avvisi in frontmatter + testo dei servizi |
+| Biblioteca | `src/content/biblioteca/biblioteca.md` | Orari e avvisi aggiornati da `strumenti/sync-biblioteca.mjs` (GitHub Actions) + testo dei servizi |
 
 ## Per chi sviluppa
 
@@ -27,6 +27,7 @@ Aggiornamento manuale dei dati esterni:
 ```bash
 node strumenti/sync-aule.mjs
 node strumenti/sync-notizie.mjs
+node strumenti/sync-biblioteca.mjs
 ```
 
 Colori e stile: `src/styles/global.css`. Intestazione e piè di pagina: `src/layouts/Base.astro`.

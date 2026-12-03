@@ -24,11 +24,11 @@ chiusura_estiva_dal: 2026-08-10
 chiusura_estiva_al: 2026-08-28
 avvisi:
   - data: 2026-11-26
-    testo: "Chiusura pomeridiana"
+    testo: "Chiusura pomeridiana giovedì 26 novembre"
     chiusura: "pomeriggio"
   - data: 2026-12-02
-    testo: "Chiusura temporanea per un evento di Terza Missione"
-    chiusura: "giornata"
+    testo: "2 dicembre chiusura temporanea per evento di Terza Missione"
+    chiusura: "mattina"
 ---
 
 ## Servizi
