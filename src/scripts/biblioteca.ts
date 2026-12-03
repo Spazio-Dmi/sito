@@ -89,7 +89,7 @@ export async function caricaPostiBiblioteca(): Promise<PostiBiblioteca | null> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 6000);
   try {
-    const r = await fetch(BIBLIOTRACK_URL, { cache: 'no-store', signal: controller.signal });
+    const r = await fetch(`${BIBLIOTRACK_URL}?_=${Math.floor(Date.now() / 30_000)}`, { signal: controller.signal });
     if (!r.ok) return null;
     const dati = (await r.json()) as Record<string, { titolo?: string; liberi?: number; occupati?: number; totali?: number; percentuale_occupazione?: number }[]>;
     const archirafi = Array.isArray(dati?.CAMPUS_ARCHIRAFI) ? dati.CAMPUS_ARCHIRAFI : [];
