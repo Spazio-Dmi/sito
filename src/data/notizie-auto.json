@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-04T06:47:33.504Z",
+ "aggiornato": "2026-12-04T09:54:44.468Z",
  "notizie": [
+  {
+   "id": "albo-d-r-n-13224-2026-approvazione-atti-conferimento-incarichi-per-la-parte",
+   "titolo": "D.R. n. 13224/2026 – Approvazione atti conferimento incarichi per la partecipazione alle commissioni delle prove d'esame del Semestre Aperto – a.a. 2026/2027 (di cui al D.R. rep. n. 12601/2026)",
+   "data": "2026-12-04",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006456666-UNPACLE-db94aa5f-4d43-404f-b640-ee532f9a453c-000.pdf",
+   "importante": false,
+   "scade": "2026-12-11",
+   "ufficio": "Università degli Studi di Palermo Area Didattica e Servizi agli studenti Settore Programmazione ordinamenti didattici e accreditamento dei CdS",
+   "corsi": []
+  },
   {
    "id": "albo-avviso-sulla-data-di-svolgimento-dei-colloqui-selettivi-relativi-alla-",
    "titolo": "Avviso sulla data di svolgimento dei colloqui selettivi relativi alla procedura di valutazione comparativa per titoli e colloquio per il conferimento di un incarico di prestazione d’opera…",
@@ -243,20 +257,6 @@
    "importante": true,
    "scade": "2026-12-12",
    "ufficio": "Università degli Studi di Palermo AREA DIDATTICA E SERVIZI AGLI STUDENTI SETTORE MIGLIORAMENTO ALLA DIDATTICA TLC E RAPPORTI CON ASSOCIAZIONI STUDENTESCHE ED ERSU",
-   "corsi": []
-  },
-  {
-   "id": "albo-provvedimento-di-approvazione-atti-concorsuali-per-una-prestazione-d-o",
-   "titolo": "Provvedimento di approvazione atti concorsuali per una prestazione d’opera intellettuale (art. 2229) sul progetto: Erasmus+ CBHE AquaVET – “Knowledge Exchange in Aquatic Animals Medicine and…",
-   "data": "2026-11-23",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006436493-UNPACLE-04798990-d998-4c81-a3cf-4fa627fd3219-000.pdf",
-   "importante": false,
-   "scade": "2026-12-08",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze della Terra e del Mare (DiSTeM)",
    "corsi": []
   },
   {
