@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T16:49:37.002Z",
+ "aggiornato": "2026-12-04T06:46:43.876Z",
  "fonte": "offweb",
  "dal": "2026-11-30",
  "al": "2027-01-10",
@@ -21,7 +21,7 @@
     },
     {
      "i": "2026-11-30T11:30",
-     "f": "2026-11-30T14:00",
+     "f": "2026-11-30T13:45",
      "m": "COMPLEMENTS OF MATHEMATICAL ANALYSIS",
      "d": "Prof. TULONE FRANCESCO"
     },
@@ -941,12 +941,6 @@
      "d": "Prof. MARTINO FABRIZIO"
     },
     {
-     "i": "2026-12-18T11:00",
-     "f": "2026-12-18T14:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
-    },
-    {
      "i": "2026-12-21T08:30",
      "f": "2026-12-21T11:00",
      "m": "INFORMATICA TEORICA",
@@ -1539,7 +1533,7 @@
     },
     {
      "i": "2026-12-01T11:30",
-     "f": "2026-12-01T13:30",
+     "f": "2026-12-01T13:35",
      "m": "COMPLEMENTS OF MATHEMATICAL ANALYSIS",
      "d": "Prof. TULONE FRANCESCO"
     },
@@ -1557,7 +1551,7 @@
     },
     {
      "i": "2026-12-02T11:30",
-     "f": "2026-12-02T13:30",
+     "f": "2026-12-02T13:35",
      "m": "COMPLEMENTS OF MATHEMATICAL ANALYSIS",
      "d": "Prof. TULONE FRANCESCO"
     },
@@ -1569,7 +1563,7 @@
     },
     {
      "i": "2026-12-03T11:30",
-     "f": "2026-12-03T13:30",
+     "f": "2026-12-03T13:35",
      "m": "COMPLEMENTS OF MATHEMATICAL ANALYSIS",
      "d": "Prof. TULONE FRANCESCO"
     },
@@ -2623,12 +2617,6 @@
      "d": "Prof.ssa ROMBO SIMONA ESTER"
     },
     {
-     "i": "2026-12-02T14:30",
-     "f": "2026-12-02T17:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
-    },
-    {
      "i": "2026-12-03T08:30",
      "f": "2026-12-03T11:00",
      "m": "NATURAL LANGUAGE PROCESSING",
@@ -2755,12 +2743,6 @@
      "d": "Prof.ssa ROMBO SIMONA ESTER"
     },
     {
-     "i": "2026-12-15T14:30",
-     "f": "2026-12-15T17:00",
-     "m": "LOGICA COMPUTAZIONALE",
-     "d": "Prof. TABACCHI MARCO ELIO"
-    },
-    {
      "i": "2026-12-16T08:30",
      "f": "2026-12-16T11:00",
      "m": "Lezioni aggiuntive di Programmazione con lab. I",
@@ -2837,12 +2819,6 @@
      "f": "2026-12-22T13:30",
      "m": "INGEGNERIA E SICUREZZA DEL SOFTWARE",
      "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
-    {
-     "i": "2026-12-22T14:30",
-     "f": "2026-12-22T17:00",
-     "m": "LOGICA COMPUTAZIONALE",
-     "d": "Prof. TABACCHI MARCO ELIO"
     },
     {
      "i": "2027-01-07T08:30",
@@ -2952,8 +2928,8 @@
      "d": "Prof. GIULIANO FABRIZIO"
     },
     {
-     "i": "2026-12-03T14:30",
-     "f": "2026-12-03T17:00",
+     "i": "2026-12-03T15:00",
+     "f": "2026-12-03T16:30",
      "m": "LOGICA COMPUTAZIONALE",
      "d": "Prof. TABACCHI MARCO ELIO"
     },
@@ -2973,12 +2949,6 @@
      "i": "2026-12-07T08:30",
      "f": "2026-12-07T10:30",
      "m": "Attività didattica integrativa Logica computazionale",
-     "d": "Prof. TABACCHI MARCO ELIO"
-    },
-    {
-     "i": "2026-12-07T10:30",
-     "f": "2026-12-07T13:30",
-     "m": "LOGICA COMPUTAZIONALE",
      "d": "Prof. TABACCHI MARCO ELIO"
     },
     {
@@ -3018,12 +2988,6 @@
      "d": "Prof. GIULIANO FABRIZIO"
     },
     {
-     "i": "2026-12-10T14:30",
-     "f": "2026-12-10T17:00",
-     "m": "LOGICA COMPUTAZIONALE",
-     "d": "Prof. TABACCHI MARCO ELIO"
-    },
-    {
      "i": "2026-12-11T08:30",
      "f": "2026-12-11T11:00",
      "m": "Lezioni aggiungtive di Linguaggi di programmazione",
@@ -3039,12 +3003,6 @@
      "i": "2026-12-14T08:30",
      "f": "2026-12-14T10:30",
      "m": "Attività didattica integrativa Logica computazionale",
-     "d": "Prof. TABACCHI MARCO ELIO"
-    },
-    {
-     "i": "2026-12-14T10:30",
-     "f": "2026-12-14T13:30",
-     "m": "LOGICA COMPUTAZIONALE",
      "d": "Prof. TABACCHI MARCO ELIO"
     },
     {
@@ -3090,22 +3048,10 @@
      "d": "Prof.ssa MANTACI SABRINA"
     },
     {
-     "i": "2026-12-17T08:30",
-     "f": "2026-12-17T11:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
-    },
-    {
      "i": "2026-12-17T11:00",
      "f": "2026-12-17T13:30",
      "m": "RETI DI CALCOLATORI",
      "d": "Prof. GIULIANO FABRIZIO"
-    },
-    {
-     "i": "2026-12-17T14:30",
-     "f": "2026-12-17T17:00",
-     "m": "LOGICA COMPUTAZIONALE",
-     "d": "Prof. TABACCHI MARCO ELIO"
     },
     {
      "i": "2026-12-18T08:30",
@@ -3123,12 +3069,6 @@
      "i": "2026-12-21T08:30",
      "f": "2026-12-21T10:30",
      "m": "Attività didattica integrativa Logica computazionale",
-     "d": "Prof. TABACCHI MARCO ELIO"
-    },
-    {
-     "i": "2026-12-21T10:30",
-     "f": "2026-12-21T13:30",
-     "m": "LOGICA COMPUTAZIONALE",
      "d": "Prof. TABACCHI MARCO ELIO"
     },
     {
@@ -3166,12 +3106,6 @@
      "f": "2027-01-07T13:30",
      "m": "RETI DI CALCOLATORI",
      "d": "Prof. GIULIANO FABRIZIO"
-    },
-    {
-     "i": "2027-01-07T14:30",
-     "f": "2027-01-07T17:00",
-     "m": "LOGICA COMPUTAZIONALE",
-     "d": "Prof. TABACCHI MARCO ELIO"
     },
     {
      "i": "2027-01-08T08:30",
