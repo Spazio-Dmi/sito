@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T18:45:49.559Z",
+ "aggiornato": "2026-12-05T10:38:11.938Z",
  "notizie": [
   {
    "id": "albo-d-r-n-13224-2026-approvazione-atti-conferimento-incarichi-per-la-parte",
@@ -152,20 +152,6 @@
    "corsi": []
   },
   {
-   "id": "albo-bando-n-7-per-il-conferimento-di-incarichi-di-insegnamento-nei-corsi-d",
-   "titolo": "Bando n.7 per il conferimento di incarichi di insegnamento nei Corsi di Studio afferenti al Dipartimento SEAS - A.A. 2026/2027 - Docenti di riferimento",
-   "data": "2026-11-30",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006449214-UNPACLE-a1fcf8cc-4c6b-440b-b7e4-682a24cdea44-000.pdf",
-   "importante": true,
-   "scade": "2026-12-04",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Economiche, Aziendali e Statistiche - SEAS",
-   "corsi": []
-  },
-  {
    "id": "albo-decreto-approvazione-atti-d-r-n-12986-del-27-11-2026-bando-premio-di-s",
    "titolo": "Decreto approvazione atti - D.R . n. 12986 del 27.11.2026 - BANDO \"PREMIO DI STUDIO FRANCESCO FORESTA \"",
    "data": "2026-11-27",
@@ -177,20 +163,6 @@
    "importante": true,
    "scade": "2026-12-05",
    "ufficio": "Università degli Studi di Palermo - Area Terza missione - Professional Engagement & External Relations Officer",
-   "corsi": []
-  },
-  {
-   "id": "albo-avviso-d-d-n-12836-2026-per-la-selezione-di-n-1-studente-per-tutor-del",
-   "titolo": "Avviso D.D. n. 12836/2026 per la selezione di n. 1 studente per tutor dell’Università degli Studi di Palermo per lo svolgimento di attività di orientamento e tutorato presso il Laboratorio di…",
-   "data": "2026-11-25",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006442162-UNPACLE-98914a9c-f0a5-4e34-9128-51f459e77f1a-000.pdf",
-   "importante": true,
-   "scade": "2026-12-04",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento Culture e Società",
    "corsi": []
   },
   {
@@ -260,6 +232,20 @@
    "corsi": []
   },
   {
+   "id": "albo-provvedimento-di-approvazione-atti-concorsuali-per-una-prestazione-d-o",
+   "titolo": "Provvedimento di approvazione atti concorsuali per una prestazione d’opera intellettuale (art. 2229) sul progetto: Erasmus+ CBHE AquaVET – “Knowledge Exchange in Aquatic Animals Medicine and…",
+   "data": "2026-11-23",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006436493-UNPACLE-04798990-d998-4c81-a3cf-4fa627fd3219-000.pdf",
+   "importante": false,
+   "scade": "2026-12-08",
+   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze della Terra e del Mare (DiSTeM)",
+   "corsi": []
+  },
+  {
    "id": "dmi-news-avviso-test-di-attribuzione-ofa-30-novembre-2026",
    "titolo": "Avviso test di attribuzione OFA | 30 novembre 2026",
    "data": "2026-11-20",
@@ -274,6 +260,20 @@
     "intelligenza-artificiale",
     "matematica"
    ]
+  },
+  {
+   "id": "albo-bando-di-ammissione-al-master-di-ii-livello-senologia-clinica-per-l-a-",
+   "titolo": "Bando di ammissione al Master di II livello “Senologia Clinica” per l’A.A. 2026/2027 (scade il 12/01/2027) – Coordinatore Prof. Calogero Cipolla",
+   "data": "2026-11-19",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006433762-UNPACLE-5e635bc5-f877-45d2-9ef1-b477ad47935d-000.pdf",
+   "importante": true,
+   "scade": "2027-01-12",
+   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
+   "corsi": []
   },
   {
    "id": "dmi-bacheca-aggiornamento-bando-per-l-elezione-del-coordinatore-del-consiglio-inte",
