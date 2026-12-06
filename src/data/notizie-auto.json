@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T10:38:11.938Z",
+ "aggiornato": "2026-12-06T10:36:54.518Z",
  "notizie": [
   {
    "id": "albo-d-r-n-13224-2026-approvazione-atti-conferimento-incarichi-per-la-parte",
@@ -152,20 +152,6 @@
    "corsi": []
   },
   {
-   "id": "albo-decreto-approvazione-atti-d-r-n-12986-del-27-11-2026-bando-premio-di-s",
-   "titolo": "Decreto approvazione atti - D.R . n. 12986 del 27.11.2026 - BANDO \"PREMIO DI STUDIO FRANCESCO FORESTA \"",
-   "data": "2026-11-27",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006446553-UNPACLE-b2212f1d-182c-4f82-bbc4-f294600599a8-000.pdf",
-   "importante": true,
-   "scade": "2026-12-05",
-   "ufficio": "Università degli Studi di Palermo - Area Terza missione - Professional Engagement & External Relations Officer",
-   "corsi": []
-  },
-  {
    "id": "albo-bando-per-le-elezioni-dei-rappresentanti-degli-studenti-nei-consigli-d",
    "titolo": "Bando per le elezioni dei rappresentanti degli studenti nei Consigli di Corso di studio afferenti al Dipartimento di Scienze Economiche, Aziendali e Statistiche (SEAS). Biennio 2026-2028",
    "data": "2026-11-25",
@@ -273,6 +259,20 @@
    "importante": true,
    "scade": "2027-01-12",
    "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-erasmus-bip-di-ateneo-bando-prot-216333-del-19-11-2026-rep-decre",
+   "titolo": "Bando Erasmus+ BIP di Ateneo - Bando Prot. 216333 del 19/11/2026 - Rep. Decreti n. 12582/2026",
+   "data": "2026-11-19",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006433650-UNPACLE-13d43bae-f1dd-4489-836d-ec47d1d02f9c-000.pdf",
+   "importante": true,
+   "scade": "2026-12-17",
+   "ufficio": "Universita' degli Studi di Palermo - U.O. Projects and Funding - Progetti e finanziamenti",
    "corsi": []
   },
   {
