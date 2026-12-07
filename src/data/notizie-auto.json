@@ -1,6 +1,36 @@
 {
- "aggiornato": "2026-12-06T10:36:54.518Z",
+ "aggiornato": "2026-12-07T10:00:02.073Z",
  "notizie": [
+  {
+   "id": "albo-5-bando-per-la-copertura-di-insegnamenti-scoperti-da-conferire-per-l-a",
+   "titolo": "5° bando per la copertura di insegnamenti scoperti da conferire per l’a.a. 2026/2027 nei Corsi di Studio (sedi di Agrigento, Caltanissetta, Trapani) afferenti alla Scuola di Medicina e Chirurgia",
+   "data": "2026-12-07",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006458211-UNPACLE-537c40cf-e2c1-413c-abc1-33c11d969740-000.pdf",
+   "importante": true,
+   "scade": "2026-12-11",
+   "ufficio": "Università degli Studi di Palermo - Scuola di Medicina e Chirurgia",
+   "corsi": []
+  },
+  {
+   "id": "cds-2460-news-incontro-col-mondo-del-lavoro",
+   "titolo": "Incontro col mondo del lavoro",
+   "data": "2026-12-07",
+   "fonte": "Informatica",
+   "gruppo": "corsi",
+   "categoria": "Lavoro e tirocini",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Incontro-col-mondo-del-lavoro-00005/",
+   "importante": false,
+   "corsi": [
+    "informatica",
+    "intelligenza-artificiale",
+    "computer-science-ai"
+   ]
+  },
   {
    "id": "albo-d-r-n-13224-2026-approvazione-atti-conferimento-incarichi-per-la-parte",
    "titolo": "D.R. n. 13224/2026 – Approvazione atti conferimento incarichi per la partecipazione alle commissioni delle prove d'esame del Semestre Aperto – a.a. 2026/2027 (di cui al D.R. rep. n. 12601/2026)",
@@ -259,20 +289,6 @@
    "importante": true,
    "scade": "2027-01-12",
    "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-erasmus-bip-di-ateneo-bando-prot-216333-del-19-11-2026-rep-decre",
-   "titolo": "Bando Erasmus+ BIP di Ateneo - Bando Prot. 216333 del 19/11/2026 - Rep. Decreti n. 12582/2026",
-   "data": "2026-11-19",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006433650-UNPACLE-13d43bae-f1dd-4489-836d-ec47d1d02f9c-000.pdf",
-   "importante": true,
-   "scade": "2026-12-17",
-   "ufficio": "Universita' degli Studi di Palermo - U.O. Projects and Funding - Progetti e finanziamenti",
    "corsi": []
   },
   {
