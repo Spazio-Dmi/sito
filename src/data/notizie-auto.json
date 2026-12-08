@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T10:00:02.073Z",
+ "aggiornato": "2026-12-08T12:53:09.692Z",
  "notizie": [
   {
    "id": "albo-5-bando-per-la-copertura-di-insegnamenti-scoperti-da-conferire-per-l-a",
@@ -352,14 +352,14 @@
    "corsi": []
   },
   {
-   "id": "cds-2460-bacheca-corso-e-learning-english-b1",
+   "id": "cds-2086-bacheca-corso-e-learning-english-b1",
    "titolo": "Corso E-learning English B1",
    "data": "2026-10-28",
    "fonte": "Informatica",
    "gruppo": "corsi",
    "categoria": "Bacheca",
    "riassunto": "",
-   "link": "http://www.unipa.it/Corso-E-learning-English-B1-00002/",
+   "link": "http://www.unipa.it/Corso-E-learning-English-B1-00005/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -554,7 +554,7 @@
    "gruppo": "corsi",
    "categoria": "Avvisi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Commissione-e-Laureandi-LM-40-00001/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/matematica2158/Commissione-e-Laureandi-LM-40-00001/",
    "importante": false,
    "corsi": [
     "matematica-magistrale"
@@ -595,7 +595,6 @@
    "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00005/",
    "importante": true,
    "corsi": [
-    "informatica",
     "intelligenza-artificiale",
     "matematica",
     "matematica-magistrale",
@@ -653,7 +652,7 @@
    "gruppo": "corsi",
    "categoria": "Scadenze",
    "riassunto": "",
-   "link": "http://www.unipa.it/Scadenze-seduta-di-Laurea-sessione-autunnale-a.a.2025-26/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/matematica2158/Scadenze-seduta-di-Laurea-sessione-autunnale-a.a.2025-26/",
    "importante": true,
    "corsi": [
     "matematica-magistrale"
