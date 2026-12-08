@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T15:48:02.366Z",
+ "aggiornato": "2026-12-08T18:40:32.730Z",
  "notizie": [
   {
    "id": "albo-5-bando-per-la-copertura-di-insegnamenti-scoperti-da-conferire-per-l-a",
@@ -26,6 +26,7 @@
    "link": "http://www.unipa.it/Incontro-col-mondo-del-lavoro-00005/",
    "importante": false,
    "corsi": [
+    "informatica",
     "intelligenza-artificiale",
     "computer-science-ai"
    ]
@@ -271,6 +272,7 @@
    "link": "http://www.unipa.it/Avviso-test-di-attribuzione-OFA--30-novembre-2026-00003/",
    "importante": true,
    "corsi": [
+    "informatica",
     "intelligenza-artificiale",
     "matematica"
    ]
@@ -287,6 +289,18 @@
    "importante": true,
    "scade": "2027-01-12",
    "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
+   "corsi": []
+  },
+  {
+   "id": "dmi-bacheca-aggiornamento-bando-per-l-elezione-del-coordinatore-del-consiglio-inte",
+   "titolo": "Aggiornamento: Bando per l’elezione del Coordinatore del Consiglio Interclasse dei Corsi di Studio in Informatica 2026/2029",
+   "data": "2026-11-18",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Aggiornamento-Bando-per-lelezione-del-Coordinatore-del-Consiglio-Interclasse-dei-Corsi-di-Studio-in-Informatica-2026-2029/",
+   "importante": true,
    "corsi": []
   },
   {
@@ -314,6 +328,18 @@
    "corsi": []
   },
   {
+   "id": "dmi-bacheca-aggiornamenti-bando-di-selezione-per-l-attribuzione-degli-incarichi-di",
+   "titolo": "Aggiornamenti: Bando di selezione per l’attribuzione degli incarichi di attività didattica integrativa - insegnamenti nei corsi di studio afferenti al DMI A.A. 26/27",
+   "data": "2026-10-30",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Aggiornamenti-Bando-di-selezione-per-lattribuzione-degli-incarichi-di-attivit-didattica-integrativa---insegnamenti-nei-corsi-di-studio-afferenti-al-DMI-A.A.-26-27/",
+   "importante": true,
+   "corsi": []
+  },
+  {
    "id": "dmi-news-le-culture-contano-formiamoci-in-presenza",
    "titolo": "Le Culture Contano formiamoci... in presenza",
    "data": "2026-10-30",
@@ -326,16 +352,17 @@
    "corsi": []
   },
   {
-   "id": "cds-2461-news-corso-e-learning-english-b1",
+   "id": "cds-2460-bacheca-corso-e-learning-english-b1",
    "titolo": "Corso E-learning English B1",
    "data": "2026-10-28",
-   "fonte": "Intelligenza Artificiale",
+   "fonte": "Informatica",
    "gruppo": "corsi",
-   "categoria": "Avvisi",
+   "categoria": "Bacheca",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/intelligenzaartificiale2461/Corso-E-learning-English-B1-00001/",
+   "link": "http://www.unipa.it/Corso-E-learning-English-B1-00002/",
    "importante": false,
    "corsi": [
+    "informatica",
     "intelligenza-artificiale",
     "matematica"
    ]
@@ -348,7 +375,7 @@
    "gruppo": "corsi",
    "categoria": "Lavoro e tirocini",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/computerscienceandartificialintelligence2323/Domanda-di-rimborso-spese-per-tirocini-curriculari-00007/",
+   "link": "http://www.unipa.it/Domanda-di-rimborso-spese-per-tirocini-curriculari-00007/",
    "importante": false,
    "corsi": [
     "computer-science-ai"
@@ -365,6 +392,7 @@
    "link": "http://www.unipa.it/Incontro-col-mondo-del-lavoro-00001/",
    "importante": false,
    "corsi": [
+    "informatica",
     "intelligenza-artificiale"
    ]
   },
@@ -379,6 +407,7 @@
    "link": "http://www.unipa.it/Incontro-con-il-mondo-del-lavoro-00005/",
    "importante": false,
    "corsi": [
+    "informatica",
     "intelligenza-artificiale"
    ]
   },
@@ -421,6 +450,18 @@
    "corsi": []
   },
   {
+   "id": "dmi-bacheca-secondo-bando-di-selezione-incarichi-di-attivita-didattica-integrativa",
+   "titolo": "Secondo bando di selezione incarichi di attività didattica integrativa A.A. 2026/2027",
+   "data": "2026-10-12",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Secondo-bando-di-selezione-incarichi-di-attivit-didattica-integrativa-A.A.-2026-2027/",
+   "importante": true,
+   "corsi": []
+  },
+  {
    "id": "cds-2460-news-lezioni-07-ottobre-2026",
    "titolo": "Lezioni 07 ottobre 2026",
    "data": "2026-10-06",
@@ -431,6 +472,7 @@
    "link": "http://www.unipa.it/Lezioni-07-ottobre-2026-00001/",
    "importante": false,
    "corsi": [
+    "informatica",
     "intelligenza-artificiale",
     "computer-science-ai",
     "data-algorithms-mi"
@@ -444,7 +486,7 @@
    "gruppo": "corsi",
    "categoria": "Didattica",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/intelligenzaartificiale2461/Lezioni-Modelli-computazionali/",
+   "link": "http://www.unipa.it/Lezioni-Modelli-computazionali/",
    "importante": false,
    "corsi": [
     "intelligenza-artificiale"
@@ -460,7 +502,9 @@
    "riassunto": "",
    "link": "http://www.unipa.it/25-anniversario-del-Corso-di-Laurea-in-Informatica/",
    "importante": false,
-   "corsi": []
+   "corsi": [
+    "informatica"
+   ]
   },
   {
    "id": "cds-2389-news-avviso-lezioni-di-storia-delle-matematiche-e-didattica-e-metodologia-d",
@@ -470,7 +514,7 @@
    "gruppo": "corsi",
    "categoria": "Didattica",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/matematica2389/Avviso-lezioni-di-Storia-delle-Matematiche-e-Didattica-e-Metodologia-dinsegnamento-della-matematica/",
+   "link": "http://www.unipa.it/Avviso-lezioni-di-Storia-delle-Matematiche-e-Didattica-e-Metodologia-dinsegnamento-della-matematica/",
    "importante": false,
    "corsi": [
     "matematica-magistrale"
@@ -496,7 +540,7 @@
    "gruppo": "corsi",
    "categoria": "Avvisi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Commissione-e-Laureandi-L-35-00001/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/matematica2102/Commissione-e-Laureandi-L-35-00001/",
    "importante": false,
    "corsi": [
     "matematica"
@@ -541,16 +585,17 @@
    "corsi": []
   },
   {
-   "id": "cds-2461-news-bando-per-la-selezione-di-tutor-alla-pari-per-studenti-con-disabilita-",
+   "id": "dmi-bacheca-bando-per-la-selezione-di-tutor-alla-pari-per-studenti-con-disabilita-",
    "titolo": "Bando per la selezione di TUTOR ALLA PARI PER STUDENTI CON DISABILITA' E NEURODIVERSITA' - A.A. 2026/27",
    "data": "2026-09-10",
-   "fonte": "Intelligenza Artificiale",
-   "gruppo": "corsi",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
    "categoria": "Bandi",
    "riassunto": "",
-   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/intelligenzaartificiale2461/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00001/",
+   "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00005/",
    "importante": true,
    "corsi": [
+    "informatica",
     "intelligenza-artificiale",
     "matematica",
     "matematica-magistrale",
@@ -582,6 +627,7 @@
    "link": "http://www.unipa.it/Avviso-Precorsi-di-Matematica--L-31-00005/",
    "importante": false,
    "corsi": [
+    "informatica",
     "intelligenza-artificiale"
    ]
   },
@@ -593,7 +639,7 @@
    "gruppo": "corsi",
    "categoria": "Scadenze",
    "riassunto": "",
-   "link": "http://www.unipa.it/Scadenze-Prove-Finali-sessione-autunnale-a.a.2025-26/",
+   "link": "https://www.unipa.it/dipartimenti/matematicaeinformatica/cds/matematica2102/Scadenze-Prove-Finali-sessione-autunnale-a.a.2025-26/",
    "importante": true,
    "corsi": [
     "matematica"
