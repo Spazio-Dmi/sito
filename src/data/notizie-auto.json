@@ -1,6 +1,44 @@
 {
- "aggiornato": "2026-12-09T07:23:05.236Z",
+ "aggiornato": "2026-12-09T10:30:37.829Z",
  "notizie": [
+  {
+   "id": "ersu-addendum-al-bando-di-concorso-per-l-attribuzione-di-borse-di-studio-al",
+   "titolo": "ADDENDUM al Bando di concorso per l’attribuzione di borse di studio, altri contributi economici e servizi, per il diritto allo studio universitario, per l’a.a. 2026/2027 – Disposizioni integrative per gli studenti partecipanti al semestre aperto, ai sensi del D.M. 10 luglio 2026, n. 941",
+   "data": "2026-12-09",
+   "fonte": "ERSU Palermo",
+   "gruppo": "ersu",
+   "categoria": "Borse di studio",
+   "riassunto": "07 Dic 2026 | Comunicazione istituzionale Con Delibera del CdA n.",
+   "link": "https://www.ersupalermo.it/2026/12/09/addendum-al-bando-di-concorso-per-lattribuzione-di-borse-di-studio-altri-contributi-economici-e-servizi-per-il-diritto-allo-studio-universitario-per-la-a-2026-2027-disposizioni/",
+   "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "dmi-news-avviso-corso-base-per-le-coorti-del-2027-dell-apple-foundation-program",
+   "titolo": "Avviso corso base per le coorti del 2027 dell'Apple Foundation Program UNIPA",
+   "data": "2026-12-09",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Avvisi",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Avviso-corso-base-per-le-coorti-del-2027-dellApple-Foundation-Program-UNIPA/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "albo-avviso-di-selezione-finalizzata-all-ammissione-di-complessivi-n-84-stu",
+   "titolo": "Avviso di selezione finalizzata all’ ammissione di complessivi n. 84 studenti universitari Alle coorti 2027 del corso base dell'Apple Foundation Program UNIPA",
+   "data": "2026-12-09",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006461631-UNPACLE-720771e6-3924-4fd1-8fb8-0aad5b6264d7-000.pdf",
+   "importante": true,
+   "scade": "2027-07-02",
+   "ufficio": "Università degli Studi di Palermo - Dipartimento di Matematica e Informatica",
+   "corsi": []
+  },
   {
    "id": "albo-5-bando-per-la-copertura-di-insegnamenti-scoperti-da-conferire-per-l-a",
    "titolo": "5° bando per la copertura di insegnamenti scoperti da conferire per l’a.a. 2026/2027 nei Corsi di Studio (sedi di Agrigento, Caltanissetta, Trapani) afferenti alla Scuola di Medicina e Chirurgia",
@@ -278,20 +316,6 @@
    "corsi": []
   },
   {
-   "id": "albo-bando-erasmus-bip-di-ateneo-bando-prot-216333-del-19-11-2026-rep-decre",
-   "titolo": "Bando Erasmus+ BIP di Ateneo - Bando Prot. 216333 del 19/11/2026 - Rep. Decreti n. 12582/2026",
-   "data": "2026-11-19",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006433650-UNPACLE-13d43bae-f1dd-4489-836d-ec47d1d02f9c-000.pdf",
-   "importante": true,
-   "scade": "2026-12-17",
-   "ufficio": "Universita' degli Studi di Palermo - U.O. Projects and Funding - Progetti e finanziamenti",
-   "corsi": []
-  },
-  {
    "id": "dmi-bacheca-aggiornamento-bando-per-l-elezione-del-coordinatore-del-consiglio-inte",
    "titolo": "Aggiornamento: Bando per l’elezione del Coordinatore del Consiglio Interclasse dei Corsi di Studio in Informatica 2026/2029",
    "data": "2026-11-18",
@@ -300,18 +324,6 @@
    "categoria": "Bandi",
    "riassunto": "",
    "link": "http://www.unipa.it/Aggiornamento-Bando-per-lelezione-del-Coordinatore-del-Consiglio-Interclasse-dei-Corsi-di-Studio-in-Informatica-2026-2029/",
-   "importante": true,
-   "corsi": []
-  },
-  {
-   "id": "ersu-quarto-scorrimento-graduatorie-servizio-abitativo-posto-letto-a-a-2026",
-   "titolo": "QUARTO scorrimento graduatorie servizio abitativo (posto letto) a.a. 2026/2027",
-   "data": "2026-11-12",
-   "fonte": "ERSU Palermo",
-   "gruppo": "ersu",
-   "categoria": "Posti letto",
-   "riassunto": "Sono state pubblicate, su Albo online dell’Ente, le graduatorie “servizio abitativo” con designazione dei nuovi assegnatari di posto letto per il terzo scorrimento per l’a.",
-   "link": "https://www.ersupalermo.it/2026/11/12/quarto-scorrimento-graduatorie-servizio-abitativo-posto-letto-a-a-2026-2027/",
    "importante": true,
    "corsi": []
   },
@@ -669,18 +681,6 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Graduatoria-finale-di-selezione-per-lammissione-n.28-studenti-prima-coorte-2027-Apple-Foundation-Program/",
    "importante": true,
-   "corsi": []
-  },
-  {
-   "id": "dmi-news-test-prima-coorte-apple-foundation-program-2027",
-   "titolo": "Test prima coorte Apple Foundation Program 2027",
-   "data": "2026-08-27",
-   "fonte": "Dipartimento · News",
-   "gruppo": "dipartimento",
-   "categoria": "Avvisi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Test-prima-coorte-Apple-Foundation-Program-2027/",
-   "importante": false,
    "corsi": []
   }
  ]
