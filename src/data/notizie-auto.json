@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-09T10:30:37.829Z",
+ "aggiornato": "2026-12-10T07:25:42.916Z",
  "notizie": [
+  {
+   "id": "albo-sesto-bando-per-le-procedure-di-selezione-per-il-conferimento-di-incar",
+   "titolo": "Sesto Bando per le procedure di selezione per il conferimento di incarichi di insegnamento per l’anno accademico 2026/2027 - I semestre, relativi ai corsi di studio del Dipartimento di Scienze…",
+   "data": "2026-12-10",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006463905-UNPACLE-05f5a99b-2400-4afa-98e5-1f4560b105a0-000.pdf",
+   "importante": true,
+   "scade": "2026-12-11",
+   "ufficio": "Unuversità degli Studi di Palermo - Dipartimento di Scienze Psicologiche, Pedagogiche, dell’Esercizio Fisico e della Formazione (SPPEFF)",
+   "corsi": []
+  },
   {
    "id": "ersu-addendum-al-bando-di-concorso-per-l-attribuzione-di-borse-di-studio-al",
    "titolo": "ADDENDUM al Bando di concorso per l’attribuzione di borse di studio, altri contributi economici e servizi, per il diritto allo studio universitario, per l’a.a. 2026/2027 – Disposizioni integrative per gli studenti partecipanti al semestre aperto, ai sensi del D.M. 10 luglio 2026, n. 941",
@@ -217,20 +231,6 @@
    "importante": true,
    "scade": "2026-12-16",
    "ufficio": "Università degli Studi di Palermo - U.O. Polo Universitario Penitenziario e interventi studenti meritevoli e in condizioni disagiate",
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-per-le-elezioni-dei-rappresentanti-degli-studenti-nei-consigli-d",
-   "titolo": "Bando per le elezioni dei rappresentanti degli studenti nei Consigli di Corso di studio afferenti al Dipartimento di Scienze Economiche, Aziendali e Statistiche (SEAS). Biennio 2026-2028",
-   "data": "2026-11-25",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006442887-UNPACLE-f170e473-21d3-4dec-a6e3-a552fd8bc8f9-000.pdf",
-   "importante": true,
-   "scade": "2026-12-09",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Economiche, Aziendali e Statistiche",
    "corsi": []
   },
   {
