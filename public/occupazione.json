@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T16:24:06.986Z",
+ "aggiornato": "2026-12-10T10:32:56.619Z",
  "fonte": "offweb",
  "dal": "2026-12-07",
  "al": "2027-01-17",
@@ -647,12 +647,6 @@
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=562",
    "eventi": [
     {
-     "i": "2026-12-07T08:30",
-     "f": "2026-12-07T11:00",
-     "m": "INFORMATICA TEORICA",
-     "d": "Prof.ssa CASTIGLIONE GIUSEPPA"
-    },
-    {
      "i": "2026-12-07T11:00",
      "f": "2026-12-07T13:30",
      "m": "CALCOLO DELLE PROBABILITA'",
@@ -789,6 +783,12 @@
      "f": "2026-12-18T11:00",
      "m": "ALGEBRA LINEARE",
      "d": "Prof. MARTINO FABRIZIO"
+    },
+    {
+     "i": "2026-12-18T13:30",
+     "f": "2026-12-18T16:00",
+     "m": "Attività di tutorato per Geometria",
+     "d": "Prof. MERCURI PIETRO"
     },
     {
      "i": "2026-12-21T08:30",
@@ -964,12 +964,6 @@
      "d": "Prof. AMATO DOMENICO"
     },
     {
-     "i": "2026-12-16T11:30",
-     "f": "2026-12-16T13:30",
-     "m": "ALGEBRA 2",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
      "i": "2026-12-16T14:30",
      "f": "2026-12-16T17:30",
      "m": "GEOMETRIA 2",
@@ -1006,12 +1000,6 @@
      "d": "Prof.ssa GAMBINO GAETANA"
     },
     {
-     "i": "2026-12-21T14:00",
-     "f": "2026-12-21T16:00",
-     "m": "ALGEBRA 2",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
      "i": "2026-12-22T08:30",
      "f": "2026-12-22T10:30",
      "m": "GEOMETRIA 2",
@@ -1028,12 +1016,6 @@
      "f": "2026-12-22T17:30",
      "m": "PRINCIPI DI INTELLIGENZA ARTIFICIALE",
      "d": "Prof. AMATO DOMENICO"
-    },
-    {
-     "i": "2027-01-07T09:00",
-     "f": "2027-01-07T10:30",
-     "m": "ALGEBRA 2",
-     "d": "Prof. MARTINO FABRIZIO"
     },
     {
      "i": "2027-01-07T10:30",
@@ -1054,12 +1036,6 @@
      "d": "Prof. SANFILIPPO GIUSEPPE"
     },
     {
-     "i": "2027-01-11T14:00",
-     "f": "2027-01-11T16:00",
-     "m": "ALGEBRA 2",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
      "i": "2027-01-12T08:30",
      "f": "2027-01-12T10:30",
      "m": "GEOMETRIA 2",
@@ -1078,22 +1054,10 @@
      "d": "Prof. AMATO DOMENICO"
     },
     {
-     "i": "2027-01-13T11:30",
-     "f": "2027-01-13T13:30",
-     "m": "ALGEBRA 2",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
      "i": "2027-01-13T14:30",
      "f": "2027-01-13T17:30",
      "m": "GEOMETRIA 2",
      "d": "Prof. DI BARTOLO ALFONSO"
-    },
-    {
-     "i": "2027-01-14T09:00",
-     "f": "2027-01-14T10:30",
-     "m": "ALGEBRA 2",
-     "d": "Prof. MARTINO FABRIZIO"
     },
     {
      "i": "2027-01-14T10:30",
@@ -1150,7 +1114,7 @@
     },
     {
      "i": "2026-12-09T10:30",
-     "f": "2026-12-09T13:30",
+     "f": "2026-12-09T11:30",
      "m": "Mod. ARGOMENTI INTRODUTTIVI DELL'ANALISI",
      "d": "Prof. CANDITO PASQUALE"
     },
@@ -1159,12 +1123,6 @@
      "f": "2026-12-09T17:00",
      "m": "Attività di Tutorato",
      "d": "Prof. LA ROSA GIANMARCO"
-    },
-    {
-     "i": "2026-12-10T08:30",
-     "f": "2026-12-10T11:30",
-     "m": "Mod. ARGOMENTI INTRODUTTIVI DELL'ANALISI",
-     "d": "Prof. CANDITO PASQUALE"
     },
     {
      "i": "2026-12-10T11:30",
@@ -1237,12 +1195,6 @@
      "f": "2026-12-16T17:00",
      "m": "Attività di Tutorato",
      "d": "Prof. LA ROSA GIANMARCO"
-    },
-    {
-     "i": "2026-12-17T08:30",
-     "f": "2026-12-17T11:30",
-     "m": "Mod. ARGOMENTI INTRODUTTIVI DELL'ANALISI",
-     "d": "Prof. CANDITO PASQUALE"
     },
     {
      "i": "2026-12-17T11:30",
