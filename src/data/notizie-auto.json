@@ -1,6 +1,60 @@
 {
- "aggiornato": "2026-12-11T07:20:18.062Z",
+ "aggiornato": "2026-12-11T10:27:30.269Z",
  "notizie": [
+  {
+   "id": "dmi-news-avviso-corso-avanzato-per-il-2027-dell-apple-foundation-program-unipa",
+   "titolo": "Avviso corso avanzato per il 2027 dell'Apple Foundation Program UNIPA",
+   "data": "2026-12-11",
+   "fonte": "Dipartimento · News",
+   "gruppo": "dipartimento",
+   "categoria": "Avvisi",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Avviso-corso-avanzato-per-il-2027-dellApple-Foundation-Program-UNIPA/",
+   "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-30-cfu-ex-art-13-del-dpcm-04-agosto-2023-percorsi-abilitanti-doc",
+   "titolo": "Bando 30 cfu (ex art. 13 del DPCM 04 agosto 2023) Percorsi Abilitanti docenti scuola secondaria - A.A. 2026/2027",
+   "data": "2026-12-11",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006466512-UNPACLE-66878f52-0c02-4288-985e-ba6a9ebfa510-000.pdf",
+   "importante": true,
+   "scade": "2027-01-10",
+   "ufficio": "Università degli Studi di Palermo Area Didattica e Servizi agli studenti Formazione futuri insegnanti e miglioramento della didattica U.O. Gestione attività amministrativa dei Corsi di Specializzazione delle attività di sostegno",
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-60-30-36-cfu-per-l-ammissione-ai-percorsi-universitari-di-formaz",
+   "titolo": "Bando 60/30/36 CFU per l’ammissione ai Percorsi universitari di formazione iniziale dei docenti delle scuole secondarie di primo e secondo grado – A.A. 2026/2027",
+   "data": "2026-12-11",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006466492-UNPACLE-ab7cf49a-70fd-46e1-87b4-3a75bb38fa3c-000.pdf",
+   "importante": true,
+   "scade": "2027-01-10",
+   "ufficio": "Università degli Studi di Palermo Area Didattica e Servizi agli studenti Formazione futuri insegnanti e miglioramento della didattica U.O. Gestione attività amministrativa dei Corsi di Specializzazione delle attività di sostegno",
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-di-ammissione-al-master-di-i-livello-banqueting-restaurant-innov",
+   "titolo": "Bando di ammissione al Master di I livello “Banqueting & Restaurant Innovation for Sustainable Excellence (BRISE)” per l’A.A. 2026/2027 (scade il 15/02/2027) – Coordinatore Prof. Filippo Sgroi",
+   "data": "2026-12-11",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006466567-UNPACLE-73e77d2e-7df5-4ce3-ad1f-0a565defea49-000.pdf",
+   "importante": true,
+   "scade": "2027-02-15",
+   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
+   "corsi": []
+  },
   {
    "id": "albo-avviso-di-selezione-finalizzata-all-ammissione-di-n-28-studenti-univer",
    "titolo": "Avviso di selezione finalizzata all’ammissione di n. 28 studenti universitari al corso avanzato 2027 dell'Apple Foundation Program UNIPA",
@@ -178,20 +232,6 @@
    "corsi": []
   },
   {
-   "id": "albo-avviso-per-n-2-incarichi-di-docenza-su-fondi-pj-gest-sis-erasmus-resp-",
-   "titolo": "Avviso per n. 2 incarichi di docenza su fondi PJ_GEST_SIS_ERASMUS - Resp. Prof. Vincenzo Pinello",
-   "data": "2026-12-01",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006450706-UNPACLE-c4b4d8bf-f226-4081-9b25-f0ec17ae1dbc-000.pdf",
-   "importante": false,
-   "scade": "2026-12-16",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Umanistiche",
-   "corsi": []
-  },
-  {
    "id": "albo-bando-apple-conferimento-n-1-incarico-prestazione-opera-intellettuale",
    "titolo": "Bando Apple conferimento n.1 incarico prestazione opera intellettuale",
    "data": "2026-12-01",
@@ -260,20 +300,6 @@
    "corsi": []
   },
   {
-   "id": "albo-bando-di-ammissione-al-master-di-i-livello-lo-youth-work-per-l-inclusi",
-   "titolo": "Bando di ammissione al Master di I livello “Lo Youth Work per l’Inclusione Sociale nelle Periferie Urbane” per l’A.A. 2026/2027 (scade il 04/01/2027) – Coordinatore Prof.ssa Gianna Maria Cappello",
-   "data": "2026-11-24",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006439718-UNPACLE-2deb4061-e58f-4753-9e4b-d2add3d86631-000.pdf",
-   "importante": true,
-   "scade": "2027-01-04",
-   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
-   "corsi": []
-  },
-  {
    "id": "dmi-news-recruiting-day-online-best-engage",
    "titolo": "Recruiting Day online Best Engage",
    "data": "2026-11-24",
@@ -283,20 +309,6 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Recruiting-Day-online-Best-Engage/",
    "importante": false,
-   "corsi": []
-  },
-  {
-   "id": "albo-scorrimento-graduatoria-bando-erasmus-italiano-2026-2027-ii-semestre",
-   "titolo": "Scorrimento graduatoria bando Erasmus Italiano 2026-2027 - II Semestre",
-   "data": "2026-11-24",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006439519-UNPACLE-b1968d9c-2075-4728-9651-8dd6f2beb1e6-000.pdf",
-   "importante": true,
-   "scade": "2026-12-12",
-   "ufficio": "Università degli Studi di Palermo AREA DIDATTICA E SERVIZI AGLI STUDENTI SETTORE MIGLIORAMENTO ALLA DIDATTICA TLC E RAPPORTI CON ASSOCIAZIONI STUDENTESCHE ED ERSU",
    "corsi": []
   },
   {
@@ -316,18 +328,6 @@
    ]
   },
   {
-   "id": "dmi-bacheca-aggiornamento-bando-per-l-elezione-del-coordinatore-del-consiglio-inte",
-   "titolo": "Aggiornamento: Bando per l’elezione del Coordinatore del Consiglio Interclasse dei Corsi di Studio in Informatica 2026/2029",
-   "data": "2026-11-18",
-   "fonte": "Dipartimento · Bacheca",
-   "gruppo": "dipartimento",
-   "categoria": "Bandi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Aggiornamento-Bando-per-lelezione-del-Coordinatore-del-Consiglio-Interclasse-dei-Corsi-di-Studio-in-Informatica-2026-2029/",
-   "importante": true,
-   "corsi": []
-  },
-  {
    "id": "dmi-news-recruiting-day-online-reply",
    "titolo": "Recruiting Day online Reply",
    "data": "2026-11-03",
@@ -337,18 +337,6 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Recruiting-Day-online-Reply-00003/",
    "importante": false,
-   "corsi": []
-  },
-  {
-   "id": "dmi-bacheca-aggiornamenti-bando-di-selezione-per-l-attribuzione-degli-incarichi-di",
-   "titolo": "Aggiornamenti: Bando di selezione per l’attribuzione degli incarichi di attività didattica integrativa - insegnamenti nei corsi di studio afferenti al DMI A.A. 26/27",
-   "data": "2026-10-30",
-   "fonte": "Dipartimento · Bacheca",
-   "gruppo": "dipartimento",
-   "categoria": "Bandi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Aggiornamenti-Bando-di-selezione-per-lattribuzione-degli-incarichi-di-attivit-didattica-integrativa---insegnamenti-nei-corsi-di-studio-afferenti-al-DMI-A.A.-26-27/",
-   "importante": true,
    "corsi": []
   },
   {
@@ -459,18 +447,6 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Webinar-Presentazione-HorizonBCG-Edizione-2027---aperte-le-candidature/",
    "importante": false,
-   "corsi": []
-  },
-  {
-   "id": "dmi-bacheca-secondo-bando-di-selezione-incarichi-di-attivita-didattica-integrativa",
-   "titolo": "Secondo bando di selezione incarichi di attività didattica integrativa A.A. 2026/2027",
-   "data": "2026-10-12",
-   "fonte": "Dipartimento · Bacheca",
-   "gruppo": "dipartimento",
-   "categoria": "Bandi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Secondo-bando-di-selezione-incarichi-di-attivit-didattica-integrativa-A.A.-2026-2027/",
-   "importante": true,
    "corsi": []
   },
   {
@@ -597,14 +573,14 @@
    "corsi": []
   },
   {
-   "id": "dmi-bacheca-bando-per-la-selezione-di-tutor-alla-pari-per-studenti-con-disabilita-",
+   "id": "cds-2460-bacheca-bando-per-la-selezione-di-tutor-alla-pari-per-studenti-con-disabilita-",
    "titolo": "Bando per la selezione di TUTOR ALLA PARI PER STUDENTI CON DISABILITA' E NEURODIVERSITA' - A.A. 2026/27",
    "data": "2026-09-10",
-   "fonte": "Dipartimento · Bacheca",
-   "gruppo": "dipartimento",
+   "fonte": "Informatica",
+   "gruppo": "corsi",
    "categoria": "Bandi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00005/",
+   "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00002/",
    "importante": true,
    "corsi": [
     "informatica",
@@ -670,18 +646,6 @@
    "corsi": [
     "matematica-magistrale"
    ]
-  },
-  {
-   "id": "dmi-news-graduatoria-finale-di-selezione-per-l-ammissione-n-28-studenti-prima-c",
-   "titolo": "Graduatoria finale di selezione per l'ammissione n.28 studenti prima coorte 2027 Apple Foundation Program",
-   "data": "2026-09-01",
-   "fonte": "Dipartimento · News",
-   "gruppo": "dipartimento",
-   "categoria": "Bandi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Graduatoria-finale-di-selezione-per-lammissione-n.28-studenti-prima-coorte-2027-Apple-Foundation-Program/",
-   "importante": true,
-   "corsi": []
   }
  ]
 }
