@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T10:27:30.269Z",
+ "aggiornato": "2026-12-11T13:03:34.396Z",
  "notizie": [
   {
    "id": "dmi-news-avviso-corso-avanzato-per-il-2027-dell-apple-foundation-program-unipa",
@@ -11,6 +11,20 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Avviso-corso-avanzato-per-il-2027-dellApple-Foundation-Program-UNIPA/",
    "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "albo-avviso-pubblico-per-l-individuazione-di-enti-del-terzo-settore-interes",
+   "titolo": "AVVISO PUBBLICO PER L'INDIVIDUAZIONE DI ENTI DEL TERZO SETTORE INTERESSATI ALLA COPROGRAMMAZIONE AI SENSI DELL’ART. 55, COMMA 2, DEL D.LGS. N. 117/2017 FINALIZZATA ALL’INIZIATIVA “ORTI URBANI”",
+   "data": "2026-12-11",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006467320-UNPACLE-bd0e4235-fdc1-481e-ba39-bf19eafca56b-000.pdf",
+   "importante": false,
+   "scade": "2027-01-11",
+   "ufficio": "Università degli Studi di Palermo - AREA DIDATTICA E SERVIZI AGLI STUDENTI - SETTORE FORMAZIONE FUTURI INSEGNANTI E MIGLIORAMENTO DELLA DIDATTICA - U.O. Corsi di specializzazione per le attività di sostegno",
    "corsi": []
   },
   {
@@ -53,6 +67,18 @@
    "importante": true,
    "scade": "2027-02-15",
    "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
+   "corsi": []
+  },
+  {
+   "id": "dmi-bacheca-rido-week-edizione-dicembre-2026",
+   "titolo": "RIDO Week – Edizione dicembre 2026",
+   "data": "2026-12-11",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
+   "categoria": "Bacheca",
+   "riassunto": "",
+   "link": "http://www.unipa.it/RIDO-Week--Edizione-dicembre-2026/",
+   "importante": false,
    "corsi": []
   },
   {
@@ -246,20 +272,6 @@
    "corsi": []
   },
   {
-   "id": "albo-bando-di-ammissione-al-master-di-i-livello-impianto-e-gestione-degli-a",
-   "titolo": "Bando di ammissione al Master di I livello “Impianto e Gestione degli Accessi Vascolari Centrali e Periferici” per l’A.A. 2026/2027 (scade il 29/01/2027) – Coordinatore Prof. Santi Maurizio Raineri",
-   "data": "2026-12-01",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006450707-UNPACLE-f383b88e-8bdb-4d2d-8375-3961df24433c-000.pdf",
-   "importante": true,
-   "scade": "2027-01-29",
-   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
-   "corsi": []
-  },
-  {
    "id": "albo-bando-di-ammissione-al-master-di-i-livello-infermieristica-in-area-cri",
    "titolo": "Bando di ammissione al Master di I livello “Infermieristica in Area Critica e dell’Emergenza Territoriale” per l’A.A. 2026/2027 (scade il 29/01/2027) – Coordinatore Dott. Pasquale Iozzo",
    "data": "2026-12-01",
@@ -328,6 +340,18 @@
    ]
   },
   {
+   "id": "dmi-bacheca-aggiornamento-bando-per-l-elezione-del-coordinatore-del-consiglio-inte",
+   "titolo": "Aggiornamento: Bando per l’elezione del Coordinatore del Consiglio Interclasse dei Corsi di Studio in Informatica 2026/2029",
+   "data": "2026-11-18",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Aggiornamento-Bando-per-lelezione-del-Coordinatore-del-Consiglio-Interclasse-dei-Corsi-di-Studio-in-Informatica-2026-2029/",
+   "importante": true,
+   "corsi": []
+  },
+  {
    "id": "dmi-news-recruiting-day-online-reply",
    "titolo": "Recruiting Day online Reply",
    "data": "2026-11-03",
@@ -337,6 +361,18 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Recruiting-Day-online-Reply-00003/",
    "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "dmi-bacheca-aggiornamenti-bando-di-selezione-per-l-attribuzione-degli-incarichi-di",
+   "titolo": "Aggiornamenti: Bando di selezione per l’attribuzione degli incarichi di attività didattica integrativa - insegnamenti nei corsi di studio afferenti al DMI A.A. 26/27",
+   "data": "2026-10-30",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Aggiornamenti-Bando-di-selezione-per-lattribuzione-degli-incarichi-di-attivit-didattica-integrativa---insegnamenti-nei-corsi-di-studio-afferenti-al-DMI-A.A.-26-27/",
+   "importante": true,
    "corsi": []
   },
   {
@@ -447,6 +483,18 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Webinar-Presentazione-HorizonBCG-Edizione-2027---aperte-le-candidature/",
    "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "dmi-bacheca-secondo-bando-di-selezione-incarichi-di-attivita-didattica-integrativa",
+   "titolo": "Secondo bando di selezione incarichi di attività didattica integrativa A.A. 2026/2027",
+   "data": "2026-10-12",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Secondo-bando-di-selezione-incarichi-di-attivit-didattica-integrativa-A.A.-2026-2027/",
+   "importante": true,
    "corsi": []
   },
   {
@@ -573,14 +621,14 @@
    "corsi": []
   },
   {
-   "id": "cds-2460-bacheca-bando-per-la-selezione-di-tutor-alla-pari-per-studenti-con-disabilita-",
+   "id": "dmi-bacheca-bando-per-la-selezione-di-tutor-alla-pari-per-studenti-con-disabilita-",
    "titolo": "Bando per la selezione di TUTOR ALLA PARI PER STUDENTI CON DISABILITA' E NEURODIVERSITA' - A.A. 2026/27",
    "data": "2026-09-10",
-   "fonte": "Informatica",
-   "gruppo": "corsi",
+   "fonte": "Dipartimento · Bacheca",
+   "gruppo": "dipartimento",
    "categoria": "Bandi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00002/",
+   "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00005/",
    "importante": true,
    "corsi": [
     "informatica",
