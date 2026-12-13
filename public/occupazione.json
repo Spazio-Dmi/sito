@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T19:57:50.848Z",
+ "aggiornato": "2026-12-13T10:58:42.348Z",
  "fonte": "offweb",
  "dal": "2026-12-07",
  "al": "2027-01-17",
@@ -819,12 +819,6 @@
      "f": "2027-01-15T11:00",
      "m": "ALGEBRA LINEARE",
      "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
-     "i": "2027-01-15T11:00",
-     "f": "2027-01-15T14:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
     }
    ]
   },
@@ -2168,12 +2162,6 @@
      "d": "Prof. MERCURI PIETRO"
     },
     {
-     "i": "2027-01-12T08:30",
-     "f": "2027-01-12T11:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
-    },
-    {
      "i": "2027-01-13T11:00",
      "f": "2027-01-13T14:00",
      "m": "GEOMETRIA",
@@ -2225,12 +2213,6 @@
      "f": "2026-12-09T13:30",
      "m": "INGEGNERIA E SICUREZZA DEL SOFTWARE",
      "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
-    {
-     "i": "2026-12-09T14:30",
-     "f": "2026-12-09T17:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
     },
     {
      "i": "2026-12-10T08:30",
@@ -2411,12 +2393,6 @@
      "f": "2027-01-13T13:30",
      "m": "INGEGNERIA E SICUREZZA DEL SOFTWARE",
      "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
-    {
-     "i": "2027-01-13T14:30",
-     "f": "2027-01-13T17:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
     },
     {
      "i": "2027-01-14T08:30",
@@ -2662,12 +2638,6 @@
      "f": "2027-01-13T17:30",
      "m": "Lezioni aggiuntive Basi di dati",
      "d": "Prof.ssa MANTACI SABRINA"
-    },
-    {
-     "i": "2027-01-14T08:30",
-     "f": "2027-01-14T11:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
     },
     {
      "i": "2027-01-15T08:30",
