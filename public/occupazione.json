@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T07:23:55.408Z",
+ "aggiornato": "2026-12-15T10:26:21.820Z",
  "fonte": "offweb",
  "dal": "2026-12-14",
  "al": "2027-01-24",
@@ -1171,12 +1171,6 @@
    "posti": 60,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=565",
    "eventi": [
-    {
-     "i": "2026-12-14T10:30",
-     "f": "2026-12-14T12:30",
-     "m": "ALGEBRA NON COMMUTATIVA",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
     {
      "i": "2026-12-14T15:00",
      "f": "2026-12-14T18:00",
