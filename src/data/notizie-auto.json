@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T13:10:13.180Z",
+ "aggiornato": "2026-12-15T16:20:54.311Z",
  "notizie": [
   {
    "id": "ersu-avviso-della-immobiliare-centro-storico-srl-di-caltanissetta-per-l-ass",
@@ -10,6 +10,18 @@
    "categoria": "Posti letto",
    "riassunto": "Immobiliare Centro Storico srl di Caltanissetta, beneficiaria della domanda DM 481/241238, mette a disposizione degli studenti universitari dei posti letto a prezzo calmierato grazie all’iniziativa del Ministero dell’Università e della…",
    "link": "https://www.ersupalermo.it/2026/12/15/avviso-della-immobiliare-centro-storico-srl-di-caltanissetta-per-lassegnazione-di-posti-letto-presso-lo-studentato-corso-umberto-i-agli-studenti-universitari-in-possesso-de/",
+   "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "ersu-diritto-allo-studio-ersu-palermo-paga-prima-rata-a-8-200-studenti-1-70",
+   "titolo": "DIRITTO ALLO STUDIO: ERSU PALERMO PAGA PRIMA RATA A 8.200 STUDENTI (+ 1. 700 BORSE RISPETTO A DICEMBRE 2025). QUASI 20MILA GLI IDONEI PER L’A.A. 2026/2027",
+   "data": "2026-12-15",
+   "fonte": "ERSU Palermo",
+   "gruppo": "ersu",
+   "categoria": "Borse di studio",
+   "riassunto": "COMUNICATO STAMPA DIRITTO ALLO STUDIO: ERSU PALERMO PAGA PRIMA RATA A 8.",
+   "link": "https://www.ersupalermo.it/2026/12/15/diritto-allo-studio-ersu-palermo-paga-prima-rata-a-8-200-studenti-1-700-borse-rispetto-a-dicembre-2025-quasi-20mila-gli-idonei-per-la-a-2026-2027/",
    "importante": true,
    "corsi": []
   },
@@ -25,6 +37,20 @@
    "importante": false,
    "scade": "2026-12-23",
    "ufficio": "Università degli Studi di Palermo - AREA DIDATTICA E SERVIZI AGLI STUDENTI - SETTORE MIGLIORAMENTO ALLA DIDATTICA TLC E RAPPORTI CON LE ASSOCIAZIONI STUDENTESCHE ED ERSU",
+   "corsi": []
+  },
+  {
+   "id": "albo-selezione-di-n-180-tutor-per-lo-svolgimento-di-135-ore-di-tutorato-e-d",
+   "titolo": "Selezione di N. 180 Tutor per lo svolgimento di 135 ore di tutorato e di attività didattico-integrative, propedeutiche e di recupero - A.A. 2026/2027",
+   "data": "2026-12-15",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006473023-UNPACLE-cc73826d-9207-4c60-bb74-2a7cc36aaf32-000.pdf",
+   "importante": true,
+   "scade": "2027-01-06",
+   "ufficio": "Università degli Studi di Palermo AREA DIDATTICA E SERVIZI AGLI STUDENTI SETTORE ORIENTAMENTO, CONVENZIONI DELLA DIDATTICA E TIROCINI",
    "corsi": []
   },
   {
@@ -282,20 +308,6 @@
    "corsi": []
   },
   {
-   "id": "albo-bando-di-ammissione-al-master-di-i-livello-impianto-e-gestione-degli-a",
-   "titolo": "Bando di ammissione al Master di I livello “Impianto e Gestione degli Accessi Vascolari Centrali e Periferici” per l’A.A. 2026/2027 (scade il 29/01/2027) – Coordinatore Prof. Santi Maurizio Raineri",
-   "data": "2026-12-01",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006450707-UNPACLE-f383b88e-8bdb-4d2d-8375-3961df24433c-000.pdf",
-   "importante": true,
-   "scade": "2027-01-29",
-   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
-   "corsi": []
-  },
-  {
    "id": "albo-bando-di-ammissione-al-master-di-i-livello-infermieristica-in-area-cri",
    "titolo": "Bando di ammissione al Master di I livello “Infermieristica in Area Critica e dell’Emergenza Territoriale” per l’A.A. 2026/2027 (scade il 29/01/2027) – Coordinatore Dott. Pasquale Iozzo",
    "data": "2026-12-01",
@@ -321,18 +333,6 @@
    "importante": true,
    "scade": "2026-12-16",
    "ufficio": "Università degli Studi di Palermo - U.O. Polo Universitario Penitenziario e interventi studenti meritevoli e in condizioni disagiate",
-   "corsi": []
-  },
-  {
-   "id": "ersu-aspettando-le-prove-di-evacuazione-programmati-incontri-informativi-co",
-   "titolo": "Aspettando le prove di evacuazione: programmati incontri informativi con gli studenti e le studentesse che alloggiano nelle Residenze Universitarie",
-   "data": "2026-11-24",
-   "fonte": "ERSU Palermo",
-   "gruppo": "ersu",
-   "categoria": "Posti letto",
-   "riassunto": "“Cos’è una prova di evacuazione? Cosa fare in caso di incendio o di terremoto?” L’Ente ha programmato degli incontri informativi, in modalità mista (in presenza e in videoconferenza su “meet”) con gli studenti e le studentesse che…",
-   "link": "https://www.ersupalermo.it/2026/11/24/aspettando-le-prove-di-evacuazione-programmati-incontri-informativi-con-gli-studenti-e-le-studentesse-che-alloggiano-nelle-residenze-universitarie/",
-   "importante": false,
    "corsi": []
   },
   {
