@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T13:27:14.366Z",
+ "aggiornato": "2026-12-15T07:24:45.189Z",
  "notizie": [
   {
    "id": "ersu-avviso-della-archimede-srl-di-caltanissetta-per-l-assegnazione-di-post",
@@ -11,6 +11,20 @@
    "riassunto": "Archimede srl Società di Ingegneria, beneficiaria della domanda DM 481/241238, gestisce n.",
    "link": "https://www.ersupalermo.it/2026/12/14/avviso-della-archimede-srl-di-caltanissetta-per-lassegnazione-di-posti-letto-presso-la-residenza-universitaria-palazzo-archimede-agli-studenti-universitari-in-possesso-dei/",
    "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "albo-decreto-repertorio-numero-13655-2026-del-14-12-2026-regolamento-attivi",
+   "titolo": "Decreto repertorio numero 13655/2026 del 14/12/2026 - Regolamento Attività di collaborazione a tempo parziale",
+   "data": "2026-12-14",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006471212-UNPACLE-8691549f-2bf5-441a-ac96-7ed2459dba46-000.pdf",
+   "importante": false,
+   "scade": "2027-01-15",
+   "ufficio": "Università degli Studi di Palermo - Settore Carriere studenti e organizzazione",
    "corsi": []
   },
   {
@@ -307,20 +321,6 @@
    "riassunto": "“Cos’è una prova di evacuazione? Cosa fare in caso di incendio o di terremoto?” L’Ente ha programmato degli incontri informativi, in modalità mista (in presenza e in videoconferenza su “meet”) con gli studenti e le studentesse che…",
    "link": "https://www.ersupalermo.it/2026/11/24/aspettando-le-prove-di-evacuazione-programmati-incontri-informativi-con-gli-studenti-e-le-studentesse-che-alloggiano-nelle-residenze-universitarie/",
    "importante": false,
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-di-ammissione-al-master-di-i-livello-lo-youth-work-per-l-inclusi",
-   "titolo": "Bando di ammissione al Master di I livello “Lo Youth Work per l’Inclusione Sociale nelle Periferie Urbane” per l’A.A. 2026/2027 (scade il 04/01/2027) – Coordinatore Prof.ssa Gianna Maria Cappello",
-   "data": "2026-11-24",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006439718-UNPACLE-2deb4061-e58f-4753-9e4b-d2add3d86631-000.pdf",
-   "importante": true,
-   "scade": "2027-01-04",
-   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
    "corsi": []
   },
   {
