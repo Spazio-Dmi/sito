@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T10:27:11.865Z",
+ "aggiornato": "2026-12-15T13:10:13.180Z",
  "notizie": [
   {
    "id": "ersu-avviso-della-immobiliare-centro-storico-srl-di-caltanissetta-per-l-ass",
@@ -11,6 +11,20 @@
    "riassunto": "Immobiliare Centro Storico srl di Caltanissetta, beneficiaria della domanda DM 481/241238, mette a disposizione degli studenti universitari dei posti letto a prezzo calmierato grazie all’iniziativa del Ministero dell’Università e della…",
    "link": "https://www.ersupalermo.it/2026/12/15/avviso-della-immobiliare-centro-storico-srl-di-caltanissetta-per-lassegnazione-di-posti-letto-presso-lo-studentato-corso-umberto-i-agli-studenti-universitari-in-possesso-de/",
    "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "albo-secondo-scorrimento-erasmus-italiano-ii-semestre",
+   "titolo": "Secondo scorrimento Erasmus Italiano - II semestre",
+   "data": "2026-12-15",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006472698-UNPACLE-0931a3f9-df97-4f64-b8cc-216eeb18f03d-000.pdf",
+   "importante": false,
+   "scade": "2026-12-23",
+   "ufficio": "Università degli Studi di Palermo - AREA DIDATTICA E SERVIZI AGLI STUDENTI - SETTORE MIGLIORAMENTO ALLA DIDATTICA TLC E RAPPORTI CON LE ASSOCIAZIONI STUDENTESCHE ED ERSU",
    "corsi": []
   },
   {
@@ -251,20 +265,6 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Bando-Apple-per-il-conferimento-di-1-incarico-di-prestazione-dopera-intellettuale/",
    "importante": true,
-   "corsi": []
-  },
-  {
-   "id": "albo-avviso-per-n-2-incarichi-di-docenza-su-fondi-pj-gest-sis-erasmus-resp-",
-   "titolo": "Avviso per n. 2 incarichi di docenza su fondi PJ_GEST_SIS_ERASMUS - Resp. Prof. Vincenzo Pinello",
-   "data": "2026-12-01",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006450706-UNPACLE-c4b4d8bf-f226-4081-9b25-f0ec17ae1dbc-000.pdf",
-   "importante": false,
-   "scade": "2026-12-16",
-   "ufficio": "Università degli Studi di Palermo - Dipartimento di Scienze Umanistiche",
    "corsi": []
   },
   {
