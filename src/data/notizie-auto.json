@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T09:39:05.235Z",
+ "aggiornato": "2026-12-16T12:30:14.836Z",
  "notizie": [
   {
    "id": "ersu-avviso-della-kalat-gest-immobiliare-srls-di-caltanissettaper-l-assegna",
@@ -23,6 +23,20 @@
    "riassunto": "San Francesco Living Srls di Caltanissetta, beneficiaria della domanda DM 481/241238,mette a disposizione degli studenti universitari n.",
    "link": "https://www.ersupalermo.it/2026/12/16/avviso-della-san-francesco-living-srls-di-caltanissetta-perlassegnazione-di-posti-letto-agli-studenti-universitari-inpossesso-dei-requisiti-di-merito-ed-economici-per-il-dsu/",
    "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "albo-graduatoria-di-merito-master-di-ii-livello-psicologia-e-pedagogia-scol",
+   "titolo": "Graduatoria di merito Master di II livello “Psicologia e Pedagogia Scolastica e dell’Inclusione” A.A. 2026-2027 (scade il 28/12/2026)",
+   "data": "2026-12-16",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006473022-UNPACLE-f270342d-7c70-42cc-bd38-0e73be8b6714-000.pdf",
+   "importante": true,
+   "scade": "2026-12-28",
+   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
    "corsi": []
   },
   {
@@ -62,6 +76,34 @@
    "corsi": []
   },
   {
+   "id": "albo-secondo-scorrimento-erasmus-italiano-ii-semestre",
+   "titolo": "Secondo scorrimento Erasmus Italiano - II semestre",
+   "data": "2026-12-15",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006472698-UNPACLE-0931a3f9-df97-4f64-b8cc-216eeb18f03d-000.pdf",
+   "importante": false,
+   "scade": "2026-12-23",
+   "ufficio": "Università degli Studi di Palermo - AREA DIDATTICA E SERVIZI AGLI STUDENTI - SETTORE MIGLIORAMENTO ALLA DIDATTICA TLC E RAPPORTI CON LE ASSOCIAZIONI STUDENTESCHE ED ERSU",
+   "corsi": []
+  },
+  {
+   "id": "albo-selezione-di-n-180-tutor-per-lo-svolgimento-di-135-ore-di-tutorato-e-d",
+   "titolo": "Selezione di N. 180 Tutor per lo svolgimento di 135 ore di tutorato e di attività didattico-integrative, propedeutiche e di recupero - A.A. 2026/2027",
+   "data": "2026-12-15",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006473023-UNPACLE-cc73826d-9207-4c60-bb74-2a7cc36aaf32-000.pdf",
+   "importante": true,
+   "scade": "2027-01-06",
+   "ufficio": "Università degli Studi di Palermo AREA DIDATTICA E SERVIZI AGLI STUDENTI SETTORE ORIENTAMENTO, CONVENZIONI DELLA DIDATTICA E TIROCINI",
+   "corsi": []
+  },
+  {
    "id": "ersu-avviso-della-archimede-srl-di-caltanissetta-per-l-assegnazione-di-post",
    "titolo": "Avviso della Archimede srl di Caltanissetta per l’assegnazione di posti letto presso la Residenza Universitaria “Palazzo Archimede”, agli studenti universitari in possesso dei requisiti di merito ed economici per il DSU ai sensi dell’articolo 5, comma 3, del Decreto del Ministro dell’Università e della Ricerca n. 481 del 26 febbraio 2024 (CUP J94D25002020006), per l’a.a. 2026/2027.",
    "data": "2026-12-14",
@@ -71,6 +113,20 @@
    "riassunto": "Archimede srl Società di Ingegneria, beneficiaria della domanda DM 481/241238, gestisce n.",
    "link": "https://www.ersupalermo.it/2026/12/14/avviso-della-archimede-srl-di-caltanissetta-per-lassegnazione-di-posti-letto-presso-la-residenza-universitaria-palazzo-archimede-agli-studenti-universitari-in-possesso-dei/",
    "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "albo-decreto-repertorio-numero-13655-2026-del-14-12-2026-regolamento-attivi",
+   "titolo": "Decreto repertorio numero 13655/2026 del 14/12/2026 - Regolamento Attività di collaborazione a tempo parziale",
+   "data": "2026-12-14",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006471212-UNPACLE-8691549f-2bf5-441a-ac96-7ed2459dba46-000.pdf",
+   "importante": false,
+   "scade": "2027-01-15",
+   "ufficio": "Università degli Studi di Palermo - Settore Carriere studenti e organizzazione",
    "corsi": []
   },
   {
@@ -86,6 +142,76 @@
    "corsi": []
   },
   {
+   "id": "albo-avviso-pubblico-per-l-individuazione-di-enti-del-terzo-settore-interes",
+   "titolo": "AVVISO PUBBLICO PER L'INDIVIDUAZIONE DI ENTI DEL TERZO SETTORE INTERESSATI ALLA COPROGRAMMAZIONE AI SENSI DELL’ART. 55, COMMA 2, DEL D.LGS. N. 117/2017 FINALIZZATA ALL’INIZIATIVA “ORTI URBANI”",
+   "data": "2026-12-11",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006467320-UNPACLE-bd0e4235-fdc1-481e-ba39-bf19eafca56b-000.pdf",
+   "importante": false,
+   "scade": "2027-01-11",
+   "ufficio": "Università degli Studi di Palermo - AREA DIDATTICA E SERVIZI AGLI STUDENTI - SETTORE FORMAZIONE FUTURI INSEGNANTI E MIGLIORAMENTO DELLA DIDATTICA - U.O. Corsi di specializzazione per le attività di sostegno",
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-30-cfu-ex-art-13-del-dpcm-04-agosto-2023-percorsi-abilitanti-doc",
+   "titolo": "Bando 30 cfu (ex art. 13 del DPCM 04 agosto 2023) Percorsi Abilitanti docenti scuola secondaria - A.A. 2026/2027",
+   "data": "2026-12-11",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006466512-UNPACLE-66878f52-0c02-4288-985e-ba6a9ebfa510-000.pdf",
+   "importante": true,
+   "scade": "2027-01-10",
+   "ufficio": "Università degli Studi di Palermo Area Didattica e Servizi agli studenti Formazione futuri insegnanti e miglioramento della didattica U.O. Gestione attività amministrativa dei Corsi di Specializzazione delle attività di sostegno",
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-60-30-36-cfu-per-l-ammissione-ai-percorsi-universitari-di-formaz",
+   "titolo": "Bando 60/30/36 CFU per l’ammissione ai Percorsi universitari di formazione iniziale dei docenti delle scuole secondarie di primo e secondo grado – A.A. 2026/2027",
+   "data": "2026-12-11",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006466492-UNPACLE-ab7cf49a-70fd-46e1-87b4-3a75bb38fa3c-000.pdf",
+   "importante": true,
+   "scade": "2027-01-10",
+   "ufficio": "Università degli Studi di Palermo Area Didattica e Servizi agli studenti Formazione futuri insegnanti e miglioramento della didattica U.O. Gestione attività amministrativa dei Corsi di Specializzazione delle attività di sostegno",
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-di-ammissione-al-master-di-i-livello-banqueting-restaurant-innov",
+   "titolo": "Bando di ammissione al Master di I livello “Banqueting & Restaurant Innovation for Sustainable Excellence (BRISE)” per l’A.A. 2026/2027 (scade il 15/02/2027) – Coordinatore Prof. Filippo Sgroi",
+   "data": "2026-12-11",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006466567-UNPACLE-73e77d2e-7df5-4ce3-ad1f-0a565defea49-000.pdf",
+   "importante": true,
+   "scade": "2027-02-15",
+   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
+   "corsi": []
+  },
+  {
+   "id": "albo-d-r-rep-n-13507-2026-avviso-di-disponibilita-docenti-strutturati-per-i",
+   "titolo": "D.R. Rep. n. 13507/2026 \"Avviso di disponibilità docenti strutturati per insegnamenti di Area Trasversale nell'ambito dei percorsi di formazione iniziale dei docenti delle scuole secondarie di primo…",
+   "data": "2026-12-11",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006467825-UNPACLE-2033181f-3e9c-424c-b341-d34f9c185080-000.pdf",
+   "importante": false,
+   "scade": "2027-01-10",
+   "ufficio": "Area Didattica e servizi agli studenti - Settore Formazione futuri insegnanti e miglioramento della didattica - U.O. Formazione per l’accesso al ruolo di docente nella scuola secondaria",
+   "corsi": []
+  },
+  {
    "id": "dmi-bacheca-rido-week-edizione-dicembre-2026",
    "titolo": "RIDO Week – Edizione dicembre 2026",
    "data": "2026-12-11",
@@ -95,6 +221,20 @@
    "riassunto": "",
    "link": "http://www.unipa.it/RIDO-Week--Edizione-dicembre-2026/",
    "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "albo-avviso-di-selezione-finalizzata-all-ammissione-di-n-28-studenti-univer",
+   "titolo": "Avviso di selezione finalizzata all’ammissione di n. 28 studenti universitari al corso avanzato 2027 dell'Apple Foundation Program UNIPA",
+   "data": "2026-12-10",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006464320-UNPACLE-b0d250ee-264c-4759-8dca-be9ca40a0ecf-000.pdf",
+   "importante": true,
+   "scade": "2027-02-18",
+   "ufficio": "Università degli Studi di Palermo - Dipartimento di Matematica e Informatica",
    "corsi": []
   },
   {
@@ -119,6 +259,20 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Avviso-corso-base-per-le-coorti-del-2027-dellApple-Foundation-Program-UNIPA/",
    "importante": false,
+   "corsi": []
+  },
+  {
+   "id": "albo-avviso-di-selezione-finalizzata-all-ammissione-di-complessivi-n-84-stu",
+   "titolo": "Avviso di selezione finalizzata all’ ammissione di complessivi n. 84 studenti universitari Alle coorti 2027 del corso base dell'Apple Foundation Program UNIPA",
+   "data": "2026-12-09",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006461631-UNPACLE-720771e6-3924-4fd1-8fb8-0aad5b6264d7-000.pdf",
+   "importante": true,
+   "scade": "2027-07-02",
+   "ufficio": "Università degli Studi di Palermo - Dipartimento di Matematica e Informatica",
    "corsi": []
   },
   {
@@ -150,6 +304,20 @@
    "corsi": []
   },
   {
+   "id": "albo-albo-delle-associazioni-studentesche",
+   "titolo": "ALBO DELLE ASSOCIAZIONI STUDENTESCHE",
+   "data": "2026-12-02",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006452239-UNPACLE-9f63d0e2-2b7b-445a-8380-33fe791ba5fa-000.pdf",
+   "importante": false,
+   "scade": "2027-02-28",
+   "ufficio": "Università degli Studi di Palermo - AREA DIDATTICA E SERVIZI AGLI STUDENTI - U.O. Iniziative culturali e sociali, campus life e rapporti con ERSU",
+   "corsi": []
+  },
+  {
    "id": "dmi-news-bando-apple-per-il-conferimento-di-1-incarico-di-prestazione-d-opera-i",
    "titolo": "Bando Apple per il conferimento di 1 incarico di prestazione d'opera intellettuale",
    "data": "2026-12-02",
@@ -159,6 +327,48 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Bando-Apple-per-il-conferimento-di-1-incarico-di-prestazione-dopera-intellettuale/",
    "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-di-ammissione-al-master-di-i-livello-impianto-e-gestione-degli-a",
+   "titolo": "Bando di ammissione al Master di I livello “Impianto e Gestione degli Accessi Vascolari Centrali e Periferici” per l’A.A. 2026/2027 (scade il 29/01/2027) – Coordinatore Prof. Santi Maurizio Raineri",
+   "data": "2026-12-01",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006450707-UNPACLE-f383b88e-8bdb-4d2d-8375-3961df24433c-000.pdf",
+   "importante": true,
+   "scade": "2027-01-29",
+   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
+   "corsi": []
+  },
+  {
+   "id": "albo-bando-di-ammissione-al-master-di-i-livello-infermieristica-in-area-cri",
+   "titolo": "Bando di ammissione al Master di I livello “Infermieristica in Area Critica e dell’Emergenza Territoriale” per l’A.A. 2026/2027 (scade il 29/01/2027) – Coordinatore Dott. Pasquale Iozzo",
+   "data": "2026-12-01",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006450769-UNPACLE-7046a06e-abf0-4129-97cf-88d491a48da8-000.pdf",
+   "importante": true,
+   "scade": "2027-01-29",
+   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
+   "corsi": []
+  },
+  {
+   "id": "albo-decreto-repertorio-numero-13065-2026-del-01-12-2026-bando-per-interven",
+   "titolo": "Decreto repertorio numero 13065/2026 del 01/12/2026 - Bando per interventi di sostegno al diritto allo studio - Assegnazione di un contributo per le spese di materiale didattico sostenute dagli…",
+   "data": "2026-12-01",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006451118-UNPACLE-d71d44b1-a538-4ba0-9dbd-4f9b60a956dd-000.pdf",
+   "importante": true,
+   "scade": "2026-12-16",
+   "ufficio": "Università degli Studi di Palermo - U.O. Polo Universitario Penitenziario e interventi studenti meritevoli e in condizioni disagiate",
    "corsi": []
   },
   {
@@ -238,14 +448,14 @@
    "corsi": []
   },
   {
-   "id": "cds-2460-bacheca-corso-e-learning-english-b1",
+   "id": "cds-2086-bacheca-corso-e-learning-english-b1",
    "titolo": "Corso E-learning English B1",
    "data": "2026-10-28",
    "fonte": "Informatica",
    "gruppo": "corsi",
    "categoria": "Bacheca",
    "riassunto": "",
-   "link": "http://www.unipa.it/Corso-E-learning-English-B1-00002/",
+   "link": "http://www.unipa.it/Corso-E-learning-English-B1-00005/",
    "importante": false,
    "corsi": [
     "informatica",
@@ -481,7 +691,6 @@
    "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00005/",
    "importante": true,
    "corsi": [
-    "informatica",
     "intelligenza-artificiale",
     "matematica",
     "matematica-magistrale",
