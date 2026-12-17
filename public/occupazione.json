@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T16:20:08.507Z",
+ "aggiornato": "2026-12-17T09:31:15.424Z",
  "fonte": "offweb",
  "dal": "2026-12-14",
  "al": "2027-01-24",
@@ -80,9 +80,21 @@
      "d": "Prof. FALCONE GIOVANNI"
     },
     {
+     "i": "2026-12-21T09:30",
+     "f": "2026-12-21T11:30",
+     "m": "Prova in itinere di Complementi di analisi matematica",
+     "d": "Prof. TULONE FRANCESCO"
+    },
+    {
      "i": "2026-12-21T11:30",
      "f": "2026-12-21T14:00",
      "m": "COMPLEMENTS OF MATHEMATICAL ANALYSIS",
+     "d": "Prof. TULONE FRANCESCO"
+    },
+    {
+     "i": "2026-12-21T14:30",
+     "f": "2026-12-21T17:30",
+     "m": "Prova in itinere di Complementi di analisi matematica",
      "d": "Prof. TULONE FRANCESCO"
     },
     {
