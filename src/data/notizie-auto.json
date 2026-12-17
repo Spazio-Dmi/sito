@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T09:31:56.378Z",
+ "aggiornato": "2026-12-17T12:23:21.587Z",
  "notizie": [
   {
    "id": "ersu-avviso-della-gama-di-amaru-giuseppe-salvatore-c-s-a-s-di-caltanissetta",
@@ -12,6 +12,21 @@
    "link": "https://www.ersupalermo.it/2026/12/17/avviso-della-gama-di-amaru-giuseppe-salvatore-c-s-a-s-di-caltanissetta-per-lassegnazione-di-posti-letto-presso-lo-studentato-pietro-leone-9-agli-studenti-universit/",
    "importante": true,
    "corsi": []
+  },
+  {
+   "id": "cds-2389-bacheca-avviso-di-selezione-di-n-180-tutor-per-attivita-didattico-integrative",
+   "titolo": "Avviso di selezione di n.180 tutor per attività didattico-integrative",
+   "data": "2026-12-17",
+   "fonte": "Matematica (magistrale)",
+   "gruppo": "corsi",
+   "categoria": "Bandi",
+   "riassunto": "",
+   "link": "http://www.unipa.it/Avviso-di-selezione-di-n.180-tutor-per-attivit-didattico-integrative-00001/",
+   "importante": true,
+   "corsi": [
+    "matematica-magistrale",
+    "computer-science-ai"
+   ]
   },
   {
    "id": "albo-bando-di-ammissione-al-master-di-ii-livello-terapia-del-dolore-per-l-a",
