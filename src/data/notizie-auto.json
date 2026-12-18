@@ -1,6 +1,32 @@
 {
- "aggiornato": "2026-12-17T12:23:21.587Z",
+ "aggiornato": "2026-12-18T12:23:10.566Z",
  "notizie": [
+  {
+   "id": "ersu-avviso-sospensione-e-orari-dei-servizi-di-ristorazione-per-le-festivit",
+   "titolo": "AVVISO – Sospensione e orari dei servizi di ristorazione per le festività natalizie 2026",
+   "data": "2026-12-18",
+   "fonte": "ERSU Palermo",
+   "gruppo": "ersu",
+   "categoria": "Mense",
+   "riassunto": "Si informa l’utenza che, in occasione delle festività natalizie, i servizi di ristorazione e caffetteria dell’ERSU Palermo osserveranno il seguente calendario di chiusura e sospensione: Mensa Santi Romano: chiusa a partire dalla cena del…",
+   "link": "https://www.ersupalermo.it/2026/12/18/avviso-sospensione-e-orari-dei-servizi-di-ristorazione-per-le-festivita-natalizie-2026/",
+   "importante": true,
+   "corsi": []
+  },
+  {
+   "id": "albo-avviso-colloquio-avviso-di-selezione-per-n-1-studente-peer-tutor-dell-",
+   "titolo": "AVVISO COLLOQUIO - AVVISO DI SELEZIONE PER N. 1 STUDENTE PEER TUTOR DELL’UNIVERSIT&Agrave; DEGLI STUDI DI PALERMO PER LO SVOLGIMENTO DI ATTIVIT&Agrave; DI ORIENTAMENTO E TUTORATO PRESSO IL…",
+   "data": "2026-12-18",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006479200-UNPACLE-65f32506-445b-4750-b577-b0f9680ef1e1-000.pdf",
+   "importante": true,
+   "scade": "2027-01-11",
+   "ufficio": "Università degli Studi di Palermo Dipartimento Culture e Società",
+   "corsi": []
+  },
   {
    "id": "ersu-avviso-della-gama-di-amaru-giuseppe-salvatore-c-s-a-s-di-caltanissetta",
    "titolo": "Avviso della GAMA di Amarù Giuseppe Salvatore & C. S.a.s. di Caltanissetta per l’assegnazione di posti letto, presso lo studentato “Pietro Leone 9”, agli studenti universitari in possesso dei requisiti di merito ed economici per il DSU ai sensi dell’articolo 5, comma 3, del Decreto del Ministro dell’Università e della Ricerca n. 481 del 26 febbraio 2024, per l’a.a. 2026/2027 (CUP D94D25002970006)",
@@ -305,18 +331,6 @@
    "corsi": []
   },
   {
-   "id": "ersu-addendum-al-bando-di-concorso-per-l-attribuzione-di-borse-di-studio-al",
-   "titolo": "ADDENDUM al Bando di concorso per l’attribuzione di borse di studio, altri contributi economici e servizi, per il diritto allo studio universitario, per l’a.a. 2026/2027 – Disposizioni integrative per gli studenti partecipanti al semestre aperto, ai sensi del D.M. 10 luglio 2026, n. 941",
-   "data": "2026-12-09",
-   "fonte": "ERSU Palermo",
-   "gruppo": "ersu",
-   "categoria": "Borse di studio",
-   "riassunto": "07 Dic 2026 | Comunicazione istituzionale Con Delibera del CdA n.",
-   "link": "https://www.ersupalermo.it/2026/12/09/addendum-al-bando-di-concorso-per-lattribuzione-di-borse-di-studio-altri-contributi-economici-e-servizi-per-il-diritto-allo-studio-universitario-per-la-a-2026-2027-disposizioni/",
-   "importante": true,
-   "corsi": []
-  },
-  {
    "id": "dmi-news-avviso-corso-base-per-le-coorti-del-2027-dell-apple-foundation-program",
    "titolo": "Avviso corso base per le coorti del 2027 dell'Apple Foundation Program UNIPA",
    "data": "2026-12-09",
@@ -359,18 +373,6 @@
    ]
   },
   {
-   "id": "ersu-proroga-dei-termini-per-la-regolarizzazione-della-richiesta-benefici-a",
-   "titolo": "Proroga dei termini per la regolarizzazione della richiesta benefici a.a. 2026/2027 per gli studenti internazionali",
-   "data": "2026-12-03",
-   "fonte": "ERSU Palermo",
-   "gruppo": "ersu",
-   "categoria": "ERSU",
-   "riassunto": "Al fine di garantire il diritto allo studio agli studenti internazionali, in particolare per quelli provenienti da aree di conflitto e contesti di crisi umanitaria, ancora in attesa di rilascio dei visti d’ingresso in Italia, con Decreto…",
-   "link": "https://www.ersupalermo.it/2026/12/03/proroga-dei-termini-per-la-regolarizzazione-della-richiesta-benefici-a-a-2026-2027-per-gli-studenti-internazionali/",
-   "importante": false,
-   "corsi": []
-  },
-  {
    "id": "albo-albo-delle-associazioni-studentesche",
    "titolo": "ALBO DELLE ASSOCIAZIONI STUDENTESCHE",
    "data": "2026-12-02",
@@ -382,20 +384,6 @@
    "importante": false,
    "scade": "2027-02-28",
    "ufficio": "Università degli Studi di Palermo - AREA DIDATTICA E SERVIZI AGLI STUDENTI - U.O. Iniziative culturali e sociali, campus life e rapporti con ERSU",
-   "corsi": []
-  },
-  {
-   "id": "albo-bando-di-ammissione-al-master-di-i-livello-infermieristica-in-area-cri",
-   "titolo": "Bando di ammissione al Master di I livello “Infermieristica in Area Critica e dell’Emergenza Territoriale” per l’A.A. 2026/2027 (scade il 29/01/2027) – Coordinatore Dott. Pasquale Iozzo",
-   "data": "2026-12-01",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006450769-UNPACLE-7046a06e-abf0-4129-97cf-88d491a48da8-000.pdf",
-   "importante": true,
-   "scade": "2027-01-29",
-   "ufficio": "Università degli Studi di Palermo - Area Didattica e servizi agli studenti - Settore post Lauream - U.O. Master e Corsi di Perfezionamento",
    "corsi": []
   },
   {
