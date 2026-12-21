@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-18T12:23:10.566Z",
+ "aggiornato": "2026-12-21T09:41:44.479Z",
  "notizie": [
+  {
+   "id": "albo-ddg-n-14038-del-21-12-2026-di-approvazione-atti-relativi-alla-procedur",
+   "titolo": "DDG n.14038 del 21.12.2026 di Approvazione atti relativi alla procedura di selezione di 45 Peer Tutor per l'A.A. 2026/27, di cui al D.D.G. Rep. N.10313/2026",
+   "data": "2026-12-21",
+   "fonte": "Albo di Ateneo",
+   "gruppo": "albo",
+   "categoria": "Albo",
+   "riassunto": "",
+   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006480786-UNPACLE-c395fab7-092e-47dd-9e08-8ab221ed2fa7-000.pdf",
+   "importante": true,
+   "scade": "2027-01-20",
+   "ufficio": "Università degli Studi di Palermo AREA DIDATTICA E SERVIZI AGLI STUDENTI SETTORE ORIENTAMENTO, CONVENZIONI DELLA DIDATTICA E TIROCINI",
+   "corsi": []
+  },
   {
    "id": "ersu-avviso-sospensione-e-orari-dei-servizi-di-ristorazione-per-le-festivit",
    "titolo": "AVVISO – Sospensione e orari dei servizi di ristorazione per le festività natalizie 2026",
@@ -371,20 +385,6 @@
     "intelligenza-artificiale",
     "computer-science-ai"
    ]
-  },
-  {
-   "id": "albo-albo-delle-associazioni-studentesche",
-   "titolo": "ALBO DELLE ASSOCIAZIONI STUDENTESCHE",
-   "data": "2026-12-02",
-   "fonte": "Albo di Ateneo",
-   "gruppo": "albo",
-   "categoria": "Albo",
-   "riassunto": "",
-   "link": "https://titulus-unipa.cineca.it/albo/viewer?view=files%2F006452239-UNPACLE-9f63d0e2-2b7b-445a-8380-33fe791ba5fa-000.pdf",
-   "importante": false,
-   "scade": "2027-02-28",
-   "ufficio": "Università degli Studi di Palermo - AREA DIDATTICA E SERVIZI AGLI STUDENTI - U.O. Iniziative culturali e sociali, campus life e rapporti con ERSU",
-   "corsi": []
   },
   {
    "id": "dmi-news-recruiting-day-online-best-engage",
