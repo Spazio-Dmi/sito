@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-17T12:22:25.831Z",
+ "aggiornato": "2026-12-21T06:45:11.013Z",
  "fonte": "offweb",
- "dal": "2026-12-14",
- "al": "2027-01-24",
+ "dal": "2026-12-21",
+ "al": "2027-01-31",
  "aule": [
   {
    "oid": 559,
@@ -13,72 +13,6 @@
    "posti": 27,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=559",
    "eventi": [
-    {
-     "i": "2026-12-14T11:30",
-     "f": "2026-12-14T14:00",
-     "m": "COMPLEMENTS OF MATHEMATICAL ANALYSIS",
-     "d": "Prof. TULONE FRANCESCO"
-    },
-    {
-     "i": "2026-12-15T10:00",
-     "f": "2026-12-15T12:30",
-     "m": "ALGEBRA NON COMMUTATIVA",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
-     "i": "2026-12-15T12:30",
-     "f": "2026-12-15T14:30",
-     "m": "COMPLEMENTS OF MATHEMATICAL ANALYSIS",
-     "d": "Prof. TULONE FRANCESCO"
-    },
-    {
-     "i": "2026-12-15T14:30",
-     "f": "2026-12-15T17:00",
-     "m": "TEORIA DELLE RAPPRESENTAZIONI",
-     "d": "Prof.ssa LA MATTINA DANIELA"
-    },
-    {
-     "i": "2026-12-16T09:30",
-     "f": "2026-12-16T11:30",
-     "m": "STORIA DELLE MATEMATICHE",
-     "d": "Prof.ssa CERRONI CINZIA"
-    },
-    {
-     "i": "2026-12-16T11:30",
-     "f": "2026-12-16T13:30",
-     "m": "Mod. METODOLOGIE PER L'INSEGNAMENTO IN DIDATTICA DELLA MATEMATICA",
-     "d": "Prof. DI PAOLA BENEDETTO"
-    },
-    {
-     "i": "2026-12-16T14:00",
-     "f": "2026-12-16T17:00",
-     "m": "Ricevimento studenti e correzione compito scritto di geometria 3",
-     "d": "Prof. UGAGLIA LUCA"
-    },
-    {
-     "i": "2026-12-16T17:30",
-     "f": "2026-12-16T18:30",
-     "m": "incontro preliminare del gruppo di geometria del dmi",
-     "d": "Prof. BINI GILBERTO"
-    },
-    {
-     "i": "2026-12-17T09:00",
-     "f": "2026-12-17T11:30",
-     "m": "Mod. METODOLOGIE PER L'INSEGNAMENTO IN DIDATTICA DELLA MATEMATICA",
-     "d": "Prof. DI PAOLA BENEDETTO"
-    },
-    {
-     "i": "2026-12-17T11:30",
-     "f": "2026-12-17T14:00",
-     "m": "GRUPPI TOPOLOGICI E GRUPPI DI LIE",
-     "d": "Prof. FALCONE GIOVANNI"
-    },
-    {
-     "i": "2026-12-18T10:00",
-     "f": "2026-12-18T12:00",
-     "m": "GRUPPI TOPOLOGICI E GRUPPI DI LIE",
-     "d": "Prof. FALCONE GIOVANNI"
-    },
     {
      "i": "2026-12-21T09:30",
      "f": "2026-12-21T11:30",
@@ -162,6 +96,12 @@
      "f": "2027-01-20T18:00",
      "m": "Esami di Complements of Mathematical Analysis",
      "d": "Prof. TULONE FRANCESCO"
+    },
+    {
+     "i": "2027-01-26T14:00",
+     "f": "2027-01-26T18:00",
+     "m": "Esami di Geometria algebrica",
+     "d": "Prof. UGAGLIA LUCA"
     }
    ]
   },
@@ -174,78 +114,6 @@
    "posti": 40,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=560",
    "eventi": [
-    {
-     "i": "2026-12-14T11:00",
-     "f": "2026-12-14T13:30",
-     "m": "ALGEBRA 3",
-     "d": "Prof.ssa LA MATTINA DANIELA"
-    },
-    {
-     "i": "2026-12-14T15:00",
-     "f": "2026-12-14T17:00",
-     "m": "GRUPPI TOPOLOGICI E GRUPPI DI LIE",
-     "d": "Prof. FALCONE GIOVANNI"
-    },
-    {
-     "i": "2026-12-15T08:30",
-     "f": "2026-12-15T11:30",
-     "m": "MECCANICA TEORICA",
-     "d": "Prof.ssa LOMBARDO MARIA CARMELA"
-    },
-    {
-     "i": "2026-12-15T11:30",
-     "f": "2026-12-15T13:30",
-     "m": "FISICA 2",
-     "d": "Prof. MILITELLO BENEDETTO"
-    },
-    {
-     "i": "2026-12-15T14:00",
-     "f": "2026-12-15T17:00",
-     "m": "Mod. CALCOLO DELLE VARIAZIONI",
-     "d": "Prof. CANDITO PASQUALE"
-    },
-    {
-     "i": "2026-12-16T08:30",
-     "f": "2026-12-16T11:30",
-     "m": "CALCOLO DELLE PROBABILITA'",
-     "d": "Prof. SANFILIPPO GIUSEPPE"
-    },
-    {
-     "i": "2026-12-16T11:30",
-     "f": "2026-12-16T14:00",
-     "m": "ALGEBRA 3",
-     "d": "Prof.ssa LA MATTINA DANIELA"
-    },
-    {
-     "i": "2026-12-17T09:30",
-     "f": "2026-12-17T11:30",
-     "m": "MECCANICA TEORICA",
-     "d": "Prof.ssa LOMBARDO MARIA CARMELA"
-    },
-    {
-     "i": "2026-12-17T11:30",
-     "f": "2026-12-17T14:00",
-     "m": "STORIA DELLE MATEMATICHE",
-     "d": "Prof.ssa CERRONI CINZIA"
-    },
-    {
-     "i": "2026-12-17T14:30",
-     "f": "2026-12-17T17:00",
-     "m": "FISICA 2",
-     "d": "Prof. MILITELLO BENEDETTO"
-    },
-    {
-     "i": "2026-12-18T08:30",
-     "f": "2026-12-18T10:30",
-     "m": "CALCOLO DELLE PROBABILITA'",
-     "d": "Prof. SANFILIPPO GIUSEPPE"
-    },
-    {
-     "i": "2026-12-18T10:30",
-     "f": "2026-12-18T13:00",
-     "m": "FISICA 2",
-     "d": "Prof. MILITELLO BENEDETTO"
-    },
     {
      "i": "2026-12-21T11:00",
      "f": "2026-12-21T13:30",
@@ -353,6 +221,12 @@
      "f": "2027-01-21T16:00",
      "m": "Esami di Analisi Matematica 3",
      "d": "Prof.ssa MARRAFFA VALERIA"
+    },
+    {
+     "i": "2027-01-29T09:30",
+     "f": "2027-01-29T13:30",
+     "m": "Esami di Fisica 2",
+     "d": "Prof. MILITELLO BENEDETTO"
     }
    ]
   },
@@ -365,66 +239,6 @@
    "posti": 40,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=561",
    "eventi": [
-    {
-     "i": "2026-12-14T15:00",
-     "f": "2026-12-14T17:30",
-     "m": "ANALISI SUPERIORE",
-     "d": "Prof.ssa TORNATORE ELISABETTA"
-    },
-    {
-     "i": "2026-12-15T08:30",
-     "f": "2026-12-15T11:00",
-     "m": "NATURAL LANGUAGE PROCESSING",
-     "d": "Prof. CALDERARO SALVATORE"
-    },
-    {
-     "i": "2026-12-15T11:00",
-     "f": "2026-12-15T13:30",
-     "m": "MODELLI COMPUTAZIONALI",
-     "d": "Prof. ROMANA GIUSEPPE"
-    },
-    {
-     "i": "2026-12-15T14:00",
-     "f": "2026-12-15T16:30",
-     "m": "DATA ENCRYPTION AND CODES",
-     "d": "Prof. FALCONE GIOVANNI"
-    },
-    {
-     "i": "2026-12-16T08:30",
-     "f": "2026-12-16T11:00",
-     "m": "NATURAL LANGUAGE PROCESSING",
-     "d": "Prof. CALDERARO SALVATORE"
-    },
-    {
-     "i": "2026-12-16T11:30",
-     "f": "2026-12-16T14:00",
-     "m": "CALCOLO DELLE PROBABILITA'",
-     "d": "Prof. SANFILIPPO GIUSEPPE"
-    },
-    {
-     "i": "2026-12-16T14:00",
-     "f": "2026-12-16T16:30",
-     "m": "DATA ENCRYPTION AND CODES",
-     "d": "Prof. FALCONE GIOVANNI"
-    },
-    {
-     "i": "2026-12-17T11:00",
-     "f": "2026-12-17T13:30",
-     "m": "ALGEBRA LINEARE",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
-     "i": "2026-12-17T15:00",
-     "f": "2026-12-17T17:00",
-     "m": "TEORIA DELLE RAPPRESENTAZIONI",
-     "d": "Prof.ssa LA MATTINA DANIELA"
-    },
-    {
-     "i": "2026-12-18T11:00",
-     "f": "2026-12-18T14:00",
-     "m": "Mod. CALCOLO DELLE VARIAZIONI",
-     "d": "Prof. CANDITO PASQUALE"
-    },
     {
      "i": "2026-12-22T08:30",
      "f": "2026-12-22T11:00",
@@ -544,6 +358,12 @@
      "f": "2027-01-21T14:00",
      "m": "Esami di Analisi numerica",
      "d": "Prof.ssa TOSCANO ELENA"
+    },
+    {
+     "i": "2027-01-26T09:00",
+     "f": "2027-01-26T17:30",
+     "m": "Fondamenti di Meccanica e Termodinamica - LT in IA Esami di profitto - prova orale",
+     "d": "Prof. BARBERA MARCO"
     }
    ]
   },
@@ -556,78 +376,6 @@
    "posti": 100,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=562",
    "eventi": [
-    {
-     "i": "2026-12-14T08:30",
-     "f": "2026-12-14T11:00",
-     "m": "INFORMATICA TEORICA",
-     "d": "Prof.ssa CASTIGLIONE GIUSEPPA"
-    },
-    {
-     "i": "2026-12-14T11:00",
-     "f": "2026-12-14T13:30",
-     "m": "CALCOLO DELLE PROBABILITA'",
-     "d": "Prof. MODICA SALVATORE"
-    },
-    {
-     "i": "2026-12-14T14:00",
-     "f": "2026-12-14T16:30",
-     "m": "PSICOLOGIA ED ERGONOMIA COGNITIVA",
-     "d": "Prof.ssa CACI BARBARA"
-    },
-    {
-     "i": "2026-12-15T08:30",
-     "f": "2026-12-15T11:00",
-     "m": "BASI DI DATI",
-     "d": "Prof.ssa MANTACI SABRINA"
-    },
-    {
-     "i": "2026-12-15T14:30",
-     "f": "2026-12-15T17:00",
-     "m": "VISIONE ARTIFICIALE",
-     "d": "Prof. BELLAVIA FABIO"
-    },
-    {
-     "i": "2026-12-16T11:00",
-     "f": "2026-12-16T13:30",
-     "m": "Attività di tutorato per Algebra lineare",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
-     "i": "2026-12-16T15:00",
-     "f": "2026-12-16T17:30",
-     "m": "BASI DI DATI",
-     "d": "Prof.ssa MANTACI SABRINA"
-    },
-    {
-     "i": "2026-12-17T08:30",
-     "f": "2026-12-17T11:30",
-     "m": "BASI DI DATI",
-     "d": "Prof.ssa MANTACI SABRINA"
-    },
-    {
-     "i": "2026-12-17T11:30",
-     "f": "2026-12-17T14:00",
-     "m": "MODELLI COMPUTAZIONALI",
-     "d": "Prof. ROMANA GIUSEPPE"
-    },
-    {
-     "i": "2026-12-17T15:00",
-     "f": "2026-12-17T17:00",
-     "m": "Attività di tutorato per Analisi matematica",
-     "d": "Vassallo Bruno"
-    },
-    {
-     "i": "2026-12-18T08:30",
-     "f": "2026-12-18T11:00",
-     "m": "ALGEBRA LINEARE",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
-     "i": "2026-12-18T13:30",
-     "f": "2026-12-18T16:00",
-     "m": "Attività di tutorato per Geometria",
-     "d": "Prof. MERCURI PIETRO"
-    },
     {
      "i": "2026-12-21T08:30",
      "f": "2026-12-21T11:00",
@@ -759,6 +507,24 @@
      "f": "2027-01-21T12:30",
      "m": "Esami di Pattern Discovery for life sciences (LM18) e Metodologie e Tecniche didattiche per l'Informatica (L35)",
      "d": "Prof.ssa EPIFANIO CHIARA"
+    },
+    {
+     "i": "2027-01-25T09:00",
+     "f": "2027-01-25T12:00",
+     "m": "Esame Scritto Informatica Teorica",
+     "d": "Prof.ssa CASTIGLIONE GIUSEPPA"
+    },
+    {
+     "i": "2027-01-25T12:00",
+     "f": "2027-01-25T18:00",
+     "m": "Fondamenti di Meccanica e Termodinamica - LT in IA Esami di profitto - prova scritta",
+     "d": "Prof. BARBERA MARCO"
+    },
+    {
+     "i": "2027-01-26T08:30",
+     "f": "2027-01-26T14:30",
+     "m": "Esami di Psicologia ed ergonomia cognitiva",
+     "d": "Prof.ssa CACI BARBARA"
     }
    ]
   },
@@ -771,72 +537,6 @@
    "posti": 50,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=563",
    "eventi": [
-    {
-     "i": "2026-12-14T10:00",
-     "f": "2026-12-14T13:00",
-     "m": "Mod. MAPPE, EQUILIBRI, STABILITÀ",
-     "d": "Prof.ssa GAMBINO GAETANA"
-    },
-    {
-     "i": "2026-12-14T14:00",
-     "f": "2026-12-14T16:00",
-     "m": "ALGEBRA 2",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
-     "i": "2026-12-15T08:30",
-     "f": "2026-12-15T10:30",
-     "m": "GEOMETRIA 2",
-     "d": "Prof. DI BARTOLO ALFONSO"
-    },
-    {
-     "i": "2026-12-15T11:00",
-     "f": "2026-12-15T13:30",
-     "m": "PSICOLOGIA ED ERGONOMIA COGNITIVA",
-     "d": "Prof.ssa CACI BARBARA"
-    },
-    {
-     "i": "2026-12-15T14:30",
-     "f": "2026-12-15T17:30",
-     "m": "PRINCIPI DI INTELLIGENZA ARTIFICIALE",
-     "d": "Prof. AMATO DOMENICO"
-    },
-    {
-     "i": "2026-12-16T09:30",
-     "f": "2026-12-16T11:30",
-     "m": "PRINCIPI DI INTELLIGENZA ARTIFICIALE",
-     "d": "Prof. AMATO DOMENICO"
-    },
-    {
-     "i": "2026-12-16T14:30",
-     "f": "2026-12-16T17:30",
-     "m": "GEOMETRIA 2",
-     "d": "Prof. DI BARTOLO ALFONSO"
-    },
-    {
-     "i": "2026-12-17T09:00",
-     "f": "2026-12-17T10:30",
-     "m": "ALGEBRA 2",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
-     "i": "2026-12-17T10:30",
-     "f": "2026-12-17T13:00",
-     "m": "GEOMETRIA 2",
-     "d": "Prof. DI BARTOLO ALFONSO"
-    },
-    {
-     "i": "2026-12-18T08:30",
-     "f": "2026-12-18T10:30",
-     "m": "MODELLI COMPUTAZIONALI",
-     "d": "Prof. ROMANA GIUSEPPE"
-    },
-    {
-     "i": "2026-12-18T10:30",
-     "f": "2026-12-18T13:30",
-     "m": "Lezioni aggiuntive di Calcolo delle probabilità",
-     "d": "Prof. SANFILIPPO GIUSEPPE"
-    },
     {
      "i": "2026-12-21T10:00",
      "f": "2026-12-21T13:00",
@@ -944,6 +644,24 @@
      "f": "2027-01-22T16:00",
      "m": "Esami di Algoritmi e strutture dati",
      "d": "Prof. GIANCARLO RAFFAELE"
+    },
+    {
+     "i": "2027-01-27T09:00",
+     "f": "2027-01-27T13:00",
+     "m": "Esami di Modelli computazionali",
+     "d": "Prof. ROMANA GIUSEPPE"
+    },
+    {
+     "i": "2027-01-28T09:00",
+     "f": "2027-01-28T12:00",
+     "m": "Esame Orale Informatica Teorica",
+     "d": "Prof.ssa CASTIGLIONE GIUSEPPA"
+    },
+    {
+     "i": "2027-01-28T14:00",
+     "f": "2027-01-28T18:00",
+     "m": "Esami di Modelli computazionali",
+     "d": "Prof. ROMANA GIUSEPPE"
     }
    ]
   },
@@ -956,78 +674,6 @@
    "posti": 100,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=564",
    "eventi": [
-    {
-     "i": "2026-12-14T08:30",
-     "f": "2026-12-14T10:30",
-     "m": "ALGEBRA 1",
-     "d": "Prof.ssa BENANTI FRANCESCA SAVIELLA"
-    },
-    {
-     "i": "2026-12-14T12:30",
-     "f": "2026-12-14T14:00",
-     "m": "Mod. ALGEBRA LINEARE",
-     "d": "Prof. LA ROSA GIANMARCO"
-    },
-    {
-     "i": "2026-12-14T14:30",
-     "f": "2026-12-14T17:00",
-     "m": "Attività Didattica Integrativa di Algebra 1",
-     "d": "Prof.ssa BENANTI FRANCESCA SAVIELLA"
-    },
-    {
-     "i": "2026-12-15T10:30",
-     "f": "2026-12-15T13:30",
-     "m": "ALGEBRA 1",
-     "d": "Prof.ssa BENANTI FRANCESCA SAVIELLA"
-    },
-    {
-     "i": "2026-12-15T14:00",
-     "f": "2026-12-15T17:00",
-     "m": "Mod. SERIE DI FUNZIONI E CALCOLO DIFFERENZIALE ED INTEGRALE",
-     "d": "Prof.ssa BRANDOLINI BARBARA"
-    },
-    {
-     "i": "2026-12-16T08:30",
-     "f": "2026-12-16T10:30",
-     "m": "Mod. ALGEBRA LINEARE",
-     "d": "Prof. LA ROSA GIANMARCO"
-    },
-    {
-     "i": "2026-12-16T10:30",
-     "f": "2026-12-16T13:30",
-     "m": "Mod. ARGOMENTI INTRODUTTIVI DELL'ANALISI",
-     "d": "Prof. CANDITO PASQUALE"
-    },
-    {
-     "i": "2026-12-16T14:30",
-     "f": "2026-12-16T17:00",
-     "m": "Attività di Tutorato",
-     "d": "Prof. LA ROSA GIANMARCO"
-    },
-    {
-     "i": "2026-12-17T11:30",
-     "f": "2026-12-17T14:00",
-     "m": "INFORMATICA TEORICA",
-     "d": "Prof.ssa CASTIGLIONE GIUSEPPA"
-    },
-    {
-     "i": "2026-12-17T14:00",
-     "f": "2026-12-17T17:00",
-     "m": "Mod. SERIE DI FUNZIONI E CALCOLO DIFFERENZIALE ED INTEGRALE",
-     "d": "Prof.ssa BRANDOLINI BARBARA"
-    },
-    {
-     "i": "2026-12-18T09:00",
-     "f": "2026-12-18T11:00",
-     "m": "Mod. ALGEBRA LINEARE",
-     "d": "Prof. LA ROSA GIANMARCO"
-    },
-    {
-     "i": "2026-12-18T11:00",
-     "f": "2026-12-18T13:30",
-     "m": "ALGEBRA 1",
-     "d": "Prof.ssa BENANTI FRANCESCA SAVIELLA"
-    },
     {
      "i": "2026-12-21T08:30",
      "f": "2026-12-21T10:30",
@@ -1165,6 +811,18 @@
      "f": "2027-01-22T14:00",
      "m": "Esami di Meccanica Teorica e Sistemi Dinamici",
      "d": "Prof.ssa GAMBINO GAETANA"
+    },
+    {
+     "i": "2027-01-26T09:00",
+     "f": "2027-01-26T13:00",
+     "m": "Esami di Geometria 1",
+     "d": "Prof. UGAGLIA LUCA"
+    },
+    {
+     "i": "2027-01-29T09:30",
+     "f": "2027-01-29T13:30",
+     "m": "Corso PNNR \"Matematica della crittografia\"",
+     "d": "Prof.ssa BENANTI FRANCESCA SAVIELLA"
     }
    ]
   },
@@ -1177,54 +835,6 @@
    "posti": 60,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=565",
    "eventi": [
-    {
-     "i": "2026-12-14T15:00",
-     "f": "2026-12-14T18:00",
-     "m": "Seminario \"From Apps to Aircraft: Hacking the Siystems We Trust\"- incontro con il mondo del lavoro",
-     "d": "Prof. GIULIANO FABRIZIO"
-    },
-    {
-     "i": "2026-12-15T08:30",
-     "f": "2026-12-15T11:00",
-     "m": "LABORATORIO DI FISICA",
-     "d": "Prof. AGLIOLO GALLITTO AURELIO"
-    },
-    {
-     "i": "2026-12-15T11:30",
-     "f": "2026-12-15T16:00",
-     "m": "Consiglio DMI",
-     "d": "Prof.ssa CERRONI CINZIA"
-    },
-    {
-     "i": "2026-12-16T08:30",
-     "f": "2026-12-16T11:00",
-     "m": "LABORATORIO DI FISICA",
-     "d": "Prof. AGLIOLO GALLITTO AURELIO"
-    },
-    {
-     "i": "2026-12-16T11:30",
-     "f": "2026-12-16T13:30",
-     "m": "COMPLEMENTS OF MATHEMATICAL ANALYSIS",
-     "d": "Prof. TULONE FRANCESCO"
-    },
-    {
-     "i": "2026-12-16T14:30",
-     "f": "2026-12-16T17:30",
-     "m": "Attività Integrativa Meccanica Teorica",
-     "d": "Prof.ssa LOMBARDO MARIA CARMELA"
-    },
-    {
-     "i": "2026-12-17T14:00",
-     "f": "2026-12-17T17:30",
-     "m": "Giornata dipartimentale di geometria 2026",
-     "d": "Prof. LA ROSA GIANMARCO"
-    },
-    {
-     "i": "2026-12-18T08:30",
-     "f": "2026-12-18T10:30",
-     "m": "Attività di tutorato per Analisi matematica",
-     "d": "Vassallo Bruno"
-    },
     {
      "i": "2026-12-21T10:30",
      "f": "2026-12-21T12:30",
@@ -1290,6 +900,12 @@
      "f": "2027-01-21T17:00",
      "m": "Seminario DMI",
      "d": "Prof. FICI GABRIELE"
+    },
+    {
+     "i": "2027-01-26T14:30",
+     "f": "2027-01-26T17:30",
+     "m": "FLS Orientamento - IISS \"A. Volta\" Palermo",
+     "d": "Prof. FICI GABRIELE"
     }
    ]
   },
@@ -1302,30 +918,6 @@
    "posti": 20,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=566",
    "eventi": [
-    {
-     "i": "2026-12-14T10:30",
-     "f": "2026-12-14T13:00",
-     "m": "NATURE INSPIRED ALGORITHMS FOR OPTIMIZATION",
-     "d": "Prof. RIZZO RICCARDO"
-    },
-    {
-     "i": "2026-12-15T10:30",
-     "f": "2026-12-15T13:00",
-     "m": "ARTIFICIAL INTELLIGENCE AND DEEP LEARNING",
-     "d": "Prof. LO BOSCO GIOSUE'"
-    },
-    {
-     "i": "2026-12-16T10:30",
-     "f": "2026-12-16T13:00",
-     "m": "NATURE INSPIRED ALGORITHMS FOR OPTIMIZATION",
-     "d": "Prof. RIZZO RICCARDO"
-    },
-    {
-     "i": "2026-12-17T14:30",
-     "f": "2026-12-17T16:30",
-     "m": "Attività Didattica Integrativa",
-     "d": "Giacopelli Giuseppe"
-    },
     {
      "i": "2026-12-21T10:30",
      "f": "2026-12-21T13:00",
@@ -1408,66 +1000,6 @@
    "posti": 25,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=588",
    "eventi": [
-    {
-     "i": "2026-12-14T09:00",
-     "f": "2026-12-14T11:30",
-     "m": "KNOWLEDGE REPRESENTATION AND REASONING",
-     "d": "Prof. FICI GABRIELE"
-    },
-    {
-     "i": "2026-12-14T11:30",
-     "f": "2026-12-14T14:00",
-     "m": "PATTERN DISCOVERY FOR LIFE SCIENCES",
-     "d": "Prof.ssa EPIFANIO CHIARA"
-    },
-    {
-     "i": "2026-12-14T14:30",
-     "f": "2026-12-14T17:00",
-     "m": "CLOUD AND HIGH PERFORMANCE COMPUTING",
-     "d": "Prof. REALE FABIO"
-    },
-    {
-     "i": "2026-12-15T10:00",
-     "f": "2026-12-15T13:00",
-     "m": "PATTERN DISCOVERY FOR LIFE SCIENCES",
-     "d": "Prof.ssa EPIFANIO CHIARA"
-    },
-    {
-     "i": "2026-12-15T14:30",
-     "f": "2026-12-15T17:00",
-     "m": "INFORMATION RETRIEVAL AND NATURAL LANGUAGE PROCESSING",
-     "d": "Prof. PILATO GIOVANNI"
-    },
-    {
-     "i": "2026-12-16T10:00",
-     "f": "2026-12-16T13:00",
-     "m": "KNOWLEDGE REPRESENTATION AND REASONING",
-     "d": "Prof. FICI GABRIELE"
-    },
-    {
-     "i": "2026-12-16T14:30",
-     "f": "2026-12-16T17:00",
-     "m": "INFORMATION RETRIEVAL AND NATURAL LANGUAGE PROCESSING",
-     "d": "Prof. PILATO GIOVANNI"
-    },
-    {
-     "i": "2026-12-17T10:30",
-     "f": "2026-12-17T13:00",
-     "m": "ARTIFICIAL INTELLIGENCE AND DEEP LEARNING",
-     "d": "Prof. LO BOSCO GIOSUE'"
-    },
-    {
-     "i": "2026-12-17T14:30",
-     "f": "2026-12-17T17:00",
-     "m": "CLOUD AND HIGH PERFORMANCE COMPUTING",
-     "d": "Prof. REALE FABIO"
-    },
-    {
-     "i": "2026-12-18T10:30",
-     "f": "2026-12-18T13:30",
-     "m": "CALCOLO DELLE PROBABILITA'",
-     "d": "Prof. SANFILIPPO GIUSEPPE"
-    },
     {
      "i": "2026-12-21T09:00",
      "f": "2026-12-21T11:30",
@@ -1569,84 +1101,6 @@
    "posti": 50,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=2068",
    "eventi": [
-    {
-     "i": "2026-12-14T10:30",
-     "f": "2026-12-14T12:30",
-     "m": "Mod. PROGRAMMAZIONE STRUTTURATA",
-     "d": "Prof. TEGOLO DOMENICO"
-    },
-    {
-     "i": "2026-12-14T14:30",
-     "f": "2026-12-14T17:30",
-     "m": "PRINCIPI DI INTELLIGENZA ARTIFICIALE",
-     "d": "Prof. AMATO DOMENICO"
-    },
-    {
-     "i": "2026-12-15T08:30",
-     "f": "2026-12-15T10:30",
-     "m": "Mod. PROGRAMMAZIONE STRUTTURATA",
-     "d": "Prof. TEGOLO DOMENICO"
-    },
-    {
-     "i": "2026-12-15T10:30",
-     "f": "2026-12-15T13:00",
-     "m": "Mod. MAPPE, EQUILIBRI, STABILITÀ",
-     "d": "Prof.ssa GAMBINO GAETANA"
-    },
-    {
-     "i": "2026-12-15T15:00",
-     "f": "2026-12-15T18:00",
-     "m": "Percorso FSL",
-     "d": "Prof.ssa TOSCANO ELENA"
-    },
-    {
-     "i": "2026-12-16T08:30",
-     "f": "2026-12-16T11:00",
-     "m": "VISIONE ARTIFICIALE",
-     "d": "Prof. VALENTI CESARE FABIO"
-    },
-    {
-     "i": "2026-12-16T11:00",
-     "f": "2026-12-16T14:00",
-     "m": "INFORMATICA TEORICA",
-     "d": "Prof.ssa CASTIGLIONE GIUSEPPA"
-    },
-    {
-     "i": "2026-12-16T14:30",
-     "f": "2026-12-16T17:00",
-     "m": "VISIONE ARTIFICIALE",
-     "d": "Prof. BELLAVIA FABIO"
-    },
-    {
-     "i": "2026-12-17T08:30",
-     "f": "2026-12-17T11:00",
-     "m": "VISIONE ARTIFICIALE",
-     "d": "Prof. VALENTI CESARE FABIO"
-    },
-    {
-     "i": "2026-12-17T11:30",
-     "f": "2026-12-17T13:30",
-     "m": "Mod. PROGRAMMAZIONE STRUTTURATA",
-     "d": "Prof. TEGOLO DOMENICO"
-    },
-    {
-     "i": "2026-12-17T15:00",
-     "f": "2026-12-17T17:30",
-     "m": "LINGUAGGI DI PROGRAMMAZIONE",
-     "d": "Prof. FICI GABRIELE"
-    },
-    {
-     "i": "2026-12-18T08:30",
-     "f": "2026-12-18T11:00",
-     "m": "RETI DI CALCOLATORI",
-     "d": "Prof. GIULIANO FABRIZIO"
-    },
-    {
-     "i": "2026-12-18T11:00",
-     "f": "2026-12-18T13:30",
-     "m": "VISIONE ARTIFICIALE",
-     "d": "Prof. VALENTI CESARE FABIO"
-    },
     {
      "i": "2026-12-21T10:30",
      "f": "2026-12-21T12:30",
@@ -1778,6 +1232,18 @@
      "f": "2027-01-20T14:00",
      "m": "Esami di Programmazione e laboratorio",
      "d": "Prof.ssa SCIORTINO MARINELLA"
+    },
+    {
+     "i": "2027-01-26T09:30",
+     "f": "2027-01-26T14:00",
+     "m": "Percorso FSL",
+     "d": "Prof.ssa VACCARO MARIA ALESSANDRA"
+    },
+    {
+     "i": "2027-01-29T09:30",
+     "f": "2027-01-29T14:00",
+     "m": "Percorso FSL",
+     "d": "Prof.ssa VACCARO MARIA ALESSANDRA"
     }
    ]
   },
@@ -1790,102 +1256,6 @@
    "posti": 184,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=3911",
    "eventi": [
-    {
-     "i": "2026-12-14T08:30",
-     "f": "2026-12-14T11:00",
-     "m": "ANALISI MATEMATICA I",
-     "d": "Prof.ssa CAPONETTI DIANA"
-    },
-    {
-     "i": "2026-12-14T11:30",
-     "f": "2026-12-14T14:00",
-     "m": "GEOMETRIA",
-     "d": "Prof. MERCURI PIETRO"
-    },
-    {
-     "i": "2026-12-14T14:00",
-     "f": "2026-12-14T16:30",
-     "m": "Mod. FISIOPATOLOGIA E METODOLOGIA MEDICA - MODULO II",
-     "d": "Prof. CORRAO SALVATORE"
-    },
-    {
-     "i": "2026-12-14T16:30",
-     "f": "2026-12-14T19:00",
-     "m": "Mod. FISIOPATOLOGIA E METODOLOGIA MEDICA - MODULO I",
-     "d": "Prof. SORESI MAURIZIO"
-    },
-    {
-     "i": "2026-12-15T08:30",
-     "f": "2026-12-15T11:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
-    },
-    {
-     "i": "2026-12-15T12:00",
-     "f": "2026-12-15T13:30",
-     "m": "Consiglio DMI",
-     "d": "Prof.ssa CERRONI CINZIA"
-    },
-    {
-     "i": "2026-12-15T14:00",
-     "f": "2026-12-15T19:00",
-     "m": "Mod. PROPEDEUTICA E SISTEMATICA CHIRURGICA - MODULO II",
-     "d": "Prof.ssa GRACEFFA GIUSEPPA"
-    },
-    {
-     "i": "2026-12-16T08:30",
-     "f": "2026-12-16T11:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-16T11:00",
-     "f": "2026-12-16T14:00",
-     "m": "GEOMETRIA",
-     "d": "Prof. MERCURI PIETRO"
-    },
-    {
-     "i": "2026-12-16T14:00",
-     "f": "2026-12-16T16:30",
-     "m": "Mod. SCIENZE TECNICHE DIETETICHE APPLICATE",
-     "d": "Prof. BUSCEMI SILVIO"
-    },
-    {
-     "i": "2026-12-16T16:30",
-     "f": "2026-12-16T19:00",
-     "m": "Mod. SCIENZE TECNICHE DIETETICHE APPLICATE",
-     "d": "Prof. BUSCEMI SILVIO"
-    },
-    {
-     "i": "2026-12-17T08:30",
-     "f": "2026-12-17T11:00",
-     "m": "ANALISI MATEMATICA I",
-     "d": "Prof.ssa CAPONETTI DIANA"
-    },
-    {
-     "i": "2026-12-17T11:30",
-     "f": "2026-12-17T13:30",
-     "m": "Attività di tutorato per Analisi matematica",
-     "d": "Prof.ssa CAPONETTI DIANA"
-    },
-    {
-     "i": "2026-12-17T14:00",
-     "f": "2026-12-17T16:30",
-     "m": "Mod. PATOLOGIA GENERALE II",
-     "d": "Prof.ssa ACCARDI GIULIA"
-    },
-    {
-     "i": "2026-12-17T16:30",
-     "f": "2026-12-17T19:00",
-     "m": "Mod. PROPEDEUTICA E SISTEMATICA CHIRURGICA - MODULO I",
-     "d": "Prof. GERACI GIROLAMO"
-    },
-    {
-     "i": "2026-12-18T16:30",
-     "f": "2026-12-18T19:00",
-     "m": "Mod. FISIOPATOLOGIA E METODOLOGIA MEDICA - MODULO II",
-     "d": "Prof. CORRAO SALVATORE"
-    },
     {
      "i": "2026-12-21T08:30",
      "f": "2026-12-21T11:30",
@@ -1969,78 +1339,6 @@
    "posti": 54,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=3912",
    "eventi": [
-    {
-     "i": "2026-12-14T08:30",
-     "f": "2026-12-14T10:30",
-     "m": "RETI DI CALCOLATORI",
-     "d": "Prof. GIULIANO FABRIZIO"
-    },
-    {
-     "i": "2026-12-14T10:30",
-     "f": "2026-12-14T13:30",
-     "m": "INGEGNERIA E SICUREZZA DEL SOFTWARE",
-     "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
-    {
-     "i": "2026-12-14T15:00",
-     "f": "2026-12-14T17:30",
-     "m": "PROGRAMMAZIONE CON LABORATORIO I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-15T08:30",
-     "f": "2026-12-15T11:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-15T11:00",
-     "f": "2026-12-15T13:30",
-     "m": "INGEGNERIA E SICUREZZA DEL SOFTWARE",
-     "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
-    {
-     "i": "2026-12-16T08:30",
-     "f": "2026-12-16T11:00",
-     "m": "Lezioni aggiuntive di Programmazione con lab. I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-16T11:00",
-     "f": "2026-12-16T13:30",
-     "m": "INGEGNERIA E SICUREZZA DEL SOFTWARE",
-     "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
-    {
-     "i": "2026-12-16T14:30",
-     "f": "2026-12-16T17:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
-    },
-    {
-     "i": "2026-12-17T08:30",
-     "f": "2026-12-17T11:00",
-     "m": "NATURAL LANGUAGE PROCESSING",
-     "d": "Prof. CALDERARO SALVATORE"
-    },
-    {
-     "i": "2026-12-17T11:00",
-     "f": "2026-12-17T13:30",
-     "m": "VISIONE ARTIFICIALE",
-     "d": "Prof. BELLAVIA FABIO"
-    },
-    {
-     "i": "2026-12-17T15:00",
-     "f": "2026-12-17T17:30",
-     "m": "PROGRAMMAZIONE CON LABORATORIO I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-18T08:30",
-     "f": "2026-12-18T11:00",
-     "m": "LINGUAGGI DI PROGRAMMAZIONE",
-     "d": "Prof. FICI GABRIELE"
-    },
     {
      "i": "2026-12-21T10:30",
      "f": "2026-12-21T13:30",
@@ -2166,6 +1464,24 @@
      "f": "2027-01-21T18:00",
      "m": "Esami di Ingegneria del software",
      "d": "Prof.ssa ROMBO SIMONA ESTER"
+    },
+    {
+     "i": "2027-01-25T09:00",
+     "f": "2027-01-25T13:00",
+     "m": "Formazione FSL - Internet of Things – Introduzione alle tecnologie ed applicazioni in linguaggio Arduino",
+     "d": "Prof. GIULIANO FABRIZIO"
+    },
+    {
+     "i": "2027-01-27T09:00",
+     "f": "2027-01-27T13:00",
+     "m": "Formazione FSL - Internet of Things – Introduzione alle tecnologie ed applicazioni in linguaggio Arduino",
+     "d": "Prof. GIULIANO FABRIZIO"
+    },
+    {
+     "i": "2027-01-29T09:00",
+     "f": "2027-01-29T13:00",
+     "m": "Formazione FSL - Internet of Things – Introduzione alle tecnologie ed applicazioni in linguaggio Arduino",
+     "d": "Prof. GIULIANO FABRIZIO"
     }
    ]
   },
@@ -2178,72 +1494,6 @@
    "posti": 54,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=3913",
    "eventi": [
-    {
-     "i": "2026-12-14T08:30",
-     "f": "2026-12-14T10:30",
-     "m": "Attività didattica integrativa Logica computazionale",
-     "d": "Prof. TABACCHI MARCO ELIO"
-    },
-    {
-     "i": "2026-12-14T15:00",
-     "f": "2026-12-14T17:30",
-     "m": "Lezioni aggiuntive di Programmazione con lab. I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-15T08:30",
-     "f": "2026-12-15T11:00",
-     "m": "Lezioni aggiuntive di Programmazione con lab. I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-15T11:00",
-     "f": "2026-12-15T13:30",
-     "m": "Lezioni aggiuntive Ingegneria e sicurezza del software",
-     "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
-    {
-     "i": "2026-12-15T14:30",
-     "f": "2026-12-15T17:00",
-     "m": "LINGUAGGI DI PROGRAMMAZIONE",
-     "d": "Prof. FICI GABRIELE"
-    },
-    {
-     "i": "2026-12-16T08:30",
-     "f": "2026-12-16T11:00",
-     "m": "Lezioni aggiuntive di Programmazione con lab. I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-16T11:00",
-     "f": "2026-12-16T13:30",
-     "m": "Lezioni aggiuntive Ingegneria e sicurezza del software",
-     "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
-    {
-     "i": "2026-12-16T15:00",
-     "f": "2026-12-16T17:30",
-     "m": "Lezioni aggiuntive Basi di dati",
-     "d": "Prof.ssa MANTACI SABRINA"
-    },
-    {
-     "i": "2026-12-17T11:00",
-     "f": "2026-12-17T13:30",
-     "m": "RETI DI CALCOLATORI",
-     "d": "Prof. GIULIANO FABRIZIO"
-    },
-    {
-     "i": "2026-12-18T08:30",
-     "f": "2026-12-18T11:00",
-     "m": "Lezioni aggiungtive di Linguaggi di programmazione",
-     "d": "Prof. FICI GABRIELE"
-    },
-    {
-     "i": "2026-12-18T11:00",
-     "f": "2026-12-18T13:30",
-     "m": "Lezioni aggiuntive di Programmazione con lab. I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
     {
      "i": "2026-12-21T08:30",
      "f": "2026-12-21T10:30",
