@@ -23,11 +23,11 @@ orario_estivo: "08:30 - 14:00"
 chiusura_estiva_dal: 2026-08-10
 chiusura_estiva_al: 2026-08-28
 avvisi:
-  - data: 2026-12-16
-    testo: "MERCOLEDì 16 DICEMBRE chiusura pomeridiana. Orario garantito:08:30- 13:30"
-    chiusura: "pomeriggio"
   - data: 2026-12-17
     testo: "GIOVEDI' 17 DICEMBRE chiusura ore 16.30"
+    chiusura: "giornata"
+  - data: 2026-12-24
+    testo: "Biblioteche UniPA. Chiusura per le festività natalizie"
     chiusura: "giornata"
 ---
 

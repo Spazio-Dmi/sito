@@ -1,6 +1,18 @@
 {
- "aggiornato": "2026-12-21T09:41:44.479Z",
+ "aggiornato": "2026-12-21T12:33:21.556Z",
  "notizie": [
+  {
+   "id": "ersu-chiusura-natalizia-delle-residenze-e-procedura-per-l-ospitalita-2026",
+   "titolo": "Chiusura natalizia delle Residenze e procedura per l’ospitalità 2026",
+   "data": "2026-12-21",
+   "fonte": "ERSU Palermo",
+   "gruppo": "ersu",
+   "categoria": "Posti letto",
+   "riassunto": "Come previsto dall’art. 30 del bando di concorso 2026/2027, tutte le residenze universitarie dell’ERSU Palermo resteranno chiuse per le festività natalizie dal 24 dicembre 2026 al 6 gennaio 2027.",
+   "link": "https://www.ersupalermo.it/2026/12/21/chiusura-natalizia-delle-residenze-e-procedura-per-lospitalita-2026/",
+   "importante": true,
+   "corsi": []
+  },
   {
    "id": "albo-ddg-n-14038-del-21-12-2026-di-approvazione-atti-relativi-alla-procedur",
    "titolo": "DDG n.14038 del 21.12.2026 di Approvazione atti relativi alla procedura di selezione di 45 Peer Tutor per l'A.A. 2026/27, di cui al D.D.G. Rep. N.10313/2026",
@@ -208,18 +220,6 @@
    "importante": true,
    "scade": "2027-01-06",
    "ufficio": "Università degli Studi di Palermo AREA DIDATTICA E SERVIZI AGLI STUDENTI SETTORE ORIENTAMENTO, CONVENZIONI DELLA DIDATTICA E TIROCINI",
-   "corsi": []
-  },
-  {
-   "id": "ersu-avviso-della-archimede-srl-di-caltanissetta-per-l-assegnazione-di-post",
-   "titolo": "Avviso della Archimede srl di Caltanissetta per l’assegnazione di posti letto presso la Residenza Universitaria “Palazzo Archimede”, agli studenti universitari in possesso dei requisiti di merito ed economici per il DSU ai sensi dell’articolo 5, comma 3, del Decreto del Ministro dell’Università e della Ricerca n. 481 del 26 febbraio 2024 (CUP J94D25002020006), per l’a.a. 2026/2027.",
-   "data": "2026-12-14",
-   "fonte": "ERSU Palermo",
-   "gruppo": "ersu",
-   "categoria": "Posti letto",
-   "riassunto": "Archimede srl Società di Ingegneria, beneficiaria della domanda DM 481/241238, gestisce n.",
-   "link": "https://www.ersupalermo.it/2026/12/14/avviso-della-archimede-srl-di-caltanissetta-per-lassegnazione-di-posti-letto-presso-la-residenza-universitaria-palazzo-archimede-agli-studenti-universitari-in-possesso-dei/",
-   "importante": true,
    "corsi": []
   },
   {
