@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T06:33:26.786Z",
+ "aggiornato": "2026-12-22T09:34:39.685Z",
  "fonte": "offweb",
  "dal": "2026-12-21",
  "al": "2027-01-31",
@@ -133,18 +133,6 @@
      "d": "Prof.ssa LOMBARDO MARIA CARMELA"
     },
     {
-     "i": "2026-12-22T11:30",
-     "f": "2026-12-22T13:30",
-     "m": "FISICA 2",
-     "d": "Prof. MILITELLO BENEDETTO"
-    },
-    {
-     "i": "2026-12-22T14:00",
-     "f": "2026-12-22T17:00",
-     "m": "Mod. CALCOLO DELLE VARIAZIONI",
-     "d": "Prof. CANDITO PASQUALE"
-    },
-    {
      "i": "2027-01-07T09:30",
      "f": "2027-01-07T11:30",
      "m": "MECCANICA TEORICA",
@@ -167,12 +155,6 @@
      "f": "2027-01-11T17:00",
      "m": "GRUPPI TOPOLOGICI E GRUPPI DI LIE",
      "d": "Prof. FALCONE GIOVANNI"
-    },
-    {
-     "i": "2027-01-12T14:00",
-     "f": "2027-01-12T17:00",
-     "m": "Mod. CALCOLO DELLE VARIAZIONI",
-     "d": "Prof. CANDITO PASQUALE"
     },
     {
      "i": "2027-01-13T08:30",
@@ -258,12 +240,6 @@
      "d": "Prof.ssa LA MATTINA DANIELA"
     },
     {
-     "i": "2027-01-08T11:00",
-     "f": "2027-01-08T14:00",
-     "m": "Mod. CALCOLO DELLE VARIAZIONI",
-     "d": "Prof. CANDITO PASQUALE"
-    },
-    {
      "i": "2027-01-12T08:30",
      "f": "2027-01-12T11:00",
      "m": "NATURAL LANGUAGE PROCESSING",
@@ -310,12 +286,6 @@
      "f": "2027-01-14T17:00",
      "m": "TEORIA DELLE RAPPRESENTAZIONI",
      "d": "Prof.ssa LA MATTINA DANIELA"
-    },
-    {
-     "i": "2027-01-15T11:00",
-     "f": "2027-01-15T14:00",
-     "m": "Mod. CALCOLO DELLE VARIAZIONI",
-     "d": "Prof. CANDITO PASQUALE"
     },
     {
      "i": "2027-01-18T09:30",
@@ -381,6 +351,12 @@
      "f": "2026-12-22T11:00",
      "m": "BASI DI DATI",
      "d": "Prof.ssa MANTACI SABRINA"
+    },
+    {
+     "i": "2026-12-22T11:00",
+     "f": "2026-12-22T13:30",
+     "m": "Lezione",
+     "d": "Prof.ssa GAMBINO GAETANA"
     },
     {
      "i": "2026-12-22T14:30",
