@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T09:35:18.888Z",
+ "aggiornato": "2026-12-22T12:28:49.698Z",
  "notizie": [
   {
    "id": "albo-bando-di-ammissione-al-master-di-ii-livello-economia-e-management-dei-",
@@ -707,6 +707,7 @@
    "importante": true,
    "corsi": [
     "informatica",
+    "intelligenza-artificiale",
     "matematica",
     "matematica-magistrale",
     "computer-science-ai"
