@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-23T18:27:39.419Z",
+ "aggiornato": "2026-12-28T06:43:12.705Z",
  "fonte": "offweb",
- "dal": "2026-12-21",
- "al": "2027-01-31",
+ "dal": "2026-12-28",
+ "al": "2027-02-07",
  "aule": [
   {
    "oid": 559,
@@ -13,30 +13,6 @@
    "posti": 27,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=559",
    "eventi": [
-    {
-     "i": "2026-12-21T09:30",
-     "f": "2026-12-21T11:30",
-     "m": "Prova in itinere di Complementi di analisi matematica",
-     "d": "Prof. TULONE FRANCESCO"
-    },
-    {
-     "i": "2026-12-21T14:30",
-     "f": "2026-12-21T17:30",
-     "m": "Prova in itinere di Complementi di analisi matematica",
-     "d": "Prof. TULONE FRANCESCO"
-    },
-    {
-     "i": "2026-12-22T10:00",
-     "f": "2026-12-22T12:30",
-     "m": "ALGEBRA NON COMMUTATIVA",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
-     "i": "2026-12-22T14:30",
-     "f": "2026-12-22T17:00",
-     "m": "TEORIA DELLE RAPPRESENTAZIONI",
-     "d": "Prof.ssa LA MATTINA DANIELA"
-    },
     {
      "i": "2027-01-07T09:00",
      "f": "2027-01-07T11:30",
@@ -96,6 +72,18 @@
      "f": "2027-01-26T18:00",
      "m": "Esami di Geometria algebrica",
      "d": "Prof. UGAGLIA LUCA"
+    },
+    {
+     "i": "2027-02-03T09:00",
+     "f": "2027-02-03T11:00",
+     "m": "Esami di Analisi Non Lineare",
+     "d": "Prof. CANDITO PASQUALE"
+    },
+    {
+     "i": "2027-02-03T15:00",
+     "f": "2027-02-03T18:00",
+     "m": "Esami di Complements of Mathematical Analysis",
+     "d": "Prof. TULONE FRANCESCO"
     }
    ]
   },
@@ -108,24 +96,6 @@
    "posti": 40,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=560",
    "eventi": [
-    {
-     "i": "2026-12-21T11:00",
-     "f": "2026-12-21T13:30",
-     "m": "ALGEBRA 3",
-     "d": "Prof.ssa LA MATTINA DANIELA"
-    },
-    {
-     "i": "2026-12-21T15:00",
-     "f": "2026-12-21T17:00",
-     "m": "GRUPPI TOPOLOGICI E GRUPPI DI LIE",
-     "d": "Prof. FALCONE GIOVANNI"
-    },
-    {
-     "i": "2026-12-22T08:30",
-     "f": "2026-12-22T11:30",
-     "m": "MECCANICA TEORICA",
-     "d": "Prof.ssa LOMBARDO MARIA CARMELA"
-    },
     {
      "i": "2027-01-07T09:30",
      "f": "2027-01-07T11:30",
@@ -191,6 +161,30 @@
      "f": "2027-01-29T13:30",
      "m": "Esami di Fisica 2",
      "d": "Prof. MILITELLO BENEDETTO"
+    },
+    {
+     "i": "2027-02-02T10:00",
+     "f": "2027-02-02T13:00",
+     "m": "Esami di Languages compilers design",
+     "d": "Prof.ssa MANTACI SABRINA"
+    },
+    {
+     "i": "2027-02-02T15:00",
+     "f": "2027-02-02T18:00",
+     "m": "Esami di Aspetti etici e giuridici",
+     "d": "Prof. PETRUSO ROSARIO"
+    },
+    {
+     "i": "2027-02-03T09:30",
+     "f": "2027-02-03T13:30",
+     "m": "Esami di Mathematical Methods and Models for Applications",
+     "d": "Prof. SCIACCA VINCENZO"
+    },
+    {
+     "i": "2027-02-04T09:00",
+     "f": "2027-02-04T16:00",
+     "m": "Esami di Analisi Matematica 3",
+     "d": "Prof.ssa MARRAFFA VALERIA"
     }
    ]
   },
@@ -203,24 +197,6 @@
    "posti": 40,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=561",
    "eventi": [
-    {
-     "i": "2026-12-22T08:30",
-     "f": "2026-12-22T11:00",
-     "m": "NATURAL LANGUAGE PROCESSING",
-     "d": "Prof. CALDERARO SALVATORE"
-    },
-    {
-     "i": "2026-12-22T11:00",
-     "f": "2026-12-22T13:30",
-     "m": "MODELLI COMPUTAZIONALI",
-     "d": "Prof. ROMANA GIUSEPPE"
-    },
-    {
-     "i": "2026-12-22T14:00",
-     "f": "2026-12-22T16:30",
-     "m": "DATA ENCRYPTION AND CODES",
-     "d": "Prof. FALCONE GIOVANNI"
-    },
     {
      "i": "2027-01-07T11:00",
      "f": "2027-01-07T13:30",
@@ -316,6 +292,42 @@
      "f": "2027-01-26T17:30",
      "m": "Fondamenti di Meccanica e Termodinamica - LT in IA Esami di profitto - prova orale",
      "d": "Prof. BARBERA MARCO"
+    },
+    {
+     "i": "2027-02-01T09:30",
+     "f": "2027-02-01T13:30",
+     "m": "Esami Algoritmi e per L'intelligenza Artificiale Prova Scritta",
+     "d": "Prof. AMATO DOMENICO"
+    },
+    {
+     "i": "2027-02-02T09:00",
+     "f": "2027-02-02T13:00",
+     "m": "Esami di Analisi Matematica I e Analisi matematica II",
+     "d": "Prof.ssa CAPONETTI DIANA"
+    },
+    {
+     "i": "2027-02-02T14:00",
+     "f": "2027-02-02T17:00",
+     "m": "Esami di Analisi Superiore",
+     "d": "Prof.ssa TORNATORE ELISABETTA"
+    },
+    {
+     "i": "2027-02-03T09:00",
+     "f": "2027-02-03T13:00",
+     "m": "Esami di Equazioni Differenziali della Fisica Matematica",
+     "d": "Prof.ssa DI RUZZA SARA"
+    },
+    {
+     "i": "2027-02-04T08:30",
+     "f": "2027-02-04T14:00",
+     "m": "Esami di Analisi numerica",
+     "d": "Prof.ssa TOSCANO ELENA"
+    },
+    {
+     "i": "2027-02-04T15:00",
+     "f": "2027-02-04T18:00",
+     "m": "Esami di Geometria",
+     "d": "Prof. BINI GILBERTO"
     }
    ]
   },
@@ -328,36 +340,6 @@
    "posti": 100,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=562",
    "eventi": [
-    {
-     "i": "2026-12-21T08:30",
-     "f": "2026-12-21T11:00",
-     "m": "INFORMATICA TEORICA",
-     "d": "Prof.ssa CASTIGLIONE GIUSEPPA"
-    },
-    {
-     "i": "2026-12-21T14:00",
-     "f": "2026-12-21T16:30",
-     "m": "PSICOLOGIA ED ERGONOMIA COGNITIVA",
-     "d": "Prof.ssa CACI BARBARA"
-    },
-    {
-     "i": "2026-12-22T08:30",
-     "f": "2026-12-22T11:00",
-     "m": "BASI DI DATI",
-     "d": "Prof.ssa MANTACI SABRINA"
-    },
-    {
-     "i": "2026-12-22T11:00",
-     "f": "2026-12-22T13:30",
-     "m": "Lezione",
-     "d": "Prof.ssa GAMBINO GAETANA"
-    },
-    {
-     "i": "2026-12-22T14:30",
-     "f": "2026-12-22T17:00",
-     "m": "VISIONE ARTIFICIALE",
-     "d": "Prof. BELLAVIA FABIO"
-    },
     {
      "i": "2027-01-07T08:30",
      "f": "2027-01-07T11:30",
@@ -495,6 +477,48 @@
      "f": "2027-01-28T18:00",
      "m": "Esercitazione di Geometria",
      "d": "Prof. MERCURI PIETRO"
+    },
+    {
+     "i": "2027-02-01T09:00",
+     "f": "2027-02-01T13:00",
+     "m": "Esami di Programmazione con lab.I",
+     "d": "Prof. GARLISI DOMENICO"
+    },
+    {
+     "i": "2027-02-01T14:30",
+     "f": "2027-02-01T17:00",
+     "m": "Esami di Basi di dati e Languages and compilers design",
+     "d": "Prof.ssa MANTACI SABRINA"
+    },
+    {
+     "i": "2027-02-02T09:00",
+     "f": "2027-02-02T13:00",
+     "m": "Esami di Analisi Mat. I e II",
+     "d": "Prof.ssa BELLOMONTE GIORGIA"
+    },
+    {
+     "i": "2027-02-02T14:30",
+     "f": "2027-02-02T18:00",
+     "m": "Esami di Calcolo delle probabilità",
+     "d": "Prof. MODICA SALVATORE"
+    },
+    {
+     "i": "2027-02-03T09:00",
+     "f": "2027-02-03T12:00",
+     "m": "Esami scritti di Algebra 2 (Matematica) e Algebra Lineare (Intelligenza Artificiale)",
+     "d": "Prof. MARTINO FABRIZIO"
+    },
+    {
+     "i": "2027-02-03T13:30",
+     "f": "2027-02-03T18:00",
+     "m": "Esami di Architetture degli elaboratori",
+     "d": "Prof. BELLAVIA FABIO"
+    },
+    {
+     "i": "2027-02-04T09:30",
+     "f": "2027-02-04T12:30",
+     "m": "Esami di Pattern Discovery for life sciences (LM18) e Metodologie e Tecniche didattiche per l'Informatica (L35)",
+     "d": "Prof.ssa EPIFANIO CHIARA"
     }
    ]
   },
@@ -507,30 +531,6 @@
    "posti": 50,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=563",
    "eventi": [
-    {
-     "i": "2026-12-21T10:00",
-     "f": "2026-12-21T13:00",
-     "m": "Mod. MAPPE, EQUILIBRI, STABILITÀ",
-     "d": "Prof.ssa GAMBINO GAETANA"
-    },
-    {
-     "i": "2026-12-22T08:30",
-     "f": "2026-12-22T10:30",
-     "m": "GEOMETRIA 2",
-     "d": "Prof. DI BARTOLO ALFONSO"
-    },
-    {
-     "i": "2026-12-22T11:00",
-     "f": "2026-12-22T13:30",
-     "m": "PSICOLOGIA ED ERGONOMIA COGNITIVA",
-     "d": "Prof.ssa CACI BARBARA"
-    },
-    {
-     "i": "2026-12-22T14:30",
-     "f": "2026-12-22T17:30",
-     "m": "PRINCIPI DI INTELLIGENZA ARTIFICIALE",
-     "d": "Prof. AMATO DOMENICO"
-    },
     {
      "i": "2027-01-07T10:30",
      "f": "2027-01-07T13:00",
@@ -632,6 +632,30 @@
      "f": "2027-01-28T18:00",
      "m": "Esami di Modelli computazionali",
      "d": "Prof. ROMANA GIUSEPPE"
+    },
+    {
+     "i": "2027-02-02T09:00",
+     "f": "2027-02-02T13:00",
+     "m": "Esami di Fisica 1",
+     "d": "Prof. EMANUELE ANTONIO"
+    },
+    {
+     "i": "2027-02-03T09:00",
+     "f": "2027-02-03T18:00",
+     "m": "Esami di Machine learning/Nature inspired algorithms for optimization",
+     "d": "Prof. LO BOSCO GIOSUE'"
+    },
+    {
+     "i": "2027-02-04T10:00",
+     "f": "2027-02-04T18:00",
+     "m": "Esami di Algoritmi e strutture dati",
+     "d": "Prof. GIANCARLO RAFFAELE"
+    },
+    {
+     "i": "2027-02-05T10:00",
+     "f": "2027-02-05T16:00",
+     "m": "Esami di Algoritmi e strutture dati",
+     "d": "Prof. GIANCARLO RAFFAELE"
     }
    ]
   },
@@ -644,30 +668,6 @@
    "posti": 100,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=564",
    "eventi": [
-    {
-     "i": "2026-12-21T08:30",
-     "f": "2026-12-21T10:30",
-     "m": "ALGEBRA 1",
-     "d": "Prof.ssa BENANTI FRANCESCA SAVIELLA"
-    },
-    {
-     "i": "2026-12-21T12:30",
-     "f": "2026-12-21T14:00",
-     "m": "Mod. ALGEBRA LINEARE",
-     "d": "Prof. LA ROSA GIANMARCO"
-    },
-    {
-     "i": "2026-12-21T14:30",
-     "f": "2026-12-21T17:00",
-     "m": "Attività Didattica Integrativa di Algebra 1",
-     "d": "Prof.ssa BENANTI FRANCESCA SAVIELLA"
-    },
-    {
-     "i": "2026-12-22T10:30",
-     "f": "2026-12-22T13:30",
-     "m": "ALGEBRA 1",
-     "d": "Prof.ssa BENANTI FRANCESCA SAVIELLA"
-    },
     {
      "i": "2027-01-08T09:00",
      "f": "2027-01-08T11:00",
@@ -787,6 +787,48 @@
      "f": "2027-01-29T13:30",
      "m": "Corso PNNR \"Matematica della crittografia\"",
      "d": "Prof.ssa BENANTI FRANCESCA SAVIELLA"
+    },
+    {
+     "i": "2027-02-01T08:30",
+     "f": "2027-02-01T14:30",
+     "m": "Esami di Calcolo delle probabilità/Uncertaing reasoning and probability",
+     "d": "Prof. SANFILIPPO GIUSEPPE"
+    },
+    {
+     "i": "2027-02-02T08:30",
+     "f": "2027-02-02T14:00",
+     "m": "Esami di Analisi numerica",
+     "d": "Prof.ssa TOSCANO ELENA"
+    },
+    {
+     "i": "2027-02-02T14:00",
+     "f": "2027-02-02T17:00",
+     "m": "Esami di Analisi matematica 2",
+     "d": "Prof.ssa BRANDOLINI BARBARA"
+    },
+    {
+     "i": "2027-02-03T09:00",
+     "f": "2027-02-03T14:00",
+     "m": "Esami Algebra 1",
+     "d": "Prof.ssa BENANTI FRANCESCA SAVIELLA"
+    },
+    {
+     "i": "2027-02-04T10:00",
+     "f": "2027-02-04T14:00",
+     "m": "Esami di Analisi 1",
+     "d": "Prof. CANDITO PASQUALE"
+    },
+    {
+     "i": "2027-02-04T15:00",
+     "f": "2027-02-04T17:00",
+     "m": "Attività di tutorato per Analisi matematica 2",
+     "d": "Vassallo Bruno"
+    },
+    {
+     "i": "2027-02-05T09:00",
+     "f": "2027-02-05T14:00",
+     "m": "Esami di Meccanica Teorica e Sistemi Dinamici",
+     "d": "Prof.ssa GAMBINO GAETANA"
     }
    ]
   },
@@ -799,24 +841,6 @@
    "posti": 60,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=565",
    "eventi": [
-    {
-     "i": "2026-12-21T10:30",
-     "f": "2026-12-21T12:30",
-     "m": "ALGEBRA NON COMMUTATIVA",
-     "d": "Prof. MARTINO FABRIZIO"
-    },
-    {
-     "i": "2026-12-22T08:30",
-     "f": "2026-12-22T11:00",
-     "m": "LABORATORIO DI FISICA",
-     "d": "Prof. AGLIOLO GALLITTO AURELIO"
-    },
-    {
-     "i": "2026-12-23T14:30",
-     "f": "2026-12-23T17:30",
-     "m": "Attività Integrativa Meccanica Teorica",
-     "d": "Prof.ssa LOMBARDO MARIA CARMELA"
-    },
     {
      "i": "2027-01-11T09:00",
      "f": "2027-01-11T10:30",
@@ -870,6 +894,30 @@
      "f": "2027-01-26T17:30",
      "m": "FLS Orientamento - IISS \"A. Volta\" Palermo",
      "d": "Prof. FICI GABRIELE"
+    },
+    {
+     "i": "2027-02-01T09:00",
+     "f": "2027-02-01T14:00",
+     "m": "Esami di Intelligenza artificiale per la medicina",
+     "d": "Prof.ssa FRANCHINI SILVIA GIUSEPPINA"
+    },
+    {
+     "i": "2027-02-02T14:30",
+     "f": "2027-02-02T17:30",
+     "m": "FLS Orientamento - IISS \"A. Volta\" Palermo",
+     "d": "Prof. FICI GABRIELE"
+    },
+    {
+     "i": "2027-02-03T09:00",
+     "f": "2027-02-03T14:00",
+     "m": "Esami di Linguaggi di programmazione",
+     "d": "Prof. FICI GABRIELE"
+    },
+    {
+     "i": "2027-02-04T10:00",
+     "f": "2027-02-04T18:00",
+     "m": "Esami di Visione artificiale",
+     "d": "Prof. BELLAVIA FABIO"
     }
    ]
   },
@@ -882,18 +930,6 @@
    "posti": 20,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=566",
    "eventi": [
-    {
-     "i": "2026-12-21T10:30",
-     "f": "2026-12-21T13:00",
-     "m": "NATURE INSPIRED ALGORITHMS FOR OPTIMIZATION",
-     "d": "Prof. RIZZO RICCARDO"
-    },
-    {
-     "i": "2026-12-22T10:30",
-     "f": "2026-12-22T13:00",
-     "m": "ARTIFICIAL INTELLIGENCE AND DEEP LEARNING",
-     "d": "Prof. LO BOSCO GIOSUE'"
-    },
     {
      "i": "2027-01-11T10:30",
      "f": "2027-01-11T13:00",
@@ -941,6 +977,24 @@
      "f": "2027-01-20T17:00",
      "m": "ESAMI DI LABORATORIO DI ALGORITMI prova orale",
      "d": "Prof.ssa BONOMO MARIELLA"
+    },
+    {
+     "i": "2027-02-02T09:00",
+     "f": "2027-02-02T13:00",
+     "m": "Esami di Open data management",
+     "d": "Prof. TAIBI DAVIDE"
+    },
+    {
+     "i": "2027-02-02T14:30",
+     "f": "2027-02-02T17:00",
+     "m": "ESAMI DI LABORATORIO DI ALGORITMI prova scritta",
+     "d": "Prof.ssa BONOMO MARIELLA"
+    },
+    {
+     "i": "2027-02-03T14:30",
+     "f": "2027-02-03T17:00",
+     "m": "ESAMI DI LABORATORIO DI ALGORITMI prova orale",
+     "d": "Prof.ssa BONOMO MARIELLA"
     }
    ]
   },
@@ -958,6 +1012,12 @@
      "f": "2027-01-19T18:00",
      "m": "Esami di Natural language processing",
      "d": "Prof. CALDERARO SALVATORE"
+    },
+    {
+     "i": "2027-02-03T09:00",
+     "f": "2027-02-03T18:00",
+     "m": "Esami di Natural language processing",
+     "d": "Prof. CALDERARO SALVATORE"
     }
    ]
   },
@@ -970,30 +1030,6 @@
    "posti": 25,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=588",
    "eventi": [
-    {
-     "i": "2026-12-21T09:00",
-     "f": "2026-12-21T11:30",
-     "m": "KNOWLEDGE REPRESENTATION AND REASONING",
-     "d": "Prof. FICI GABRIELE"
-    },
-    {
-     "i": "2026-12-21T11:30",
-     "f": "2026-12-21T14:00",
-     "m": "PATTERN DISCOVERY FOR LIFE SCIENCES",
-     "d": "Prof.ssa EPIFANIO CHIARA"
-    },
-    {
-     "i": "2026-12-22T10:00",
-     "f": "2026-12-22T13:00",
-     "m": "PATTERN DISCOVERY FOR LIFE SCIENCES",
-     "d": "Prof.ssa EPIFANIO CHIARA"
-    },
-    {
-     "i": "2026-12-22T14:30",
-     "f": "2026-12-22T17:00",
-     "m": "INFORMATION RETRIEVAL AND NATURAL LANGUAGE PROCESSING",
-     "d": "Prof. PILATO GIOVANNI"
-    },
     {
      "i": "2027-01-07T10:30",
      "f": "2027-01-07T13:00",
@@ -1059,6 +1095,18 @@
      "f": "2027-01-21T16:30",
      "m": "Esami \"Algoritmi per Intelligenza Artificiale\" e \"Principi di IA\" \"Algoritmi per Intelligenza Artificiale\" Prova Pratica/Orale - \"Principi di IA\" Prova Orale",
      "d": "Prof. AMATO DOMENICO"
+    },
+    {
+     "i": "2027-02-01T09:00",
+     "f": "2027-02-01T13:00",
+     "m": "Esami di Cloud and high performance computing",
+     "d": "Prof. REALE FABIO"
+    },
+    {
+     "i": "2027-02-04T09:30",
+     "f": "2027-02-04T16:30",
+     "m": "Esami \"Algoritmi per Intelligenza Artificiale\" e \"Principi di IA\" \"Algoritmi per Intelligenza Artificiale\" Prova Pratica/Orale - \"Principi di IA\" Prova Orale",
+     "d": "Prof. AMATO DOMENICO"
     }
    ]
   },
@@ -1071,36 +1119,6 @@
    "posti": 50,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=2068",
    "eventi": [
-    {
-     "i": "2026-12-21T10:30",
-     "f": "2026-12-21T12:30",
-     "m": "Mod. PROGRAMMAZIONE STRUTTURATA",
-     "d": "Prof. TEGOLO DOMENICO"
-    },
-    {
-     "i": "2026-12-21T14:30",
-     "f": "2026-12-21T17:30",
-     "m": "PRINCIPI DI INTELLIGENZA ARTIFICIALE",
-     "d": "Prof. AMATO DOMENICO"
-    },
-    {
-     "i": "2026-12-22T08:30",
-     "f": "2026-12-22T10:30",
-     "m": "Mod. PROGRAMMAZIONE STRUTTURATA",
-     "d": "Prof. TEGOLO DOMENICO"
-    },
-    {
-     "i": "2026-12-22T10:30",
-     "f": "2026-12-22T13:00",
-     "m": "Mod. MAPPE, EQUILIBRI, STABILITÀ",
-     "d": "Prof.ssa GAMBINO GAETANA"
-    },
-    {
-     "i": "2026-12-22T15:00",
-     "f": "2026-12-22T18:00",
-     "m": "Percorso FSL",
-     "d": "Prof.ssa TOSCANO ELENA"
-    },
     {
      "i": "2027-01-07T08:30",
      "f": "2027-01-07T11:00",
@@ -1214,6 +1232,42 @@
      "f": "2027-01-29T14:00",
      "m": "Percorso FSL",
      "d": "Prof.ssa VACCARO MARIA ALESSANDRA"
+    },
+    {
+     "i": "2027-02-01T09:00",
+     "f": "2027-02-01T14:00",
+     "m": "Esami di Programmazione e Teorie e Tecniche",
+     "d": "Prof. TEGOLO DOMENICO"
+    },
+    {
+     "i": "2027-02-02T09:00",
+     "f": "2027-02-02T14:00",
+     "m": "Esami di Programmazione con lab. II",
+     "d": "Prof. LENZITTI BIAGIO"
+    },
+    {
+     "i": "2027-02-02T14:30",
+     "f": "2027-02-02T18:00",
+     "m": "Esami di Programmazione e laboratorio",
+     "d": "Prof.ssa SCIORTINO MARINELLA"
+    },
+    {
+     "i": "2027-02-03T09:00",
+     "f": "2027-02-03T16:00",
+     "m": "Esami di Reti di calcolatori",
+     "d": "Prof. GIULIANO FABRIZIO"
+    },
+    {
+     "i": "2027-02-04T09:00",
+     "f": "2027-02-04T14:00",
+     "m": "Esami di Knowledge representation and reasoning",
+     "d": "Prof. FICI GABRIELE"
+    },
+    {
+     "i": "2027-02-05T09:30",
+     "f": "2027-02-05T14:00",
+     "m": "Percorso FSL",
+     "d": "Prof.ssa VACCARO MARIA ALESSANDRA"
     }
    ]
   },
@@ -1226,48 +1280,6 @@
    "posti": 184,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=3911",
    "eventi": [
-    {
-     "i": "2026-12-21T08:30",
-     "f": "2026-12-21T11:30",
-     "m": "ANALISI MATEMATICA I",
-     "d": "Prof.ssa CAPONETTI DIANA"
-    },
-    {
-     "i": "2026-12-21T11:30",
-     "f": "2026-12-21T14:00",
-     "m": "GEOMETRIA",
-     "d": "Prof. MERCURI PIETRO"
-    },
-    {
-     "i": "2026-12-21T14:00",
-     "f": "2026-12-21T16:30",
-     "m": "Mod. FISIOPATOLOGIA E METODOLOGIA MEDICA - MODULO II",
-     "d": "Prof. CORRAO SALVATORE"
-    },
-    {
-     "i": "2026-12-21T16:30",
-     "f": "2026-12-21T19:00",
-     "m": "Mod. FISIOPATOLOGIA E METODOLOGIA MEDICA - MODULO I",
-     "d": "Prof. SORESI MAURIZIO"
-    },
-    {
-     "i": "2026-12-22T08:30",
-     "f": "2026-12-22T11:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO",
-     "d": "Prof.ssa SCIORTINO MARINELLA"
-    },
-    {
-     "i": "2026-12-22T14:00",
-     "f": "2026-12-22T16:30",
-     "m": "Mod. PATOLOGIA GENERALE II",
-     "d": "Prof.ssa ACCARDI GIULIA"
-    },
-    {
-     "i": "2026-12-22T16:30",
-     "f": "2026-12-22T19:00",
-     "m": "Mod. FISIOPATOLOGIA E METODOLOGIA MEDICA - MODULO II",
-     "d": "Prof. CORRAO SALVATORE"
-    },
     {
      "i": "2027-01-11T08:30",
      "f": "2027-01-11T11:30",
@@ -1297,6 +1309,12 @@
      "f": "2027-01-20T14:00",
      "m": "Esami di Geometria",
      "d": "Prof. MERCURI PIETRO"
+    },
+    {
+     "i": "2027-02-05T08:00",
+     "f": "2027-02-05T14:00",
+     "m": "Esami di Geometria",
+     "d": "Prof. MERCURI PIETRO"
     }
    ]
   },
@@ -1309,24 +1327,6 @@
    "posti": 54,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=3912",
    "eventi": [
-    {
-     "i": "2026-12-21T10:30",
-     "f": "2026-12-21T13:30",
-     "m": "INGEGNERIA E SICUREZZA DEL SOFTWARE",
-     "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
-    {
-     "i": "2026-12-22T08:30",
-     "f": "2026-12-22T11:00",
-     "m": "PROGRAMMAZIONE CON LABORATORIO I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-22T11:00",
-     "f": "2026-12-22T13:30",
-     "m": "INGEGNERIA E SICUREZZA DEL SOFTWARE",
-     "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
     {
      "i": "2027-01-07T08:30",
      "f": "2027-01-07T11:00",
@@ -1446,6 +1446,24 @@
      "f": "2027-01-29T13:00",
      "m": "Formazione FSL - Internet of Things – Introduzione alle tecnologie ed applicazioni in linguaggio Arduino",
      "d": "Prof. GIULIANO FABRIZIO"
+    },
+    {
+     "i": "2027-02-01T09:30",
+     "f": "2027-02-01T14:00",
+     "m": "Esami di Programmazione e laboratorio",
+     "d": "Prof.ssa SCIORTINO MARINELLA"
+    },
+    {
+     "i": "2027-02-02T09:30",
+     "f": "2027-02-02T14:00",
+     "m": "Esami di Information theory and data compression",
+     "d": "Prof.ssa SCIORTINO MARINELLA"
+    },
+    {
+     "i": "2027-02-03T10:00",
+     "f": "2027-02-03T18:00",
+     "m": "Esami di Ingegneria del software",
+     "d": "Prof.ssa ROMBO SIMONA ESTER"
     }
    ]
   },
@@ -1458,36 +1476,6 @@
    "posti": 54,
    "link": "https://offertaformativa.unipa.it/offweb/public/aula/calendar.seam?oidAula=3913",
    "eventi": [
-    {
-     "i": "2026-12-21T08:30",
-     "f": "2026-12-21T10:30",
-     "m": "Attività didattica integrativa Logica computazionale",
-     "d": "Prof. TABACCHI MARCO ELIO"
-    },
-    {
-     "i": "2026-12-21T15:00",
-     "f": "2026-12-21T17:30",
-     "m": "Lezioni aggiuntive di Programmazione con lab. I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-22T08:30",
-     "f": "2026-12-22T11:00",
-     "m": "Lezioni aggiuntive di Programmazione con lab. I",
-     "d": "Prof. GARLISI DOMENICO"
-    },
-    {
-     "i": "2026-12-22T11:00",
-     "f": "2026-12-22T13:30",
-     "m": "Lezioni aggiuntive Ingegneria e sicurezza del software",
-     "d": "Prof.ssa ROMBO SIMONA ESTER"
-    },
-    {
-     "i": "2026-12-22T14:30",
-     "f": "2026-12-22T17:00",
-     "m": "LINGUAGGI DI PROGRAMMAZIONE",
-     "d": "Prof. FICI GABRIELE"
-    },
     {
      "i": "2027-01-07T08:30",
      "f": "2027-01-07T11:00",
@@ -1589,6 +1577,18 @@
      "f": "2027-01-21T18:00",
      "m": "Esami di Visione artificiale",
      "d": "Prof. BELLAVIA FABIO"
+    },
+    {
+     "i": "2027-02-01T09:30",
+     "f": "2027-02-01T14:00",
+     "m": "Esami di Programmazione e laboratorio",
+     "d": "Prof.ssa SCIORTINO MARINELLA"
+    },
+    {
+     "i": "2027-02-01T14:00",
+     "f": "2027-02-01T18:00",
+     "m": "Esami di Programmazione con lab.I",
+     "d": "Prof. GARLISI DOMENICO"
     }
    ]
   }
