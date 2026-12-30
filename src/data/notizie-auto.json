@@ -1,6 +1,18 @@
 {
- "aggiornato": "2026-12-29T14:01:23.199Z",
+ "aggiornato": "2026-12-30T23:48:58.103Z",
  "notizie": [
+  {
+   "id": "ersu-servizio-abitativo-a-caltanissetta-chiusura-residenza-universitaria-ex",
+   "titolo": "Servizio abitativo a Caltanissetta: chiusura Residenza Universitaria “Ex Convento San Domenico” e acquisizione di nuovi posti letto presso nuove strutture in convenzione nell’ambito dell’housing universitario",
+   "data": "2026-12-30",
+   "fonte": "ERSU Palermo",
+   "gruppo": "ersu",
+   "categoria": "Posti letto",
+   "riassunto": "30 Dic 2026 | Comunicazione istituzionale In linea con gli obiettivi strategici fissati per il triennio 2026-2028, questo Ente, nell’ambito dell’housing universitario, ha stipulato apposite convenzioni con soggetti gestori di alloggi per…",
+   "link": "https://www.ersupalermo.it/2026/12/30/servizio-abitativo-a-caltanissetta-chiusura-residenza-universitaria-ex-convento-san-domenico-e-acquisizione-di-nuovi-posti-letto-presso-nuove-strutture-in-convenzione-nella/",
+   "importante": true,
+   "corsi": []
+  },
   {
    "id": "albo-6-bando-per-la-copertura-di-insegnamenti-scoperti-da-conferire-per-l-a",
    "titolo": "6° bando per la copertura di insegnamenti scoperti da conferire per l’a.a. 2026/2027 nei Corsi di Studio (sedi di Agrigento, Caltanissetta, Trapani) afferenti alla Scuola di Medicina e Chirurgia",
@@ -196,18 +208,6 @@
    "importante": false,
    "scade": "2027-01-15",
    "ufficio": "Università degli Studi di Palermo Area Didattica e Servizi agli Studenti",
-   "corsi": []
-  },
-  {
-   "id": "ersu-diritto-allo-studio-ersu-palermo-paga-prima-rata-a-8-200-studenti-1-70",
-   "titolo": "DIRITTO ALLO STUDIO: ERSU PALERMO PAGA PRIMA RATA A 8.200 STUDENTI (+ 1. 700 BORSE RISPETTO A DICEMBRE 2025). QUASI 20MILA GLI IDONEI PER L’A.A. 2026/2027",
-   "data": "2026-12-15",
-   "fonte": "ERSU Palermo",
-   "gruppo": "ersu",
-   "categoria": "Borse di studio",
-   "riassunto": "COMUNICATO STAMPA DIRITTO ALLO STUDIO: ERSU PALERMO PAGA PRIMA RATA A 8.",
-   "link": "https://www.ersupalermo.it/2026/12/15/diritto-allo-studio-ersu-palermo-paga-prima-rata-a-8-200-studenti-1-700-borse-rispetto-a-dicembre-2025-quasi-20mila-gli-idonei-per-la-a-2026-2027/",
-   "importante": true,
    "corsi": []
   },
   {
