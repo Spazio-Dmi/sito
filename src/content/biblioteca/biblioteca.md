@@ -26,6 +26,9 @@ avvisi:
   - data: 2026-12-17
     testo: "GIOVEDI' 17 DICEMBRE chiusura ore 16.30"
     chiusura: "giornata"
+  - data: 2026-12-24
+    testo: "Biblioteche UniPA. Chiusura per le festività natalizie"
+    chiusura: "giornata"
 ---
 
 ## Servizi

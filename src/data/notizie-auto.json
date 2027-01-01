@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T21:07:00.043Z",
+ "aggiornato": "2027-01-01T14:00:11.546Z",
  "notizie": [
   {
    "id": "ersu-ulteriore-proroga-dei-termini-per-la-regolarizzazione-della-richiesta-",
@@ -728,34 +728,6 @@
    "corsi": [
     "informatica",
     "intelligenza-artificiale"
-   ]
-  },
-  {
-   "id": "cds-2102-news-scadenze-prove-finali-sessione-autunnale-a-a-2025-26",
-   "titolo": "Scadenze Prove Finali sessione autunnale a.a.2025-26",
-   "data": "2026-09-02",
-   "fonte": "Matematica",
-   "gruppo": "corsi",
-   "categoria": "Scadenze",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Scadenze-Prove-Finali-sessione-autunnale-a.a.2025-26/",
-   "importante": true,
-   "corsi": [
-    "matematica"
-   ]
-  },
-  {
-   "id": "cds-2158-news-scadenze-seduta-di-laurea-sessione-autunnale-a-a-2025-26",
-   "titolo": "Scadenze seduta di Laurea sessione autunnale a.a.2025-26",
-   "data": "2026-09-02",
-   "fonte": "Matematica (magistrale)",
-   "gruppo": "corsi",
-   "categoria": "Scadenze",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Scadenze-seduta-di-Laurea-sessione-autunnale-a.a.2025-26/",
-   "importante": true,
-   "corsi": [
-    "matematica-magistrale"
    ]
   }
  ]
