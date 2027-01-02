@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T14:00:11.546Z",
+ "aggiornato": "2027-01-02T16:38:16.339Z",
  "notizie": [
   {
    "id": "ersu-ulteriore-proroga-dei-termini-per-la-regolarizzazione-della-richiesta-",
@@ -321,18 +321,6 @@
    "corsi": []
   },
   {
-   "id": "dmi-bacheca-rido-week-edizione-dicembre-2026",
-   "titolo": "RIDO Week – Edizione dicembre 2026",
-   "data": "2026-12-11",
-   "fonte": "Dipartimento · Bacheca",
-   "gruppo": "dipartimento",
-   "categoria": "Bacheca",
-   "riassunto": "",
-   "link": "http://www.unipa.it/RIDO-Week--Edizione-dicembre-2026/",
-   "importante": false,
-   "corsi": []
-  },
-  {
    "id": "albo-avviso-di-selezione-finalizzata-all-ammissione-di-n-28-studenti-univer",
    "titolo": "Avviso di selezione finalizzata all’ammissione di n. 28 studenti universitari al corso avanzato 2027 dell'Apple Foundation Program UNIPA",
    "data": "2026-12-10",
@@ -403,18 +391,6 @@
    ]
   },
   {
-   "id": "dmi-bacheca-aggiornamento-bando-per-l-elezione-del-coordinatore-del-consiglio-inte",
-   "titolo": "Aggiornamento: Bando per l’elezione del Coordinatore del Consiglio Interclasse dei Corsi di Studio in Informatica 2026/2029",
-   "data": "2026-11-18",
-   "fonte": "Dipartimento · Bacheca",
-   "gruppo": "dipartimento",
-   "categoria": "Bandi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Aggiornamento-Bando-per-lelezione-del-Coordinatore-del-Consiglio-Interclasse-dei-Corsi-di-Studio-in-Informatica-2026-2029/",
-   "importante": true,
-   "corsi": []
-  },
-  {
    "id": "dmi-news-recruiting-day-online-reply",
    "titolo": "Recruiting Day online Reply",
    "data": "2026-11-03",
@@ -424,18 +400,6 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Recruiting-Day-online-Reply-00003/",
    "importante": false,
-   "corsi": []
-  },
-  {
-   "id": "dmi-bacheca-aggiornamenti-bando-di-selezione-per-l-attribuzione-degli-incarichi-di",
-   "titolo": "Aggiornamenti: Bando di selezione per l’attribuzione degli incarichi di attività didattica integrativa - insegnamenti nei corsi di studio afferenti al DMI A.A. 26/27",
-   "data": "2026-10-30",
-   "fonte": "Dipartimento · Bacheca",
-   "gruppo": "dipartimento",
-   "categoria": "Bandi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Aggiornamenti-Bando-di-selezione-per-lattribuzione-degli-incarichi-di-attivit-didattica-integrativa---insegnamenti-nei-corsi-di-studio-afferenti-al-DMI-A.A.-26-27/",
-   "importante": true,
    "corsi": []
   },
   {
@@ -546,18 +510,6 @@
    "riassunto": "",
    "link": "http://www.unipa.it/Webinar-Presentazione-HorizonBCG-Edizione-2027---aperte-le-candidature/",
    "importante": false,
-   "corsi": []
-  },
-  {
-   "id": "dmi-bacheca-secondo-bando-di-selezione-incarichi-di-attivita-didattica-integrativa",
-   "titolo": "Secondo bando di selezione incarichi di attività didattica integrativa A.A. 2026/2027",
-   "data": "2026-10-12",
-   "fonte": "Dipartimento · Bacheca",
-   "gruppo": "dipartimento",
-   "categoria": "Bandi",
-   "riassunto": "",
-   "link": "http://www.unipa.it/Secondo-bando-di-selezione-incarichi-di-attivit-didattica-integrativa-A.A.-2026-2027/",
-   "importante": true,
    "corsi": []
   },
   {
@@ -684,14 +636,14 @@
    "corsi": []
   },
   {
-   "id": "dmi-bacheca-bando-per-la-selezione-di-tutor-alla-pari-per-studenti-con-disabilita-",
+   "id": "cds-2460-bacheca-bando-per-la-selezione-di-tutor-alla-pari-per-studenti-con-disabilita-",
    "titolo": "Bando per la selezione di TUTOR ALLA PARI PER STUDENTI CON DISABILITA' E NEURODIVERSITA' - A.A. 2026/27",
    "data": "2026-09-10",
-   "fonte": "Dipartimento · Bacheca",
-   "gruppo": "dipartimento",
+   "fonte": "Informatica",
+   "gruppo": "corsi",
    "categoria": "Bandi",
    "riassunto": "",
-   "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00005/",
+   "link": "http://www.unipa.it/Bando-per-la-selezione-di-TUTOR-ALLA-PARI-PER-STUDENTI-CON-DISABILITA-E-NEURODIVERSITA---A.A.-2026-27-00002/",
    "importante": true,
    "corsi": [
     "informatica",
